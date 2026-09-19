@@ -7,7 +7,7 @@
     <div class="card">
       <h3>Windows x64</h3>
 
-      <p>Version 1.0.0</p>
+      <p>Version 2.1.0</p>
 
       <a
         class="hero-btn primary"

@@ -1,6 +1,6 @@
 # Tải xuống
 
-## Koinonia Bible 1.0.0
+## Koinonia Bible 2.1.0
 
 Phiên bản đầu tiên của Koinonia Bible đã sẵn sàng.
 

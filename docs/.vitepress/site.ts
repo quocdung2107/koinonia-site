@@ -7,14 +7,14 @@ export const site = {
   },
 
   release: {
-    version: "1.0.0",
+    version: "2.1.0",
     date: "2026-07-25",
     platform: "Windows x64",
     size: "Đang cập nhật"
   },
 
   links: {
-    github: "https://github.com/quocdung2107/koinonia-site",
+    github: "https://github.com/quocdung2107/koinonia-site/releases/latest",
     download:
       "https://github.com/quocdung2107/koinonia-bible-app/releases/latest",
     docs: "/guide/getting-started"
