@@ -16,7 +16,7 @@ export const site = {
   links: {
     github: "https://github.com/quocdung2107/koinonia-site/releases/latest",
     download:
-      "https://github.com/quocdung2107/koinonia-bible-app/releases/latest",
+      "https://github.com/quocdung2107/koinonia-site/releases/latest",
     docs: "/guide/getting-started"
   },
 
