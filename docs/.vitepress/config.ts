@@ -123,7 +123,7 @@ export default defineConfig({
     socialLinks: [
       {
         icon: "github",
-        link: "https://github.com/quocdung2107/koinonia-bible-app",
+        link: "https://github.com/quocdung2107/koinonia-site/releases/latest",
       },
     ],
 
