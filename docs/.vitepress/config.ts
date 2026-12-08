@@ -18,7 +18,7 @@ export default defineConfig({
       },
     ],
   ],
-  description: "Phần mềm đọc và trình chiếu Kinh Thánh",
+  description: "Koinonia Bible: đọc Kinh Thánh, soạn bài và trình chiếu nhiều màn hình cho Hội Thánh. Miễn phí cho Windows, macOS và Linux.",
 
   lastUpdated: true,
 
@@ -26,6 +26,13 @@ export default defineConfig({
     logo: "/images/Logo-1.svg",
 
     siteTitle: "Koinonia Bible",
+
+    outline: { label: "Trên trang này" },
+    lastUpdated: { text: "Cập nhật lần cuối" },
+    docFooter: { prev: "Trang trước", next: "Trang sau" },
+    returnToTopLabel: "Lên đầu trang",
+    sidebarMenuLabel: "Mục lục",
+    darkModeSwitchLabel: "Giao diện",
 
     nav: [
       {
@@ -54,6 +61,11 @@ export default defineConfig({
       },
 
       {
+        text: "Hỗ trợ",
+        link: "/support",
+      },
+
+      {
         text: "GitHub",
         link: "https://github.com/quocdung2107/koinonia-site",
       },
@@ -64,54 +76,49 @@ export default defineConfig({
         {
           text: "Bắt đầu",
           items: [
-            { text: "Giới thiệu & cài đặt", link: "/guide/getting-started" },
+            { text: "Cài đặt & bắt đầu", link: "/guide/getting-started" },
             { text: "Bản đồ ứng dụng", link: "/guide/app-map" },
           ],
         },
-
         {
-          text: "Chuẩn bị nội dung",
+          text: "Kinh Thánh & soạn bài",
           items: [
             { text: "Đọc Kinh Thánh", link: "/guide/reader" },
             { text: "Tìm kiếm", link: "/guide/search" },
-            { text: "Ghi chú & Nhãn", link: "/guide/notes" },
-            { text: "Sổ tay bài học", link: "/guide/notebook" },
+            { text: "Ghi chú & Chủ đề", link: "/guide/notes" },
+            { text: "Sổ tay", link: "/guide/notebook" },
+            { text: "Bản dịch Kinh Thánh", link: "/guide/bible-data" },
           ],
         },
-
         {
-          text: "Tổ chức & lưu trữ",
+          text: "Soạn slide",
           items: [
-            { text: "Phiên Thờ Phượng", link: "/guide/projects" },
-            { text: "Thư viện Mẫu & Bộ sưu tập", link: "/guide/model-library" },
-          ],
-        },
-
-        {
-          text: "Dựng slide",
-          items: [
-            { text: "Trình chiếu — tổng quan", link: "/guide/presentation" },
-            { text: "Trình Chiếu (Studio)", link: "/guide/studio" },
-            { text: "Slide & Canvas", link: "/guide/slides" },
+            { text: "Phiên", link: "/guide/projects" },
+            { text: "Studio", link: "/guide/studio" },
+            { text: "Thêm nội dung", link: "/guide/content" },
+            { text: "Bố cục & Chủ đề", link: "/guide/design" },
+            { text: "Lớp & Định dạng", link: "/guide/slides" },
+            { text: "Hoạt cảnh & Chuyển cảnh", link: "/guide/animation" },
+            { text: "Nền động", link: "/guide/backgrounds" },
             { text: "Nhóm & Khóa Nhóm", link: "/guide/groups" },
-            { text: "Màn hình xuất & Luồng màn hình", link: "/guide/outputs" },
-            { text: "Lớp phủ", link: "/guide/overlays" },
+            { text: "Thư viện Mẫu", link: "/guide/model-library" },
           ],
         },
-
         {
-          text: "Vận hành buổi nhóm",
+          text: "Trình chiếu",
           items: [
+            { text: "Màn hình xuất & Luồng", link: "/guide/outputs" },
             { text: "Cửa sổ Điều khiển", link: "/guide/controller" },
-            { text: "Điều khiển từ xa bằng điện thoại", link: "/guide/remote" },
-            { text: "Quy trình & Checklist Chúa nhật", link: "/guide/service-checklist" },
+            { text: "Lớp phủ", link: "/guide/overlays" },
+            { text: "Kịch bản chạy theo Nhóm", link: "/guide/group-playback" },
+            { text: "Điều khiển bằng điện thoại", link: "/guide/remote" },
+            { text: "Checklist buổi nhóm", link: "/guide/service-checklist" },
           ],
         },
-
         {
           text: "Tham khảo",
           items: [
-            { text: "Cài đặt & Ngôn ngữ", link: "/guide/settings" },
+            { text: "Cài đặt", link: "/guide/settings" },
             { text: "Xử lý sự cố", link: "/guide/troubleshooting" },
           ],
         },
@@ -128,7 +135,8 @@ export default defineConfig({
     ],
 
     footer: {
-      message: "Koinonia Bible là phần mềm miễn phí.",
+      message:
+        '<a href="/koinonia-site/support">Hỗ trợ</a> · <a href="/koinonia-site/privacy">Quyền riêng tư</a> · <a href="/koinonia-site/terms">Điều khoản sử dụng</a>',
 
       copyright: "Copyright © 2026 Koinonia Bible",
     },

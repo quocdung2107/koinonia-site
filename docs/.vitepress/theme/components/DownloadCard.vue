@@ -1,56 +1,124 @@
+<script setup lang="ts">
+import { site } from '../../site'
+
+const groups = ['Windows', 'macOS', 'Linux'].map((os) => ({
+  os,
+  files: site.release.files.filter((f) => f.os === os)
+}))
+</script>
+
 <template>
-  <section class="download">
-    <h2>Tải xuống</h2>
-
-    <p>Phiên bản mới nhất</p>
-
-    <div class="card">
-      <h3>Windows x64</h3>
-
-      <p>Version 2.1.0</p>
-
-      <a
-        class="hero-btn primary"
-        href="https://github.com/quocdung2107/koinonia-site/releases/latest"
-        target="_blank"
-        >Tải xuống</a
-      >
+  <section class="dl">
+    <div class="dl__head">
+      <span class="dl__version">Koinonia Bible {{ site.release.version }}</span>
+      <span class="dl__date">Phát hành {{ site.release.date.split('-').reverse().join('/') }}</span>
     </div>
+
+    <div class="dl__grid">
+      <div v-for="g in groups" :key="g.os" class="dl__card">
+        <h3>{{ g.os }}</h3>
+        <ul>
+          <li v-for="f in g.files" :key="f.file">
+            <span class="dl__kind">{{ f.kind }}</span>
+            <code>{{ f.file }}</code>
+          </li>
+        </ul>
+        <a
+          v-if="g.os === 'Windows' && site.links.msStore"
+          class="dl__btn dl__btn--ghost"
+          :href="site.links.msStore"
+          target="_blank"
+          rel="noopener"
+        >Microsoft Store</a>
+      </div>
+    </div>
+
+    <a class="dl__btn" :href="site.links.download" target="_blank" rel="noopener">
+      Mở trang tải bản mới nhất
+    </a>
   </section>
 </template>
 
 <style scoped>
-.download {
-  margin: 100px auto;
-
-  text-align: center;
+.dl {
+  margin: 24px 0 32px;
 }
 
-.card {
-  max-width: 420px;
-
-  margin: auto;
-
-  padding: 30px;
-
-  border: 1px solid #ddd;
-
-  border-radius: 18px;
+.dl__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: baseline;
+  margin-bottom: 16px;
 }
 
-a {
+.dl__version {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.dl__date {
+  color: var(--vp-c-text-2);
+  font-size: 0.9rem;
+}
+
+.dl__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.dl__card {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  padding: 16px 18px;
+  background: var(--vp-c-bg-soft);
+}
+
+.dl__card h3 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+}
+
+.dl__card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dl__card li {
+  margin: 0 0 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dl__kind {
+  font-size: 0.88rem;
+}
+
+.dl__card code {
+  font-size: 0.72rem;
+  word-break: break-all;
+}
+
+.dl__btn {
   display: inline-block;
-
-  margin-top: 20px;
-
-  padding: 12px 24px;
-
-  background: #2563eb;
-
-  color: white;
-
+  padding: 11px 22px;
   border-radius: 10px;
+  background: var(--vp-c-brand-1);
+  color: #fff !important;
+  font-weight: 600;
+  text-decoration: none !important;
+}
 
-  text-decoration: none;
+.dl__btn--ghost {
+  margin-top: 4px;
+  background: transparent;
+  color: var(--vp-c-brand-1) !important;
+  border: 1px solid var(--vp-c-brand-1);
+  padding: 7px 14px;
+  font-size: 0.88rem;
 }
 </style>

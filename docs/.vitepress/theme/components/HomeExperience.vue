@@ -55,22 +55,22 @@ const beats: Beat[] = [
   {
     id: 'open',
     kind: 'open',
-    vi: 'Ứng dụng trình chiếu dành cho Hội Thánh.'
+    vi: 'Đọc Kinh Thánh, soạn bài và trình chiếu nhiều màn hình trong một ứng dụng dành cho Hội Thánh.'
   },
 
   {
     id: 'create',
     kind: 'content',
-    kwStyle: 'left:6%; top:20%; --kw-color: var(--c-create);',
+    kwStyle: 'left:6%; top:20%; max-width:340px; --kw-color: var(--c-create);',
     tag: '01 · CREATE',
     kwLines: ['Create'],
-    vi: 'Tạo bài giảng, bài hát và Kinh Thánh thành một Project chuyên nghiệp — không cần kỹ năng thiết kế.',
+    vi: 'Dán lời bài hát, chọn câu Kinh Thánh hoặc viết dàn bài trong Sổ tay. Koinonia sinh slide theo bố cục và chủ đề của Phiên, tự chia dòng và thu chữ cho vừa khung.',
     screens: [
       {
         key: 'create-editor',
         type: 'monitor',
         color: 'create',
-        style: 'left:calc(42% - 95px); top:52%;',
+        style: 'left:calc(52% - 95px); top:52%;',
         label: 'EDITOR',
         bars: [
           { width: '62%', opacity: 0.8 },
@@ -88,7 +88,7 @@ const beats: Beat[] = [
     kwStyle: 'left:6%; top:52%; max-width:380px; --kw-color: var(--c-control);',
     tag: '02 · CONTROL',
     kwLines: ['Control'],
-    vi: 'Điều khiển buổi trình chiếu từ bất kỳ đâu trong hội thánh — chỉ một thao tác, mọi màn hình đồng bộ.',
+    vi: 'Cửa sổ Điều khiển trên máy tính, hoặc điện thoại trong cùng mạng Wi-Fi. Mỗi người được cấp vai trò và chỉ thấy những nút được phép.',
     screens: [
       {
         key: 'control-remote',
@@ -110,7 +110,7 @@ const beats: Beat[] = [
     kwHeadingStyle: 'font-size:clamp(2.2rem,5.4vw,4.2rem);',
     tag: '03 · OUTPUTS',
     kwLines: ['One signal.', 'Many screens.'],
-    vi: 'Một máy tính, nhiều màn hình — mỗi màn hình hiển thị đúng thứ bạn cần.',
+    vi: 'Một máy tính xuất ra máy chiếu, TV, màn hình ban nhạc và điện thoại. Luồng màn hình quyết định mỗi nơi hiện slide nào.',
     screens: [
       {
         key: 'outputs-band',
@@ -163,7 +163,7 @@ const beats: Beat[] = [
     kwStyle: 'left:38%; top:4%; --kw-color: var(--c-tv);',
     tag: '04 · PRESENT',
     kwLines: ['Present'],
-    vi: 'Bạn chỉ cần bấm một lần — mọi màn hình chuyển theo đúng chương trình, mỗi nơi một nội dung riêng.',
+    vi: 'Một cú bấm Tiếp đưa mọi màn hình sang bước kế. Kịch bản theo Nhóm có thể chạy slide theo nhạc nền, hoạt cảnh và nền động chạy liền mạch giữa các slide.',
     screens: [
       {
         key: 'present-tv',
@@ -187,13 +187,13 @@ const beats: Beat[] = [
     kind: 'centered',
     tag: '05 · COMMUNITY',
     kwLines: ['Built for', 'the church'],
-    vi: 'Được thiết kế riêng cho các Hội Thánh và cộng đoàn Cơ Đốc Việt Nam.'
+    vi: 'Giao diện tiếng Việt và tiếng Anh, tìm kiếm Kinh Thánh không dấu, chạy hoàn toàn trên máy. Miễn phí cho Hội Thánh và cộng đoàn Cơ Đốc.'
   },
 
   {
     id: 'end',
     kind: 'end',
-    vi: `Miễn phí · ${site.release.platform} · ${site.release.size}`
+    vi: `Miễn phí · ${site.release.platform} · Phiên bản ${site.release.version}`
   }
 ]
 
@@ -470,7 +470,7 @@ onBeforeUnmount(() => {
             <p class="tagline-vi">{{ beat.vi }}</p>
 
             <div v-if="beat.kind === 'end'" class="actions">
-              <a class="btn btn--primary" :href="site.links.download" target="_blank" rel="noopener">Tải xuống</a>
+              <a class="btn btn--primary" :href="withBase('/download')">Tải xuống</a>
               <a class="btn btn--ghost" :href="withBase(site.links.docs)">Hướng dẫn</a>
             </div>
           </template>
@@ -764,6 +764,7 @@ onBeforeUnmount(() => {
 
 .wordmark--sm {
   font-size: clamp(2rem, 5.6vw, 3.6rem);
+  margin-bottom: 0.4em;
 }
 
 .logo-mark {

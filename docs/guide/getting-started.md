@@ -1,92 +1,53 @@
-# Bắt đầu
-
-## Chào mừng đến với Koinonia Bible
-
-Cảm ơn bạn đã quan tâm và sử dụng **Koinonia Bible**.
-
-Đây là một dự án được phát triển với mong muốn hỗ trợ việc học, nghiên cứu và trình chiếu Kinh Thánh một cách thuận tiện hơn cho cá nhân, Hội Thánh và các ban ngành phục vụ. Ứng dụng vẫn đang trong giai đoạn phát triển, và mỗi phiên bản đều bổ sung thêm tính năng mới.
-
-Mọi ý kiến đóng góp, phản hồi về lỗi hoặc đề xuất tính năng đều là nguồn động viên quý giá, giúp Koinonia Bible ngày càng hoàn thiện và phục vụ cộng đồng tốt hơn.
-
-Nếu bạn thấy ứng dụng hữu ích, hãy chia sẻ với bạn bè, Hội Thánh hoặc những người cùng có nhu cầu sử dụng.
-
+---
+title: Giới thiệu & cài đặt
+description: Koinonia Bible 3.1.0 là gì, cài đặt trên Windows, macOS, Linux và những việc nên làm trong lần mở đầu tiên.
 ---
 
-## Bộ hướng dẫn này dạy gì?
+# Giới thiệu & cài đặt
 
-Hướng dẫn được viết theo lối **đứng lớp**: mỗi bài đi theo đúng một màn hình của ứng dụng, và luôn có cùng một bố cục:
+Koinonia Bible là ứng dụng máy tính cho việc đọc Kinh Thánh, soạn bài và vận hành trình chiếu trong buổi nhóm. Một ứng dụng thay cho bộ ba thường gặp ở phòng kỹ thuật: phần mềm đọc Kinh Thánh, phần mềm soạn slide và phần mềm điều khiển máy chiếu.
 
-| Mục | Trả lời câu hỏi |
+Bộ hướng dẫn này áp dụng cho **phiên bản 3.1.0**. Phiên bản đang chạy hiện ở **Cài đặt → Giới thiệu** trong Studio.
+
+## Ứng dụng gồm những gì
+
+| Khu vực | Dùng để |
 |---|---|
-| **Mục tiêu** | Học xong bài này bạn làm được gì |
-| **Vì sao có màn hình này** | Nó giải quyết vấn đề gì trong buổi nhóm thật |
-| **Các bước** | Bấm ở đâu, theo thứ tự nào |
-| **Cơ chế bên dưới** | Vì sao ứng dụng hành xử như vậy — phần giúp bạn tự xử lý tình huống lạ |
-| **Lỗi thường gặp** | Những chỗ người mới hay vấp |
-| **Bài thực hành** | Việc tự làm để kiến thức thành kỹ năng |
+| **Reader** | Đọc, tìm kiếm, so sánh bản dịch, tô màu, ghi chú, soạn Sổ tay bài học |
+| **Studio** | Soạn slide trên canvas, sinh slide từ Kinh Thánh, bài hát, văn bản, Sổ tay hoặc PowerPoint |
+| **Thiết kế** | Tạo bố cục và chủ đề dùng chung cho mọi slide sinh ra |
+| **Phiên (Project Hub)** | Quản lý từng buổi nhóm, Thư viện Mẫu, Bộ sưu tập, Khuôn |
+| **Cửa sổ Điều khiển** | Màn hình làm việc của người vận hành khi đang chiếu |
+| **Màn hình xuất** | Các cửa sổ hội chúng nhìn thấy, mỗi máy chiếu hoặc TV một cửa sổ |
+| **Điện thoại** | Trang web trong mạng nội bộ để bấm slide hoặc xem màn chiếu |
 
-::: tip Lời khuyên của người hướng dẫn
-Đừng đọc hết một lượt rồi mới mở app. Hãy mở Koinonia ở một bên màn hình, trang hướng dẫn ở bên kia, và **làm theo từng bước**. Riêng phần Trình chiếu, hãy tập trước ở nhà ít nhất một lần trước khi vận hành thật trong buổi nhóm.
-:::
+Chuyển giữa Reader, Studio, Thiết kế và Phiên bằng nút **Menu** trên thanh tiêu đề của cửa sổ chính. Xem [Tổng quan giao diện](/guide/app-map).
 
----
+## Cài đặt
 
-## Tải và cài đặt
+Tải bản phù hợp ở trang [Tải xuống](/download).
 
-1. Nhấn nút **Tải về** trên trang chủ. Bạn sẽ được chuyển đến trang **GitHub** của dự án.
-2. Trong phần **Releases**, chọn **phiên bản mới nhất**.
-3. Tải gói cài đặt về máy và giải nén (nếu cần).
-4. Chạy tệp cài đặt **`Koinonia Bible Setup <phiên bản>.exe`**.
-5. Làm theo các bước trên màn hình. Sau khi hoàn tất, biểu tượng **Koinonia Bible** sẽ xuất hiện trên Desktop.
+**Windows.** Cài từ Microsoft Store, hoặc chạy file `Koinonia-Bible-3.1.0-x64.msi`. File MSI chưa ký số nên Windows có thể hiện cảnh báo SmartScreen; chọn **Thông tin thêm → Vẫn chạy**. Sau khi cài, file `.kon` trên máy mở được bằng nhấp đúp.
 
-**Yêu cầu hệ thống:** Windows 64-bit. Ứng dụng **chạy hoàn toàn ngoại tuyến** — không cần Internet để đọc Kinh Thánh hay trình chiếu. Internet chỉ cần khi bạn tải bản cập nhật hoặc lấy nội dung từ trang [Cộng đồng](/community).
+**macOS.** Mở file `.dmg`, kéo Koinonia Bible vào Applications. Ứng dụng chưa được Apple công chứng, nên lần mở đầu tiên macOS sẽ chặn. Vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, bấm **Vẫn mở**.
 
-::: warning Lưu ý về phiên bản
-Các phiên bản mới luôn được phát hành trên GitHub. Nên dùng bản mới nhất để nhận tính năng mới và các bản sửa lỗi. Khi cập nhật, dữ liệu của bạn (Kinh Thánh, Ghi chú, Sổ tay, Phiên Thờ Phượng) **không bị mất** — chúng nằm trong thư mục dữ liệu riêng, không nằm trong thư mục cài đặt.
-:::
+**Linux.** Với AppImage, cấp quyền thực thi (`chmod +x Koinonia-Bible-3.1.0-linux-x86_64.AppImage`) rồi chạy. Với Ubuntu/Debian, cài gói `.deb` bằng trình quản lý gói hoặc `sudo apt install ./Koinonia-Bible-3.1.0-linux-amd64.deb`.
 
----
+## Lần mở đầu tiên
 
-## Lần mở đầu tiên — 5 phút làm quen
+Koinonia mở thẳng vào Studio. Năm việc sau đây giúp bạn thiết lập trong khoảng mười phút.
 
-Khi mở app, bạn sẽ thấy **màn hình Đọc Kinh Thánh**. Hãy thử đúng 5 việc sau, theo thứ tự:
+1. **Tạo một Phiên Thờ Phượng.** Bấm biểu tượng Phiên trên thanh tiêu đề Studio, đặt tên theo ngày, chọn **Mở trong Trình Chiếu**. Mọi slide từ đây được lưu vào file của Phiên đó. Xem [Phiên Thờ Phượng](/guide/projects).
+2. **Khai báo màn chiếu.** Cắm máy chiếu hoặc TV, mở **Cài đặt → Màn hình xuất**, gán Màn hình chính vào đúng màn vật lý và chọn tỉ lệ khung (16:9 cho phần lớn máy chiếu và TV hiện nay). Xem [Màn hình xuất](/guide/outputs).
+3. **Chọn thiết kế mặc định.** Trong **Cài đặt → Cài đặt mặc định**, chọn chủ đề cho Phiên. Slide sinh ra từ đây dùng màu, phông và nền của chủ đề đó.
+4. **Sinh vài slide thử.** Bấm **Thêm nội dung**, chọn tab **Kinh Thánh** hoặc **Nhập hàng loạt**, sinh một bài hát hay vài câu Kinh Thánh. Xem [Thêm nội dung](/guide/content).
+5. **Chiếu thử.** Bấm **Điều khiển** để mở cửa sổ Điều khiển, bấm nút chiếu, rồi bấm một slide. Xem [Cửa sổ Điều khiển](/guide/controller).
 
-1. **Chọn sách** — bấm nút tên sách ở dải bên phải, hộp thoại chọn sách mở ra, các sách được nhóm theo thể loại và tô màu. Chọn *Sáng Thế Ký*.
-2. **Chọn chương** — bấm số 1 trong lưới số chương.
-3. **Chọn câu** — bấm vào một câu bất kỳ. Câu sẽ được tô màu và tự xuất hiện trong tab **🔖 Đã chọn**.
-4. **Chỉnh cỡ chữ** — bấm **A+** trên thanh công cụ trên cùng. Chữ Kinh Thánh to lên ngay lập tức và ghi nhớ cho lần mở sau.
-5. **Mở Trình Chiếu** — bấm **🎬 Trình Chiếu** ở thanh công cụ. Câu vừa chọn đã được tạo sẵn thành slide.
+## Đọc tiếp theo vai trò
 
-Nếu 5 việc trên chạy đúng, ứng dụng của bạn đã hoạt động bình thường.
-
----
-
-## Nên học theo thứ tự nào?
-
-Tùy vai trò của bạn trong Hội Thánh:
-
-### Nếu bạn là người **soạn bài giảng / dạy Kinh Thánh**
-
-1. [Đọc Kinh Thánh](/guide/reader) → 2. [Tìm kiếm](/guide/search) → 3. [Ghi chú & Nhãn](/guide/notes) → 4. [Sổ tay bài học](/guide/notebook)
-
-Bốn bài này đủ để bạn soạn trọn một bài giảng và tự sinh ra bộ slide, **không cần biết gì về Studio**.
-
-### Nếu bạn là người **chuẩn bị slide cho buổi nhóm**
-
-1. [Bản đồ ứng dụng](/guide/app-map) → 2. [Phiên Thờ Phượng](/guide/projects) → 3. [Trình Chiếu (Studio)](/guide/studio) → 4. [Slide & Canvas](/guide/slides) → 5. [Nhóm & Khóa Nhóm](/guide/groups) → 6. [Thư viện Mẫu](/guide/model-library)
-
-### Nếu bạn là người **vận hành máy chiếu ngày Chúa nhật**
-
-1. [Bản đồ ứng dụng](/guide/app-map) → 2. [Màn hình xuất & Luồng màn hình](/guide/outputs) → 3. [Cửa sổ Điều khiển](/guide/controller) → 4. [Lớp phủ](/guide/overlays) → 5. [Quy trình & Checklist Chúa nhật](/guide/service-checklist)
-
-### Nếu bạn là **mục sư / người hát dẫn cầm điện thoại**
-
-Chỉ cần đúng một bài: [Điều khiển từ xa bằng điện thoại](/guide/remote).
-
----
-
-## Bài thực hành số 0
-
-> Mở app, tạo thói quen đầu tiên: chọn 3 câu Kinh Thánh bạn yêu thích, mở **🎬 Trình Chiếu**, bấm **Phát** để thấy chúng hiện lên toàn màn hình, rồi bấm **Tắt màn hình chiếu**. Chưa cần hiểu gì thêm — chỉ cần biết rằng từ câu Kinh Thánh đến màn hình chiếu chỉ mất vài giây.
-
-Xong bài này, sang [Bản đồ ứng dụng](/guide/app-map) để hiểu toàn cảnh trước khi đi sâu.
+| Bạn là | Nên đọc |
+|---|---|
+| Người soạn bài giảng | [Đọc Kinh Thánh](/guide/reader), [Ghi chú & Chủ đề](/guide/notes), [Sổ tay bài học](/guide/notebook) |
+| Người chuẩn bị slide | [Studio](/guide/studio), [Thêm nội dung](/guide/content), [Bố cục & Chủ đề](/guide/design), [Nhóm & Khoá Nhóm](/guide/groups) |
+| Người vận hành máy chiếu | [Màn hình xuất](/guide/outputs), [Cửa sổ Điều khiển](/guide/controller), [Lớp phủ](/guide/overlays), [Checklist buổi nhóm](/guide/service-checklist) |
+| Mục sư, người hát dẫn | [Điều khiển bằng điện thoại](/guide/remote) |

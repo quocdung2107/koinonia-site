@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Koinonia Bible
-description: Đọc và trình chiếu Kinh Thánh — đa màn hình, đồng bộ, phân quyền rõ ràng.
+description: "Koinonia Bible 3.1: đọc Kinh Thánh, soạn bài và trình chiếu nhiều màn hình cho Hội Thánh. Miễn phí cho Windows, macOS và Linux."
 ---
 
 <ClientOnly>
