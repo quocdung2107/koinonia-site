@@ -89,17 +89,10 @@ html.koinonia-dark-home .VPContent .vp-doc.container {
   padding: 0 !important;
 }
 
-/* Trang Sản phẩm: nhiều thẻ nên dùng khung rộng hơn trang chữ. */
-@media (min-width: 960px) {
-  .products-page .VPDoc:not(.has-sidebar) .container,
-  .products-page .VPDoc:not(.has-sidebar) .content {
-    max-width: 992px;
-  }
-}
-
 /* Thanh trên cùng có tám mục: thu khoảng cách ở máy tính bảng cho khỏi tràn. */
 @media (min-width: 768px) and (max-width: 1039px) {
-  .VPNavBarMenu .VPNavBarMenuLink {
+  .VPNavBarMenu .VPNavBarMenuLink,
+  .VPNavBarMenu .VPNavBarMenuGroup .button {
     padding: 0 6px;
   }
 }

@@ -5,7 +5,7 @@
 
 Đọc bộ chuẩn trong repo app (data/standard, data/reference/book-names), ghi:
   - <thư mục xuất>/<MÃ>.zip : <MÃ>.xml, <MÃ>.books.json, DOC-TRUOC.txt
-  - docs/.vitepress/data/bible-packs.json : danh mục trang /san-pham đọc
+  - docs/.vitepress/data/bible-packs.json : danh mục trang /products/bibles đọc
 
 Số câu, cỡ tệp, SHA-256 và câu mẫu đều lấy từ chính tệp đã dựng, không gõ tay.
 Chỉ dùng thư viện chuẩn của Python.
@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CATALOG = ROOT / "docs/.vitepress/data/bible-packs.json"
 EDITION = "2026-12-25"  # ngày của bộ chuẩn trong repo app
-SAMPLE = (43, 3, 16)  # Giăng 3:16
+SAMPLE = (40, 11, 28)  # Ma-thi-ơ 11:28: ngắn và khác nhau rõ giữa các bản
 
 PD = "Public Domain"
 BY_SA = "CC BY-SA 4.0"
@@ -123,7 +123,7 @@ def build(app, out, pack, numbering):
     data = path.read_bytes()
     file = dict(file=path.name, bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
     return file, dict(lang=root.get("lang"), copyright=copyright_, verses=sum(bool(v) for v in verses.values()),
-                      scope="full" if len(books) == 66 else "nt", sample=verses[SAMPLE])
+                      scope="full" if len(books) == 66 else "nt", sample=re.sub('[“”„]', '', verses[SAMPLE]))
 
 
 def main():

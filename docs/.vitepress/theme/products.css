@@ -1,0 +1,151 @@
+/* Phần chung của nhóm trang /products. Màu và chữ lấy theo trang chủ
+   (HomeExperience.vue): than đen, kem, đất nung và các màu tín hiệu. */
+html.koinonia-dark-home:has(.kp) {
+  --vp-c-brand-1: #cf9b3f;
+  --vp-c-brand-2: #e0b562;
+}
+
+.kp {
+  --text-1: #f4f1ea;
+  --text-2: #a8a294;
+  --line: #262420;
+  --line-2: #3a362f;
+  --c-create: #c1622f;
+  --c-control: #8d9c7d;
+  --c-tv: #cf9b3f;
+  --c-band: #b58aa3;
+  --pad: clamp(20px, 5vw, 56px);
+
+  background: #0c0c0d;
+  color: var(--text-2);
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.kp h1,
+.kp h2,
+.kp h3 {
+  margin: 0;
+  color: var(--text-1);
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.kp h1 {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-size: clamp(2.7rem, 7vw, 5.4rem);
+  font-weight: 800;
+  line-height: 1.16;
+  text-transform: uppercase;
+}
+
+.kp p {
+  margin: 0;
+}
+
+.kp b,
+.kp code {
+  color: var(--text-1);
+  font-weight: 600;
+}
+
+.kp p a,
+.kp .alt {
+  color: var(--text-1);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.kp a:focus-visible,
+.kp button:focus-visible {
+  outline: 2px solid var(--c-tv);
+  outline-offset: 3px;
+}
+
+.kp-btn {
+  display: inline-block;
+  padding: 11px 22px;
+  border: 1px solid #6d675b;
+  color: var(--text-1);
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.kp-btn:hover {
+  border-color: var(--text-1);
+}
+
+.kp-btn--main {
+  border-color: var(--text-1);
+  background: var(--text-1);
+  color: #100b08;
+}
+
+.kp-btn--main:hover {
+  border-color: var(--c-create);
+  background: var(--c-create);
+  color: #fff;
+}
+
+.kp-soon {
+  flex: none;
+  padding-top: 3px;
+  color: var(--c-tv);
+  font-weight: 600;
+}
+
+.kp-end {
+  max-width: 1240px;
+  margin: 0 auto !important;
+  padding: 0 var(--pad) 72px;
+}
+
+/* Khối "mở trong Koinonia" dùng chung cho trang bài hát và trang Kinh Thánh. */
+.kp .how {
+  margin-top: 72px;
+  padding: 36px clamp(22px, 4vw, 44px) 38px;
+  background: #1b1815;
+}
+
+.kp .how h2 {
+  font-size: 1.6rem;
+}
+
+.kp .how ol {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 28px;
+  margin: 22px 0 26px;
+  padding: 0;
+  counter-reset: how;
+  list-style: none;
+}
+
+.kp .how li {
+  padding-top: 14px;
+  border-top: 3px solid var(--c-tv);
+  counter-increment: how;
+}
+
+.kp .how li::before {
+  content: counter(how) '. ';
+  color: var(--text-1);
+  font-weight: 700;
+}
+
+.kp .how > p {
+  max-width: 74ch;
+}
+
+@media (max-width: 860px) {
+  .kp .how ol {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}

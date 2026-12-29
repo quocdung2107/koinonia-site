@@ -1,81 +1,142 @@
 import catalog from './bible-packs.json'
 
 /**
- * Dữ liệu trang Sản phẩm (/products).
+ * Dữ liệu cho nhóm trang Sản phẩm (/products/...).
  *
- * THÊM MỘT MÓN: thêm một mục vào `scripts` hoặc `videos` bên dưới, không cần
- * sửa giao diện. Thẻ tự ghi "Sắp có" cho tới khi mục đó có `file` hoặc
- * `youtube`, nên chỉ điền hai trường này khi file hay video đã mở được.
+ * THÊM BÀI HÁT MẪU: thêm một mục vào `songs`, đặt ảnh bìa 16:9 vào
+ * docs/public/products/. Có `file` thì hiện nút tải, chưa có thì ghi "Sắp có".
+ *
+ * THÊM VIDEO: điền `youtube` cho bài tương ứng trong `lessons`.
  *
  * GÓI KINH THÁNH: `bible-packs.json` do tools/bible-packs/build.py sinh ra,
  * không sửa tay. Đăng các file .zip xong thì điền `packBaseUrl`.
  */
 
-export interface ProductItem {
-  id: string
+/* ---------- Bốn bước làm quen ---------- */
+
+export interface Step {
+  link: string
+  /** Tên ngắn trên thanh bước. */
+  short: string
   title: string
   text: string
-  /** Bài hướng dẫn chữ liên quan, luôn có. */
-  guide: { text: string; link: string }
-  /** Gói tải về (.kgroup). */
+  cta: string
+}
+
+export const steps: Step[] = [
+  {
+    link: '/download',
+    short: 'Cài ứng dụng',
+    title: 'Cài Koinonia',
+    text: 'Miễn phí cho Windows, macOS và Linux. Mở lên là vào thẳng Studio, có sẵn Kinh Thánh 1925 và King James.',
+    cta: 'Tới trang tải'
+  },
+  {
+    link: '/products/bibles',
+    short: 'Thêm Kinh Thánh',
+    title: 'Thêm Kinh Thánh cho ngôn ngữ của bạn',
+    text: 'Số câu giữa các bản được xếp khớp nhau, nên hai hay ba ngôn ngữ lên màn chiếu cùng lúc vẫn đúng câu.',
+    cta: 'Chọn bản dịch'
+  },
+  {
+    link: '/products/slides',
+    short: 'Chạy bài hát mẫu',
+    title: 'Chạy thử một bài hát có kịch bản',
+    text: 'Tải một bài mẫu, mở trong Studio và bấm Chạy. Slide tự chuyển đúng đoạn, đúng điệp khúc.',
+    cta: 'Xem bài hát mẫu'
+  },
+  {
+    link: '/products/videos',
+    short: 'Học vận hành',
+    title: 'Tự vận hành một buổi nhóm',
+    text: 'Sáu bài ngắn, từ khai báo màn chiếu tới bấm slide bằng điện thoại.',
+    cta: 'Xem các bài học'
+  }
+]
+
+/* ---------- Bài hát mẫu ---------- */
+
+export interface Song {
+  id: string
+  title: string
+  /** Ảnh bìa 16:9 trong docs/public, tốt nhất là ảnh chụp slide bìa của bài. */
+  cover: string
+  /** Điều người mới học được khi chạy bài này. */
+  learn: string
   file?: { url: string; size: string }
-  /** Mã video YouTube, vd "dQw4w9WgXcQ" trong youtube.com/watch?v=dQw4w9WgXcQ. */
+}
+
+export const songs: Song[] = [
+  {
+    id: 'amazing-grace',
+    title: 'Amazing Grace',
+    cover: '/products/amazing-grace.webp',
+    learn: 'Chạy lần lượt từng đoạn. Nên mở bài này trước.'
+  },
+  {
+    id: 'blessed-assurance',
+    title: 'Blessed Assurance',
+    cover: '/products/blessed-assurance.webp',
+    learn: 'Điệp khúc soạn một lần, tự quay lại sau mỗi đoạn.'
+  },
+  {
+    id: 'silent-night',
+    title: 'Silent Night',
+    cover: '/products/silent-night.webp',
+    learn: 'Lời đổi theo file nhạc, không cần người bấm.'
+  },
+  {
+    id: 'song-list',
+    title: 'Danh sách bài hát',
+    cover: '/products/song-list.webp',
+    learn: 'Bấm tên bài để chạy, hết bài tự về lại danh sách.'
+  }
+]
+
+/* ---------- Bài học ---------- */
+
+export interface Lesson {
+  title: string
+  text: string
+  guide: string
+  /** Mã video YouTube: phần sau "watch?v=" trong địa chỉ video. */
   youtube?: string
 }
 
-export const scripts: ProductItem[] = [
+export const lessons: Lesson[] = [
   {
-    id: 'bai-hat-diep-khuc',
-    title: 'Bài hát có điệp khúc lặp',
-    text: 'Mỗi đoạn một slide, điệp khúc tự quay lại đúng chỗ, lặp tới khi người vận hành bấm Thoát vòng.',
-    guide: { text: 'Cách tạo vùng lặp', link: '/guide/group-playback#tao-kich-ban' }
+    title: 'Mở Phiên đầu tiên',
+    text: 'Cài đặt, tạo Phiên và chọn thiết kế mặc định.',
+    guide: '/guide/getting-started'
   },
   {
-    id: 'slide-theo-nhac',
-    title: 'Slide đổi theo bản nhạc',
-    text: 'File nhạc làm đồng hồ, mỗi slide gắn một mốc trong bài nên lời hiện đúng lúc.',
-    guide: { text: 'Cách đánh mốc nhạc', link: '/guide/group-playback#nhac-lam-đong-ho' }
+    title: 'Đưa nội dung lên slide',
+    text: 'Sinh slide từ câu Kinh Thánh, lời bài hát hoặc PowerPoint.',
+    guide: '/guide/content'
   },
   {
-    id: 'thong-bao-truoc-gio-nhom',
-    title: 'Thông báo chạy vòng',
-    text: 'Chuỗi thông báo tự chuyển trang và chạy lại từ đầu trong lúc chờ giờ nhóm.',
-    guide: { text: 'Cách đặt thời gian giữ', link: '/guide/group-playback#tao-kich-ban' }
+    title: 'Nạp thêm bản dịch',
+    text: 'Chọn file, đọc báo cáo kiểm tra rồi nạp.',
+    guide: '/guide/bible-data'
   },
   {
-    id: 'danh-sach-bai-hat',
-    title: 'Danh sách bài hát bấm để chạy',
-    text: 'Một slide liệt kê các bài. Bấm tên bài thì bài đó chạy, hết bài tự về lại danh sách.',
-    guide: { text: 'Cách gắn liên kết', link: '/guide/group-playback#lien-ket-tren-slide' }
+    title: 'Chạy bài hát có kịch bản',
+    text: 'Sắp bước, đặt vùng lặp và chạy theo nhạc.',
+    guide: '/guide/group-playback'
+  },
+  {
+    title: 'Chiếu nhiều màn hình',
+    text: 'Màn chính, màn song ngữ và màn ban hát, mỗi nơi một nội dung.',
+    guide: '/guide/outputs'
+  },
+  {
+    title: 'Bấm slide bằng điện thoại',
+    text: 'Kết nối bằng mã QR, chia vai trò cho từng người.',
+    guide: '/guide/remote'
   }
 ]
 
-export const videos: ProductItem[] = [
-  {
-    id: 'cai-dat',
-    title: 'Cài đặt và bắt đầu',
-    text: 'Từ lúc tải về tới khi câu Kinh Thánh đầu tiên lên màn chiếu.',
-    guide: { text: 'Đọc bài hướng dẫn', link: '/guide/getting-started' }
-  },
-  {
-    id: 'nap-ban-dich',
-    title: 'Nạp một bản dịch Kinh Thánh',
-    text: 'Chọn file, xem báo cáo kiểm tra rồi nạp.',
-    guide: { text: 'Đọc bài hướng dẫn', link: '/guide/bible-data' }
-  },
-  {
-    id: 'kich-ban',
-    title: 'Tạo kịch bản cho một Nhóm slide',
-    text: 'Sắp bước, tạo vùng lặp và chạy theo nhạc.',
-    guide: { text: 'Đọc bài hướng dẫn', link: '/guide/group-playback' }
-  },
-  {
-    id: 'nhieu-man-hinh',
-    title: 'Chiếu nhiều màn hình',
-    text: 'Đặt nội dung riêng cho màn chính, màn song ngữ và màn ban hát.',
-    guide: { text: 'Đọc bài hướng dẫn', link: '/guide/outputs' }
-  }
-]
+/* ---------- Gói Kinh Thánh ---------- */
 
 export interface PackFile {
   file: string
@@ -92,9 +153,8 @@ export interface BiblePack {
   license: string
   copyright: string
   scope: string
-  /** Giăng 3:16 của bản này, dùng cho khung xem thử. */
+  /** Ma-thi-ơ 11:28 của bản này. */
   sample: string
-  /** Lưu ý riêng của bản, hiện ngay trên thẻ. */
   note?: string
   /** Không có `download` nghĩa là bản đi kèm sẵn trong ứng dụng. */
   download?: PackFile
@@ -102,8 +162,9 @@ export interface BiblePack {
 }
 
 /**
- * Nơi đặt các file .zip, không có dấu / ở cuối. Để trống thì mọi gói ghi "Sắp có".
- * Vd: https://github.com/quocdung2107/koinonia-site/releases/download/kinh-thanh-2026-12-25
+ * Nơi đặt các file .zip, không có dấu / ở cuối. Để trống thì trang báo các gói
+ * chưa mở tải. Vd:
+ * https://github.com/quocdung2107/koinonia-site/releases/download/kinh-thanh-2026-12-25
  */
 export const packBaseUrl = ''
 
@@ -117,8 +178,7 @@ const bundled: BiblePack[] = [
     license: 'Public Domain',
     copyright: 'Public domain',
     scope: 'full',
-    sample:
-      'Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.'
+    sample: 'Hỡi những kẻ mệt mỏi và gánh nặng, hãy đến cùng ta, ta sẽ cho các ngươi được yên nghỉ.'
   },
   {
     id: 'KJV1769',
@@ -129,8 +189,7 @@ const bundled: BiblePack[] = [
     license: 'Public Domain',
     copyright: 'Public domain',
     scope: 'full',
-    sample:
-      'For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.'
+    sample: 'Come unto me, all ye that labour and are heavy laden, and I will give you rest.'
   }
 ]
 
@@ -138,7 +197,21 @@ const notes: Record<string, string> = {
   POV1895: 'Koinonia 3.1.0 chưa hỗ trợ chữ viết từ phải sang trái trên slide.'
 }
 
-// Các bản cùng ngôn ngữ đứng cạnh nhau, bản đi kèm đứng trước.
-const all: BiblePack[] = [...bundled, ...catalog.packs.map((p) => ({ ...p, note: notes[p.id] }))]
-const languages = [...new Set(all.map((p) => p.language))]
-export const biblePacks = languages.flatMap((l) => all.filter((p) => p.language === l))
+export const biblePacks: BiblePack[] = [
+  ...bundled,
+  ...catalog.packs.map((p) => ({ ...p, note: notes[p.id] }))
+]
+
+/** Tên ngôn ngữ viết bằng chính ngôn ngữ đó, theo thứ tự hiện trên trang. */
+export const languages = [
+  { lang: 'vi', name: 'Tiếng Việt' },
+  { lang: 'en', name: 'English' },
+  { lang: 'es', name: 'Español' },
+  { lang: 'ko', name: '한국어' },
+  { lang: 'zh', name: '中文' },
+  { lang: 'uk', name: 'Українська' },
+  { lang: 'ru', name: 'Русский' },
+  { lang: 'pl', name: 'Polski' },
+  { lang: 'de', name: 'Deutsch' },
+  { lang: 'fa', name: 'فارسی' }
+]

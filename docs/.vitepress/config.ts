@@ -47,7 +47,13 @@ export default defineConfig({
 
       {
         text: "Sản phẩm",
-        link: "/products",
+        activeMatch: "/products/",
+        items: [
+          { text: "Làm quen từng bước", link: "/products/" },
+          { text: "Kinh Thánh theo ngôn ngữ", link: "/products/bibles" },
+          { text: "Bài hát mẫu có kịch bản", link: "/products/slides" },
+          { text: "Video hướng dẫn", link: "/products/videos" },
+        ],
       },
 
       {

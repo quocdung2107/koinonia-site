@@ -9,6 +9,8 @@ Koinonia Bible miễn phí cho cá nhân, Hội Thánh và mục đích phi lợ
 
 <DownloadCard />
 
+<BibleNextStep />
+
 ## Chọn bản nào
 
 | Hệ điều hành | Nên dùng | Ghi chú |
@@ -19,7 +21,7 @@ Koinonia Bible miễn phí cho cá nhân, Hội Thánh và mục đích phi lợ
 
 ## Có gì trong gói cài
 
-Gói cài mang sẵn hai bản Kinh Thánh: **Kinh Thánh Tiếng Việt 1925 (VIET1925)** và **King James Version 1769 (KJV1769)**. Bạn nạp thêm bản dịch khác từ file XML trong **Cài đặt → Kinh Thánh**, xem [Bản dịch Kinh Thánh](/guide/bible-data).
+Gói cài mang sẵn hai bản Kinh Thánh: **Kinh Thánh Tiếng Việt 1925 (VIET1925)** và **King James Version 1769 (KJV1769)**. Bản dịch cho ngôn ngữ khác có ở trang [Kinh Thánh theo ngôn ngữ](/products/bibles), nạp vào trong **Cài đặt → Kinh Thánh**.
 
 Ngoài ra còn có 87 họ phông chữ dùng được cả trên màn chiếu lẫn điện thoại, thư viện 166 hình dựng sẵn và bộ mẫu nền động.
 

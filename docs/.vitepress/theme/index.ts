@@ -2,15 +2,19 @@ import DefaultTheme from 'vitepress/theme'
 import { useRoute, withBase } from 'vitepress'
 import { watch, onMounted } from 'vue'
 import './style.css'
+import './products.css'
 
 import Screenshots from './components/Screenshots.vue'
 import DownloadCard from './components/DownloadCard.vue'
 import WhyKoinonia from './components/WhyKoinonia.vue'
 import CommunitySongs from './components/CommunitySongs.vue'
 import HomeExperience from './components/HomeExperience.vue'
-import ProductShelf from './components/ProductShelf.vue'
-import ScriptDemo from './components/ScriptDemo.vue'
-import BiblePacks from './components/BiblePacks.vue'
+import ProductJourney from './components/products/ProductJourney.vue'
+import ProductPage from './components/products/ProductPage.vue'
+import BiblePacks from './components/products/BiblePacks.vue'
+import SongPacks from './components/products/SongPacks.vue'
+import VideoLessons from './components/products/VideoLessons.vue'
+import BibleNextStep from './components/products/BibleNextStep.vue'
 
 export default {
   extends: DefaultTheme,
@@ -28,8 +32,10 @@ export default {
     // đúng trong cả hai trường hợp.
     const route = useRoute()
     const syncHomeClass = () => {
+      // Nhóm trang Sản phẩm dùng chung tông tối của trang chủ.
+      const isProducts = route.path.startsWith(withBase('/products/'))
       const isHome = route.path === withBase('/') || route.path.endsWith('/index.html')
-      document.documentElement.classList.toggle('koinonia-dark-home', isHome)
+      document.documentElement.classList.toggle('koinonia-dark-home', isHome || isProducts)
     }
     onMounted(syncHomeClass)
     watch(() => route.path, syncHomeClass)
@@ -40,8 +46,11 @@ export default {
     app.component('WhyKoinonia', WhyKoinonia)
     app.component('CommunitySongs', CommunitySongs)
     app.component('HomeExperience', HomeExperience)
-    app.component('ProductShelf', ProductShelf)
-    app.component('ScriptDemo', ScriptDemo)
+    app.component('ProductJourney', ProductJourney)
+    app.component('ProductPage', ProductPage)
     app.component('BiblePacks', BiblePacks)
+    app.component('SongPacks', SongPacks)
+    app.component('VideoLessons', VideoLessons)
+    app.component('BibleNextStep', BibleNextStep)
   }
 }
