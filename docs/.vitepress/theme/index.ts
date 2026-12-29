@@ -8,6 +8,9 @@ import DownloadCard from './components/DownloadCard.vue'
 import WhyKoinonia from './components/WhyKoinonia.vue'
 import CommunitySongs from './components/CommunitySongs.vue'
 import HomeExperience from './components/HomeExperience.vue'
+import ProductShelf from './components/ProductShelf.vue'
+import ScriptDemo from './components/ScriptDemo.vue'
+import BiblePacks from './components/BiblePacks.vue'
 
 export default {
   extends: DefaultTheme,
@@ -37,5 +40,8 @@ export default {
     app.component('WhyKoinonia', WhyKoinonia)
     app.component('CommunitySongs', CommunitySongs)
     app.component('HomeExperience', HomeExperience)
+    app.component('ProductShelf', ProductShelf)
+    app.component('ScriptDemo', ScriptDemo)
+    app.component('BiblePacks', BiblePacks)
   }
 }

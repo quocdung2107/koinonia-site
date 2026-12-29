@@ -1,0 +1,251 @@
+{
+  "edition": "2026-12-25",
+  "packs": [
+    {
+      "id": "VCB2015",
+      "language": "Tiếng Việt",
+      "name": "Kinh Thánh Hiện Đại",
+      "year": "2015",
+      "license": "CC BY-SA 4.0",
+      "lang": "vi",
+      "copyright": "Copyright © 1982, 1987, 1994, 2005, 2015 by Biblica, Inc.",
+      "verses": 31102,
+      "scope": "full",
+      "sample": "Vì Đức Chúa Trời yêu thương nhân loại đến nỗi hy sinh Con Một của Ngài, để tất cả những người tin nhận Con đều không bị hư vong nhưng được sự sống vĩnh cửu.",
+      "download": {
+        "file": "VCB2015.zip",
+        "bytes": 1464299,
+        "sha256": "e088b39985a3d708da1c239cfaa0e52b5eb4eb08e28d50d3819d0cf0f5d426a9"
+      }
+    },
+    {
+      "id": "BSB2023",
+      "language": "Tiếng Anh",
+      "name": "Berean Standard Bible",
+      "year": "2023",
+      "license": "Public Domain",
+      "lang": "en",
+      "copyright": "Public domain từ 30/4/2023 (Bible Hub / Berean Bible)",
+      "verses": 31102,
+      "scope": "full",
+      "sample": "For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life.",
+      "download": {
+        "file": "BSB2023.zip",
+        "bytes": 1340575,
+        "sha256": "87ab970152f991935d048eecbf068ade9f0e6022182cfafb16304c5438599867"
+      }
+    },
+    {
+      "id": "WEB",
+      "language": "Tiếng Anh",
+      "name": "World English Bible",
+      "year": "",
+      "license": "Public Domain",
+      "lang": "en",
+      "copyright": "Public domain. \"World English Bible\" là nhãn hiệu: chỉ dùng tên này khi không sửa chữ.",
+      "verses": 31102,
+      "scope": "full",
+      "sample": "For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.",
+      "download": {
+        "file": "WEB.zip",
+        "bytes": 1326272,
+        "sha256": "1fc1f0c6bfe79bd789a1c5f317b2f32b947d4baedcf6d6e9f8d740ce39ffee9a"
+      }
+    },
+    {
+      "id": "RV1909",
+      "language": "Tiếng Tây Ban Nha",
+      "name": "Reina-Valera",
+      "year": "1909",
+      "license": "Public Domain",
+      "lang": "es",
+      "copyright": "Public domain",
+      "verses": 31102,
+      "scope": "full",
+      "sample": "Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.",
+      "download": {
+        "file": "RV1909.zip",
+        "bytes": 1359016,
+        "sha256": "bbede46b95b1f1e6f54a95ea38238cc365a413a6a7ad03659158be8cce524742"
+      },
+      "printDownload": {
+        "file": "RV1909-GIAY.zip",
+        "bytes": 1358039,
+        "sha256": "b6027b5c30c985df4378e9997e363aadc1aaea5c8df79a3e948002ab0f73f7b8"
+      }
+    },
+    {
+      "id": "KRV1961",
+      "language": "Tiếng Hàn",
+      "name": "개역한글",
+      "year": "1961",
+      "license": "Public Domain",
+      "lang": "ko",
+      "copyright": "© Korean Bible Society 1961; Hội Kinh Thánh Hàn Quốc ghi quyền kinh tế hết hạn ngày 31/12/2011",
+      "verses": 31102,
+      "scope": "full",
+      "sample": "하나님이 세상을 이처럼 사랑하사 독생자를 주셨으니 이는 저를 믿는 자마다 멸망치 않고 영생을 얻게 하려 하심이니라",
+      "download": {
+        "file": "KRV1961.zip",
+        "bytes": 1358423,
+        "sha256": "918459045675fea1648db2317127ec7403aa687111ff4369c380f8a2bc466057"
+      }
+    },
+    {
+      "id": "CUV1919",
+      "language": "Tiếng Hoa (phồn thể)",
+      "name": "和合本",
+      "year": "1919",
+      "license": "Public Domain",
+      "lang": "zh",
+      "copyright": "Public domain (bản 1919, chưa phải bản Tân Tiêu Điểm 1988)",
+      "verses": 31102,
+      "scope": "full",
+      "sample": "神愛世人，甚至將他的獨生子賜給他們，叫一切信他的，不至滅亡，反得永生。",
+      "download": {
+        "file": "CUV1919.zip",
+        "bytes": 1261235,
+        "sha256": "906d0f1d16aec81be2adc5d219c2d79d74c5e8b4f46c313a813c5347a149f962"
+      }
+    },
+    {
+      "id": "KULISH1905",
+      "language": "Tiếng Ukraina",
+      "name": "Біблія (Куліш, Нечуй-Левицький, Пулюй)",
+      "year": "1905",
+      "license": "Public Domain",
+      "lang": "uk",
+      "copyright": "Public domain",
+      "verses": 31102,
+      "scope": "full",
+      "sample": "Так бо полюбив Бог сьвіт, що Сина свого єдинородного дав, щоб кожен, віруючий в Него, не погиб, а мав життє вічнє.",
+      "download": {
+        "file": "KULISH1905.zip",
+        "bytes": 1672776,
+        "sha256": "7c536669e53e80e3d115778f37834cbd85b91f0f10a0fe25127b7042c8d8676a"
+      },
+      "printDownload": {
+        "file": "KULISH1905-GIAY.zip",
+        "bytes": 1670717,
+        "sha256": "e3d346868b87700d2e48f242fb5680f1fa4b390275874a73ed4363123e72841d"
+      }
+    },
+    {
+      "id": "NPU2022",
+      "language": "Tiếng Ukraina",
+      "name": "Новий Переклад Українською",
+      "year": "2022",
+      "license": "CC BY-SA 4.0",
+      "lang": "uk",
+      "copyright": "Copyright © 2022 by Biblica, Inc.",
+      "verses": 7957,
+      "scope": "nt",
+      "sample": "Бо так полюбив Бог світ, що віддав Свого Єдинородного Сина, щоб кожний, хто вірує в Нього, не загинув, але мав життя вічне.",
+      "download": {
+        "file": "NPU2022.zip",
+        "bytes": 401879,
+        "sha256": "3b709ad6bb78a4982321e6c2578f4eb5a2c988d4dcdd53ad2e397fc7fc43144d"
+      }
+    },
+    {
+      "id": "RUSV1876",
+      "language": "Tiếng Nga",
+      "name": "Синодальный перевод",
+      "year": "1876",
+      "license": "Public Domain",
+      "lang": "ru",
+      "copyright": "Public domain (bản dịch 1876)",
+      "verses": 31102,
+      "scope": "full",
+      "sample": "Ибо так возлюбил Бог мир, что отдал Сына Своего Единородного, дабы всякий верующий в Него, не погиб, но имел жизнь вечную.",
+      "download": {
+        "file": "RUSV1876.zip",
+        "bytes": 1601377,
+        "sha256": "b3629a3fad621e2df5ed58a9093cd982e7d174b391e692b38821e14679c2f29f"
+      },
+      "printDownload": {
+        "file": "RUSV1876-GIAY.zip",
+        "bytes": 1591859,
+        "sha256": "1ce2b2866df711bdf2ff20f19485c930318a8f189a143bc186cd842b4f79aea6"
+      }
+    },
+    {
+      "id": "PBG1881",
+      "language": "Tiếng Ba Lan",
+      "name": "Biblia Gdańska",
+      "year": "1881",
+      "license": "Public Domain",
+      "lang": "pl",
+      "copyright": "Public domain",
+      "verses": 31102,
+      "scope": "full",
+      "sample": "Albowiem tak Bóg umiłował świat, że Syna swego jednorodzonego dał, aby każdy, kto weń wierzy, nie zginął, ale miał żywot wieczny.",
+      "download": {
+        "file": "PBG1881.zip",
+        "bytes": 1447555,
+        "sha256": "a3126e882207ddee21972dc860cf8d1b392a97ce07daf8c9c1f8085a695b1ae9"
+      },
+      "printDownload": {
+        "file": "PBG1881-GIAY.zip",
+        "bytes": 1442655,
+        "sha256": "1a54da6e206a3728184b98fa111a5b29e684297f4742a4e67c79acff4b0f5bb3"
+      }
+    },
+    {
+      "id": "SZ2016",
+      "language": "Tiếng Ba Lan",
+      "name": "Słowo Życia",
+      "year": "2016",
+      "license": "CC BY-SA 4.0",
+      "lang": "pl",
+      "copyright": "Copyright © 1991, 2005, 2016 by Biblica, Inc.",
+      "verses": 7957,
+      "scope": "nt",
+      "sample": "Tak bowiem Bóg ukochał świat, że oddał swojego jedynego Syna, aby każdy, kto Mu uwierzy, nie zginął, ale miał życie wieczne.",
+      "download": {
+        "file": "SZ2016.zip",
+        "bytes": 390909,
+        "sha256": "6e750fb1b89242ccefa2b4e0cd1d84a9fc9e09d83ccdeaee7dd808c39c46f019"
+      }
+    },
+    {
+      "id": "LUTH1912",
+      "language": "Tiếng Đức",
+      "name": "Lutherbibel",
+      "year": "1912",
+      "license": "Public Domain",
+      "lang": "de",
+      "copyright": "Public domain",
+      "verses": 31102,
+      "scope": "full",
+      "sample": "Also hat Gott die Welt geliebt, daß er seinen eingeborenen Sohn gab, auf daß alle, die an ihn glauben, nicht verloren werden, sondern das ewige Leben haben.",
+      "download": {
+        "file": "LUTH1912.zip",
+        "bytes": 1421018,
+        "sha256": "d7421850ab084bcc5bd414afd05242dc446f7b69a3629b5ed38e06fb78a60768"
+      },
+      "printDownload": {
+        "file": "LUTH1912-GIAY.zip",
+        "bytes": 1412949,
+        "sha256": "ebfb54ff21bced34cadc157703cfe659738e933b20ab269537458988b9516dd2"
+      }
+    },
+    {
+      "id": "POV1895",
+      "language": "Tiếng Ba Tư",
+      "name": "ترجمه قدیم",
+      "year": "1895",
+      "license": "Public Domain",
+      "lang": "fa",
+      "copyright": "Public domain",
+      "verses": 31102,
+      "scope": "full",
+      "sample": "زیرا خدا جهان را اینقدر محبّت نمود که پسر یگانه خود را داد تا هر که بر او ایمان آورد، هلاک نگردد بلکه حیات جاودانی یابد.",
+      "download": {
+        "file": "POV1895.zip",
+        "bytes": 1491788,
+        "sha256": "3e9ae7d1da5d8119cfe20c1d8fe76b34ab55a6836889840ee5a14e2300c4f0c3"
+      }
+    }
+  ]
+}

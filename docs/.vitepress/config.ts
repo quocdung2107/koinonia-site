@@ -46,6 +46,11 @@ export default defineConfig({
       },
 
       {
+        text: "Sản phẩm",
+        link: "/products",
+      },
+
+      {
         text: "Hướng dẫn",
         link: "/guide/getting-started",
       },
