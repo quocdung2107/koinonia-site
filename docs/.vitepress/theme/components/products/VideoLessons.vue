@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import { withBase } from 'vitepress'
 import { lessons } from '../../../data/products'
+import { useI18n } from '../../../i18n/useI18n'
+
+const { t, link } = useI18n()
 
 // Trình phát YouTube chỉ được tải sau khi người xem bấm.
 const playing = ref(-1)
@@ -9,25 +11,25 @@ const anyVideo = lessons.some((l) => l.youtube)
 </script>
 
 <template>
-  <p v-if="!anyVideo" class="wait">Video sẽ lần lượt có ở đây. Trong lúc chờ, bài nào cũng đã có hướng dẫn bằng chữ.</p>
+  <p v-if="!anyVideo" class="wait">{{ t.lessons.wait }}</p>
 
   <ol class="lessons">
     <li v-for="(l, i) in lessons" :key="l.guide">
       <span class="n" aria-hidden="true">{{ i + 1 }}</span>
       <div class="what">
-        <h2>{{ l.title }}</h2>
-        <p>{{ l.text }}</p>
+        <h2>{{ t.lessons.items[l.id].title }}</h2>
+        <p>{{ t.lessons.items[l.id].text }}</p>
         <iframe
           v-if="playing === i"
           :src="`https://www.youtube-nocookie.com/embed/${l.youtube}?autoplay=1`"
-          :title="l.title"
+          :title="t.lessons.items[l.id].title"
           allow="autoplay; encrypted-media; picture-in-picture"
           allowfullscreen
         />
       </div>
       <div class="go">
-        <button v-if="l.youtube && playing !== i" type="button" class="kp-btn kp-btn--main" @click="playing = i">Xem video</button>
-        <a class="kp-btn" :href="withBase(l.guide)">Đọc bài</a>
+        <button v-if="l.youtube && playing !== i" type="button" class="kp-btn kp-btn--main" @click="playing = i">{{ t.lessons.watch }}</button>
+        <a class="kp-btn" :href="link(l.guide)">{{ t.lessons.read }}</a>
       </div>
     </li>
   </ol>

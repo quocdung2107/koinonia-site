@@ -1,8 +1,11 @@
 import DefaultTheme from 'vitepress/theme'
-import { useRoute, withBase } from 'vitepress'
+import { useData } from 'vitepress'
 import { watch, onMounted } from 'vue'
 import './style.css'
 import './products.css'
+
+import { parsePage } from '../i18n'
+import Layout from './Layout.vue'
 
 import Screenshots from './components/Screenshots.vue'
 import DownloadCard from './components/DownloadCard.vue'
@@ -18,27 +21,23 @@ import BibleNextStep from './components/products/BibleNextStep.vue'
 
 export default {
   extends: DefaultTheme,
+  Layout,
   setup() {
-    // Trang chủ (route "/") dùng tông tối riêng — xem style.css khối
-    // "html.koinonia-dark-home". Toggle theo route thay vì hard-code
+    // Trang chủ và nhóm trang Sản phẩm dùng tông tối riêng — xem style.css
+    // khối "html.koinonia-dark-home". Toggle theo trang thay vì hard-code
     // trong CSS toàn cục để các trang Hướng dẫn/FAQ/Tải xuống/Cộng đồng
     // KHÔNG bị đổi màu theo.
     //
-    // route.path (phía client) LUÔN bao gồm tiền tố `base` (vd:
-    // "/koinonia-site/", không phải "/") — so sánh cứng với "/" chỉ đúng
-    // khi chạy dev server ở gốc, còn bản build thật (base có tiền tố,
-    // như khi deploy lên GitHub Pages) sẽ không bao giờ khớp, khiến trang
-    // chủ bị rơi về theme sáng mặc định. Dùng withBase('/') để so sánh
-    // đúng trong cả hai trường hợp.
-    const route = useRoute()
+    // So theo trang gốc (đã bỏ tiền tố ngôn ngữ và base) nên đúng cho mọi
+    // ngôn ngữ, cả khi chạy dev lẫn trên GitHub Pages.
+    const { page } = useData()
     const syncHomeClass = () => {
-      // Nhóm trang Sản phẩm dùng chung tông tối của trang chủ.
-      const isProducts = route.path.startsWith(withBase('/products/'))
-      const isHome = route.path === withBase('/') || route.path.endsWith('/index.html')
-      document.documentElement.classList.toggle('koinonia-dark-home', isHome || isProducts)
+      const { route } = parsePage(page.value.relativePath)
+      const dark = !page.value.isNotFound && (route === '/' || route.startsWith('/products/'))
+      document.documentElement.classList.toggle('koinonia-dark-home', dark)
     }
     onMounted(syncHomeClass)
-    watch(() => route.path, syncHomeClass)
+    watch(() => page.value.relativePath, syncHomeClass)
   },
   enhanceApp({ app }) {
     app.component('Screenshots', Screenshots)

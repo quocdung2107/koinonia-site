@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { ref, onMounted } from 'vue'
 import { site } from '../../site'
+import { useI18n } from '../../i18n/useI18n'
+
+const { t } = useI18n()
 
 interface CommunitySong {
   id: string
@@ -65,7 +68,7 @@ function downloadSong(song: CommunitySong) {
   const url = URL.createObjectURL(blob)
   const a = document.createElement('a')
   a.href = url
-  a.download = `${song.title.replace(/[\\/:*?"<>|]+/g, '') || 'bai-hat'}.txt`
+  a.download = `${song.title.replace(/[\\/:*?"<>|]+/g, '') || t.value.community.fileName}.txt`
   a.click()
   URL.revokeObjectURL(url)
 }
@@ -75,16 +78,12 @@ onMounted(loadSongs)
 
 <template>
   <section class="community-songs">
-    <div v-if="status === 'loading'" class="state-box">Đang tải danh sách bài hát…</div>
+    <div v-if="status === 'loading'" class="state-box">{{ t.community.loading }}</div>
 
-    <div v-else-if="status === 'error'" class="state-box error">
-      Chưa thể tải dữ liệu cộng đồng. Nếu bạn là quản trị viên, kiểm tra lại
-      <code>community.supabaseUrl</code> / <code>supabaseAnonKey</code> trong
-      <code>docs/.vitepress/site.ts</code>.
-    </div>
+    <div v-else-if="status === 'error'" class="state-box error" v-html="t.community.errorHtml" />
 
     <div v-else-if="status === 'empty'" class="state-box">
-      Chưa có bài hát nào được chia sẻ.
+      {{ t.community.empty }}
     </div>
 
     <div v-else class="grid">
@@ -99,9 +98,9 @@ onMounted(loadSongs)
 
         <div class="actions">
           <button class="ghost-btn" @click="copySong(song)">
-            {{ copiedId === song.id ? 'Đã sao chép ✓' : '📋 Sao chép' }}
+            {{ copiedId === song.id ? `${t.community.copied} ✓` : `📋 ${t.community.copy}` }}
           </button>
-          <button class="ghost-btn" @click="downloadSong(song)">⬇ Tải .txt</button>
+          <button class="ghost-btn" @click="downloadSong(song)">⬇ {{ t.community.download }}</button>
         </div>
       </article>
     </div>

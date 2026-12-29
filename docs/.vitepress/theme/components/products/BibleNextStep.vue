@@ -1,19 +1,21 @@
 <script setup lang="ts">
-import { withBase } from 'vitepress'
 import { biblePacks, languages, packBaseUrl } from '../../../data/products'
+import { useI18n } from '../../../i18n/useI18n'
+
+const { t, link } = useI18n()
 
 const added = biblePacks.filter((p) => p.download).length
 </script>
 
 <template>
-  <a class="step" :href="withBase('/products/bibles')">
+  <a class="step" :href="link('/products/bibles')">
     <span class="step__names">
       <span v-for="l in languages" :key="l.lang" :lang="l.lang">{{ l.name }}</span>
     </span>
-    <strong>Bước tiếp theo: thêm Kinh Thánh cho ngôn ngữ của bạn</strong>
+    <strong>{{ t.download.nextStep }}</strong>
     <span>
-      {{ added }} bản dịch miễn phí {{ packBaseUrl ? 'để tải về và nạp vào ứng dụng' : 'sắp mở tải' }}.
-      Xem danh sách →
+      {{ packBaseUrl ? t.download.nextStepReady(added) : t.download.nextStepSoon(added) }}
+      {{ t.download.nextStepLink }} →
     </span>
   </a>
 </template>

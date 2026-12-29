@@ -2,6 +2,9 @@
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import { withBase } from 'vitepress'
 import { site } from '../../site'
+import { useI18n } from '../../i18n/useI18n'
+
+const { t, link } = useI18n()
 
 /**
  * Trang chủ v2 — "Bản đồ tín hiệu".
@@ -39,7 +42,8 @@ interface ScreenSpec {
 }
 
 interface Beat {
-  id: string
+  /** Cũng là khoá của đoạn chữ trong `home` (i18n/vi.ts). */
+  id: 'open' | 'create' | 'control' | 'outputs' | 'present' | 'community' | 'end'
   kind: 'open' | 'content' | 'centered' | 'end'
   sectionStyle?: string
   stageStyle?: string
@@ -47,15 +51,13 @@ interface Beat {
   kwLines?: string[]
   kwHeadingStyle?: string
   kwStyle?: string
-  vi?: string
   screens?: ScreenSpec[]
 }
 
 const beats: Beat[] = [
   {
     id: 'open',
-    kind: 'open',
-    vi: 'Đọc Kinh Thánh, soạn bài và trình chiếu nhiều màn hình trong một ứng dụng dành cho Hội Thánh.'
+    kind: 'open'
   },
 
   {
@@ -64,7 +66,6 @@ const beats: Beat[] = [
     kwStyle: 'left:6%; top:20%; max-width:340px; --kw-color: var(--c-create);',
     tag: '01 · CREATE',
     kwLines: ['Create'],
-    vi: 'Dán lời bài hát, chọn câu Kinh Thánh hoặc viết dàn bài trong Sổ tay. Koinonia sinh slide theo bố cục và chủ đề của Phiên, tự chia dòng và thu chữ cho vừa khung.',
     screens: [
       {
         key: 'create-editor',
@@ -88,7 +89,6 @@ const beats: Beat[] = [
     kwStyle: 'left:6%; top:52%; max-width:380px; --kw-color: var(--c-control);',
     tag: '02 · CONTROL',
     kwLines: ['Control'],
-    vi: 'Cửa sổ Điều khiển trên máy tính, hoặc điện thoại trong cùng mạng Wi-Fi. Mỗi người được cấp vai trò và chỉ thấy những nút được phép.',
     screens: [
       {
         key: 'control-remote',
@@ -110,7 +110,6 @@ const beats: Beat[] = [
     kwHeadingStyle: 'font-size:clamp(2.2rem,5.4vw,4.2rem);',
     tag: '03 · OUTPUTS',
     kwLines: ['One signal.', 'Many screens.'],
-    vi: 'Một máy tính xuất ra máy chiếu, TV, màn hình ban nhạc và điện thoại. Luồng màn hình quyết định mỗi nơi hiện slide nào.',
     screens: [
       {
         key: 'outputs-band',
@@ -163,7 +162,6 @@ const beats: Beat[] = [
     kwStyle: 'left:38%; top:4%; --kw-color: var(--c-tv);',
     tag: '04 · PRESENT',
     kwLines: ['Present'],
-    vi: 'Một cú bấm Tiếp đưa mọi màn hình sang bước kế. Kịch bản theo Nhóm có thể chạy slide theo nhạc nền, hoạt cảnh và nền động chạy liền mạch giữa các slide.',
     screens: [
       {
         key: 'present-tv',
@@ -186,16 +184,17 @@ const beats: Beat[] = [
     id: 'community',
     kind: 'centered',
     tag: '05 · COMMUNITY',
-    kwLines: ['Built for', 'the church'],
-    vi: 'Giao diện tiếng Việt và tiếng Anh, tìm kiếm Kinh Thánh không dấu, chạy hoàn toàn trên máy. Miễn phí cho Hội Thánh và cộng đoàn Cơ Đốc.'
+    kwLines: ['Built for', 'the church']
   },
 
   {
     id: 'end',
-    kind: 'end',
-    vi: `Miễn phí · ${site.release.platform} · Phiên bản ${site.release.version}`
+    kind: 'end'
   }
 ]
+
+const text = (id: Beat['id']) =>
+  id === 'end' ? t.value.home.end(site.release.platform, site.release.version) : t.value.home[id]
 
 const containerRef = ref<HTMLElement | null>(null)
 const diagramRef = ref<HTMLElement | null>(null)
@@ -467,11 +466,11 @@ onBeforeUnmount(() => {
             <h2 v-else class="wordmark wordmark--sm">Download Koinonia</h2>
 
             <p v-if="beat.kind === 'open'" class="tagline-en">Create. Present. Connect.</p>
-            <p class="tagline-vi">{{ beat.vi }}</p>
+            <p class="tagline-vi">{{ text(beat.id) }}</p>
 
             <div v-if="beat.kind === 'end'" class="actions">
-              <a class="btn btn--primary" :href="withBase('/download')">Tải xuống</a>
-              <a class="btn btn--ghost" :href="withBase(site.links.docs)">Hướng dẫn</a>
+              <a class="btn btn--primary" :href="link('/download')">{{ t.home.download }}</a>
+              <a class="btn btn--ghost" :href="link(site.links.docs)">{{ t.home.guide }}</a>
             </div>
           </template>
 
@@ -481,7 +480,7 @@ onBeforeUnmount(() => {
               <h2 class="kw">
                 <span v-for="(line, li) in beat.kwLines" :key="li" class="kw-line">{{ line }}</span>
               </h2>
-              <p class="vi">{{ beat.vi }}</p>
+              <p class="vi">{{ text(beat.id) }}</p>
             </div>
           </template>
 
@@ -491,7 +490,7 @@ onBeforeUnmount(() => {
               <h2 class="kw" :style="beat.kwHeadingStyle">
                 <span v-for="(line, li) in beat.kwLines" :key="li" class="kw-line">{{ line }}</span>
               </h2>
-              <p class="vi">{{ beat.vi }}</p>
+              <p class="vi">{{ text(beat.id) }}</p>
             </div>
 
             <div

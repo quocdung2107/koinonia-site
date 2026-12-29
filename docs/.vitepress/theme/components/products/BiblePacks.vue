@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { withBase } from 'vitepress'
 import { biblePacks, languages, packBaseUrl, type BiblePack, type PackFile } from '../../../data/products'
+import { useI18n } from '../../../i18n/useI18n'
+
+const { t, link, lang } = useI18n()
 
 const picked = ref('')
 const groups = computed(() =>
@@ -11,13 +13,13 @@ const groups = computed(() =>
 )
 
 const href = (f: PackFile) => `${packBaseUrl}/${f.file}`
-const size = (f: PackFile) => `${(f.bytes / 1e6).toFixed(1).replace('.', ',')} MB`
+const size = (f: PackFile) => `${new Intl.NumberFormat(lang.value, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(f.bytes / 1e6)} MB`
 const isOpenLicense = (p: BiblePack) => p.license.startsWith('CC')
 </script>
 
 <template>
-  <div class="pick" role="group" aria-label="Lọc theo ngôn ngữ">
-    <button type="button" :aria-pressed="!picked" @click="picked = ''">Tất cả</button>
+  <div class="pick" role="group" :aria-label="t.bibles.filterLabel">
+    <button type="button" :aria-pressed="!picked" @click="picked = ''">{{ t.bibles.all }}</button>
     <button
       v-for="l in languages"
       :key="l.lang"
@@ -28,7 +30,7 @@ const isOpenLicense = (p: BiblePack) => p.license.startsWith('CC')
     >{{ l.name }}</button>
   </div>
 
-  <p v-if="!packBaseUrl" class="wait">Các gói đang được kiểm tra lần cuối và sẽ mở tải ngay tại đây.</p>
+  <p v-if="!packBaseUrl" class="wait">{{ t.bibles.wait }}</p>
 
   <section v-for="g in groups" :key="g.lang" class="lang">
     <h2 :lang="g.lang">{{ g.name }}</h2>
@@ -39,22 +41,22 @@ const isOpenLicense = (p: BiblePack) => p.license.startsWith('CC')
           <div>
             <h3 :lang="p.lang">{{ p.name }} {{ p.year }}</h3>
             <p>
-              {{ p.scope === 'full' ? 'Đủ 66 sách' : 'Chỉ Tân Ước' }}.
+              {{ p.scope === 'full' ? t.bibles.full : t.bibles.newTestament }}.
               <template v-if="isOpenLicense(p)">
                 {{ p.copyright }}
-                <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.vi" target="_blank" rel="noopener">{{ p.license }}</a>
+                <a :href="t.bibles.licenseUrl" target="_blank" rel="noopener">{{ p.license }}</a>
               </template>
               <template v-else>{{ p.license }}.</template>
-              {{ p.note }}
+              {{ t.bibles.notes[p.id] }}
             </p>
           </div>
           <div class="get">
-            <span v-if="!p.download" class="have">Có sẵn trong ứng dụng</span>
+            <span v-if="!p.download" class="have">{{ t.bibles.bundled }}</span>
             <template v-else-if="packBaseUrl">
-              <a class="kp-btn" :href="href(p.download)">Tải về · {{ size(p.download) }}</a>
-              <a v-if="p.printDownload" class="alt" :href="href(p.printDownload)">Số câu như sách in</a>
+              <a class="kp-btn" :href="href(p.download)">{{ t.products.download(size(p.download)) }}</a>
+              <a v-if="p.printDownload" class="alt" :href="href(p.printDownload)">{{ t.bibles.printNumbering }}</a>
             </template>
-            <span v-else class="kp-soon">Sắp có</span>
+            <span v-else class="kp-soon">{{ t.products.soon }}</span>
           </div>
         </div>
       </article>
@@ -62,17 +64,11 @@ const isOpenLicense = (p: BiblePack) => p.license.startsWith('CC')
   </section>
 
   <section class="how">
-    <h2>Nạp vào Koinonia</h2>
+    <h2>{{ t.bibles.howTitle }}</h2>
     <ol>
-      <li>Giải nén gói vừa tải. Bên trong có file <code>.xml</code> và file <code>.books.json</code>.</li>
-      <li>Vào <b>Cài đặt → Kinh Thánh</b>, bấm <b>Nạp bản dịch…</b> và chọn file <code>.xml</code>.</li>
-      <li>Ở phần tên sách, chọn <b>Dùng file JSON</b> và chọn file <code>.books.json</code>, rồi bấm nạp.</li>
+      <li v-for="s in t.bibles.howStepsHtml" :key="s" v-html="s" />
     </ol>
-    <p>
-      Các gói đã đối chiếu với kho văn bản công khai, chưa so từng câu với sách in. Hãy đọc thử vài đoạn quen thuộc
-      trước khi chiếu. Trang này chỉ có bản thuộc phạm vi công cộng hoặc giấy phép mở; bản khác thì Hội Thánh có quyền
-      dùng tự nạp theo <a :href="withBase('/guide/bible-data')">cùng cách</a>.
-    </p>
+    <p v-html="t.bibles.howNoteHtml(link)" />
   </section>
 </template>
 

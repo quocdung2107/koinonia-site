@@ -1,34 +1,32 @@
 <script setup lang="ts">
 import { withBase } from 'vitepress'
 import { songs } from '../../../data/products'
+import { useI18n } from '../../../i18n/useI18n'
+
+const { t, link } = useI18n()
 </script>
 
 <template>
   <div class="songs">
     <article v-for="s in songs" :key="s.id">
-      <img :src="withBase(s.cover)" width="1280" height="720" :alt="`Slide bìa: ${s.title}`" />
+      <img :src="withBase(s.cover)" width="1280" height="720" :alt="t.songs.coverAlt(t.songs.items[s.id].title)" />
       <div class="songs__row">
         <div>
-          <h2>{{ s.title }}</h2>
-          <p>{{ s.learn }}</p>
+          <h2>{{ t.songs.items[s.id].title }}</h2>
+          <p>{{ t.songs.items[s.id].learn }}</p>
         </div>
-        <a v-if="s.file" class="kp-btn kp-btn--main" :href="s.file.url">Tải về · {{ s.file.size }}</a>
-        <span v-else class="kp-soon">Sắp có</span>
+        <a v-if="s.file" class="kp-btn kp-btn--main" :href="s.file.url">{{ t.products.download(s.file.size) }}</a>
+        <span v-else class="kp-soon">{{ t.products.soon }}</span>
       </div>
     </article>
   </div>
 
   <section class="how">
-    <h2>Mở trong Koinonia</h2>
+    <h2>{{ t.songs.howTitle }}</h2>
     <ol>
-      <li>Mở Phiên của bạn trong Studio, bấm <b>Thêm nội dung</b>, chọn tab <b>Gói nhóm</b>.</li>
-      <li>Chọn file <code>.kgroup</code> vừa tải rồi bấm <b>Nhập</b>. Bài nằm ở cuối Phiên.</li>
-      <li>Mở cửa sổ <b>Điều khiển</b>, chọn bài ở dải Kịch bản và bấm <b>Chạy</b>.</li>
+      <li v-for="s in t.songs.howStepsHtml" :key="s" v-html="s" />
     </ol>
-    <p>
-      Thích bài nào thì sửa lời, đổi hình và lưu lại cho Hội Thánh mình. Muốn tự làm từ đầu, xem
-      <a :href="withBase('/guide/group-playback')">Kịch bản chạy theo Nhóm</a>.
-    </p>
+    <p v-html="t.songs.howNoteHtml(link)" />
   </section>
 </template>
 

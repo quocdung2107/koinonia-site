@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { withBase } from 'vitepress'
 import { biblePacks, languages, songs, steps } from '../../../data/products'
+import { useI18n } from '../../../i18n/useI18n'
+
+const { t, link } = useI18n()
 
 const colors = ['create', 'tv', 'band', 'control']
 const added = biblePacks.filter((p) => p.download).length
@@ -13,11 +16,11 @@ const added = biblePacks.filter((p) => p.download).length
         :src="withBase('/products/hero.webp')"
         width="1921"
         height="976"
-        alt="Hội trường với ba màn chiếu cùng câu Giăng 1:1 bằng tiếng Anh, tiếng Việt và tiếng Hàn, một điện thoại đang điều khiển."
+        :alt="t.products.heroAlt"
       />
       <div class="hero__text">
-        <h1>Làm quen với Koinonia <span>qua bốn bước</span></h1>
-        <p>Mỗi bước một trang, xong bước này thì sang bước kế. Muốn xem phần nào trước cũng được.</p>
+        <h1>{{ t.products.heroTitle }} <span>{{ t.products.heroTitle2 }}</span></h1>
+        <p>{{ t.products.heroText }}</p>
       </div>
     </header>
 
@@ -26,16 +29,16 @@ const added = biblePacks.filter((p) => p.download).length
         <div class="path__text">
           <span class="path__line" aria-hidden="true" />
           <span class="path__n">{{ i + 1 }}</span>
-          <h2>{{ s.title }}</h2>
-          <p>{{ s.text }}</p>
-          <a class="kp-btn" :class="{ 'kp-btn--main': i === 0 }" :href="withBase(s.link)">{{ s.cta }}</a>
+          <h2>{{ t.products.steps[s.id].title }}</h2>
+          <p>{{ t.products.steps[s.id].text }}</p>
+          <a class="kp-btn" :class="{ 'kp-btn--main': i === 0 }" :href="link(s.link)">{{ t.products.steps[s.id].cta }}</a>
         </div>
 
-        <a class="path__art" :href="withBase(s.link)" tabindex="-1" aria-hidden="true">
+        <a class="path__art" :href="link(s.link)" tabindex="-1" aria-hidden="true">
           <img v-if="i === 0" :src="withBase('/products/laptop.webp')" width="920" height="590" alt="" loading="lazy" />
           <span v-else-if="i === 1" class="path__langs">
             <span v-for="l in languages" :key="l.lang" :lang="l.lang">{{ l.name }}</span>
-            <small>{{ added }} bản dịch để thêm, {{ languages.length }} ngôn ngữ</small>
+            <small>{{ t.products.counts(added, languages.length) }}</small>
           </span>
           <span v-else-if="i === 2" class="path__covers">
             <img v-for="x in songs" :key="x.id" :src="withBase(x.cover)" width="1280" height="720" alt="" loading="lazy" />
@@ -45,10 +48,7 @@ const added = biblePacks.filter((p) => p.download).length
       </li>
     </ol>
 
-    <p class="kp-end">
-      Vướng ở bước nào thì xem <a :href="withBase('/guide/troubleshooting')">Xử lý sự cố</a> hoặc
-      <a :href="withBase('/support')">nhắn cho chúng tôi</a>.
-    </p>
+    <p class="kp-end" v-html="t.products.endHtml(link)" />
   </div>
 </template>
 

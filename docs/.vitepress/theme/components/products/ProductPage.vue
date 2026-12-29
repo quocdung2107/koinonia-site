@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { withBase } from 'vitepress'
 import { steps } from '../../../data/products'
+import { useI18n } from '../../../i18n/useI18n'
+
+const { t, link } = useI18n()
 
 /** Khung chung của ba trang con: thanh bốn bước, tiêu đề, nội dung, bước kế. */
 const props = defineProps<{ step: number; title: string; lead: string }>()
@@ -10,11 +12,11 @@ const next = computed(() => steps[props.step])
 
 <template>
   <div class="kp">
-    <nav class="rail" aria-label="Bốn bước làm quen">
+    <nav class="rail" :aria-label="t.products.railLabel">
       <ol>
         <li v-for="(s, i) in steps" :key="s.link" :class="{ done: i + 1 < step, now: i + 1 === step }">
-          <a :href="withBase(s.link)" :aria-current="i + 1 === step ? 'step' : undefined">
-            <b>{{ i + 1 }}</b><span>{{ s.short }}</span>
+          <a :href="link(s.link)" :aria-current="i + 1 === step ? 'step' : undefined">
+            <b>{{ i + 1 }}</b><span>{{ t.products.steps[s.id].short }}</span>
           </a>
         </li>
       </ol>
@@ -27,13 +29,13 @@ const next = computed(() => steps[props.step])
 
     <main class="body"><slot /></main>
 
-    <a v-if="next" class="next" :href="withBase(next.link)">
-      <span>Bước {{ step + 1 }}</span>
-      <strong>{{ next.title }}</strong>
+    <a v-if="next" class="next" :href="link(next.link)">
+      <span>{{ t.products.stepNumber(step + 1) }}</span>
+      <strong>{{ t.products.steps[next.id].title }}</strong>
     </a>
-    <a v-else class="next" :href="withBase('/guide/service-checklist')">
-      <span>Sẵn sàng cho Chúa nhật</span>
-      <strong>In checklist buổi nhóm</strong>
+    <a v-else class="next" :href="link('/guide/service-checklist')">
+      <span>{{ t.products.lastStepLabel }}</span>
+      <strong>{{ t.products.lastStepTitle }}</strong>
     </a>
   </div>
 </template>

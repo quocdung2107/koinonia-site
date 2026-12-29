@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
-    "serve": "vitepress serve docs"
+    "serve": "vitepress serve docs",
+    "i18n": "node tools/i18n.mjs",
+    "i18n:stamp": "node tools/i18n.mjs stamp"
   },
   "devDependencies": {
     "vitepress": "^1.6.4"

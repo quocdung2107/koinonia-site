@@ -1,5 +1,12 @@
 <script setup lang="ts">
+import { computed } from 'vue'
 import { site } from '../../site'
+import { useI18n } from '../../i18n/useI18n'
+
+const { t, lang } = useI18n()
+const released = computed(() =>
+  new Intl.DateTimeFormat(lang.value, { ...t.value.dateFormat, timeZone: 'UTC' }).format(new Date(site.release.date))
+)
 
 const groups = ['Windows', 'macOS', 'Linux'].map((os) => ({
   os,
@@ -11,7 +18,7 @@ const groups = ['Windows', 'macOS', 'Linux'].map((os) => ({
   <section class="dl">
     <div class="dl__head">
       <span class="dl__version">Koinonia Bible {{ site.release.version }}</span>
-      <span class="dl__date">Phát hành {{ site.release.date.split('-').reverse().join('/') }}</span>
+      <span class="dl__date">{{ t.download.released(released) }}</span>
     </div>
 
     <div class="dl__grid">
@@ -19,7 +26,7 @@ const groups = ['Windows', 'macOS', 'Linux'].map((os) => ({
         <h3>{{ g.os }}</h3>
         <ul>
           <li v-for="f in g.files" :key="f.file">
-            <span class="dl__kind">{{ f.kind }}</span>
+            <span class="dl__kind">{{ t.download.kinds[f.kind] }}</span>
             <code>{{ f.file }}</code>
           </li>
         </ul>
@@ -34,7 +41,7 @@ const groups = ['Windows', 'macOS', 'Linux'].map((os) => ({
     </div>
 
     <a class="dl__btn" :href="site.links.download" target="_blank" rel="noopener">
-      Mở trang tải bản mới nhất
+      {{ t.download.latest }}
     </a>
   </section>
 </template>
