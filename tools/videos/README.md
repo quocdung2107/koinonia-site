@@ -11,7 +11,7 @@ Lúc đăng site, GitHub Actions chạy `npm run videos` để chép video từ 
 
 ## Thay hoặc thêm video
 
-1. Tạo một bản phát hành **mới** trên trang Releases, ví dụ `video-huong-dan-3.4.0`, tải đủ các file lên. **Bỏ chọn "Set as the latest release"**, vì nút tải ứng dụng trỏ vào bản mới nhất.
+1. Tạo một bản phát hành **mới** trên trang Releases, ví dụ `video-huong-dan-3.4.0`, tải đủ các file lên. **Đánh dấu "Set as a pre-release"**, vì nút tải ứng dụng trỏ vào bản mới nhất.
 2. Sửa `videos.json`: `release`, `appVersion`, tên file, `bytes`, `seconds`, `sha256`.
 3. Đặt ảnh bìa và `.vtt` cùng tên với file video vào `docs/public/videos/`.
 4. Gộp vào `main`.
