@@ -23,3 +23,5 @@ docs/.vitepress/dist
 *.njsproj
 *.sln
 *.sw?
+# Video hướng dẫn nằm ở GitHub Releases, tải bằng `npm run videos`
+docs/public/videos/*.mp4

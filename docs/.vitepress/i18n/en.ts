@@ -175,7 +175,7 @@ export const en: Messages = {
       videos: {
         short: 'Learn to operate',
         title: 'Run a service yourself',
-        text: 'Six short lessons, from setting up the projector to changing slides from a phone.',
+        text: 'Nine short videos, from the first launch to changing slides from a phone.',
         cta: 'See the lessons'
       }
     }
@@ -212,33 +212,48 @@ export const en: Messages = {
   },
 
   lessons: {
-    wait: 'Videos will appear here one by one. Until then, every lesson already has a written guide.',
-    watch: 'Watch the video',
+    watch: (title) => `Watch the video: ${title}`,
     read: 'Read the guide',
+    download: (size) => `Download video · ${size}`,
+    captions: 'Captions',
+    versionNote: (video, current) =>
+      `Recorded in Koinonia ${video}. Version ${current} on the download page has an older interface, so some buttons in the videos are missing or have other names.`,
     items: {
-      start: {
-        title: 'Open your first project',
-        text: 'Install the app, create a project and choose a default design.'
+      meet: {
+        title: 'Meet Koinonia',
+        text: 'The three workspaces, Show control, basic settings and keyboard shortcuts.'
       },
-      content: {
-        title: 'Put content on slides',
-        text: 'Generate slides from Bible verses, song lyrics or PowerPoint.'
+      'five-steps': {
+        title: 'First five steps',
+        text: 'Create a session, choose a display, add content, show it and finish.'
       },
-      bibles: {
-        title: 'Import another translation',
-        text: 'Choose the file, read the check report, then import.'
+      'bible-slides': {
+        title: 'Bible verses on slides',
+        text: 'Find verses, select them, create slides and choose how they look.'
       },
-      playback: {
-        title: 'Run a song with a script',
-        text: 'Arrange the steps, set loops and follow the music.'
+      songs: {
+        title: 'Songs',
+        text: 'Paste lyrics, set the singing order, save to the Song Library and print a chord sheet.'
+      },
+      'show-control': {
+        title: 'Running the show',
+        text: 'Prepare before the service, change slides, turn on overlays and blank the screen.'
       },
       outputs: {
-        title: 'Present on several screens',
-        text: 'Main screen, bilingual screen and band monitor, each with its own content.'
+        title: 'Multiple outputs',
+        text: 'Give each screen its own content and its own Bible translation.'
       },
-      remote: {
-        title: 'Change slides from a phone',
-        text: 'Connect with a QR code and give each person a role.'
+      design: {
+        title: 'Design',
+        text: "Create your church's own layouts and themes, then apply them to slides."
+      },
+      notes: {
+        title: 'Notebooks and live notes',
+        text: 'Prepare a sermon ahead of time, or take notes on screen as you go.'
+      },
+      phones: {
+        title: 'Phones',
+        text: 'Change slides, read chords and take notes from a phone on the same Wi-Fi.'
       }
     }
   },

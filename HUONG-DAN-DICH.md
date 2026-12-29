@@ -7,6 +7,7 @@ Tiếng Việt là bản gốc, nằm thẳng trong `docs/` và giữ nguyên m�
 | Nội dung từng trang | `docs/<ngôn ngữ>/**/*.md` |
 | Menu, thanh bên, trang chủ, nút, trang Sản phẩm | `docs/.vitepress/i18n/<ngôn ngữ>.ts` |
 | Danh sách ngôn ngữ | `docs/.vitepress/i18n/index.ts` |
+| Video hướng dẫn của từng ngôn ngữ | `docs/.vitepress/data/videos.json`, xem `tools/videos/README.md` |
 
 ## Thêm một ngôn ngữ mới
 

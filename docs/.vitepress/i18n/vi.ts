@@ -195,7 +195,7 @@ export const vi = {
       videos: {
         short: 'Học vận hành',
         title: 'Tự vận hành một buổi nhóm',
-        text: 'Sáu bài ngắn, từ khai báo màn chiếu tới bấm slide bằng điện thoại.',
+        text: 'Chín video ngắn, từ lần mở đầu tiên tới bấm slide bằng điện thoại.',
         cta: 'Xem các bài học'
       }
     }
@@ -234,33 +234,49 @@ export const vi = {
 
   /** Theo `id` trong data/products.ts. */
   lessons: {
-    wait: 'Video sẽ lần lượt có ở đây. Trong lúc chờ, bài nào cũng đã có hướng dẫn bằng chữ.',
-    watch: 'Xem video',
+    watch: (title: string) => `Xem video: ${title}`,
     read: 'Đọc bài',
+    download: (size: string) => `Tải video · ${size}`,
+    captions: 'Phụ đề',
+    /** Chỉ hiện khi video quay bằng phiên bản khác với bản đang cho tải. */
+    versionNote: (video: string, current: string) =>
+      `Video quay bằng Koinonia ${video}. Bản ${current} ở trang Tải xuống có giao diện cũ hơn, nên vài nút trong video chưa có hoặc mang tên khác.`,
     items: {
-      start: {
-        title: 'Mở Phiên đầu tiên',
-        text: 'Cài đặt, tạo Phiên và chọn thiết kế mặc định.'
+      meet: {
+        title: 'Làm quen với Koinonia',
+        text: 'Ba khu làm việc, cửa sổ Điều khiển, thiết lập cơ bản và phím tắt.'
       },
-      content: {
-        title: 'Đưa nội dung lên slide',
-        text: 'Sinh slide từ câu Kinh Thánh, lời bài hát hoặc PowerPoint.'
+      'five-steps': {
+        title: 'Năm bước đầu tiên',
+        text: 'Tạo Phiên, chọn màn hình, thêm nội dung, chiếu và kết thúc.'
       },
-      bibles: {
-        title: 'Nạp thêm bản dịch',
-        text: 'Chọn file, đọc báo cáo kiểm tra rồi nạp.'
+      'bible-slides': {
+        title: 'Kinh Thánh lên slide',
+        text: 'Tìm câu, chọn câu, tạo slide và chọn cách hiện.'
       },
-      playback: {
-        title: 'Chạy bài hát có kịch bản',
-        text: 'Sắp bước, đặt vùng lặp và chạy theo nhạc.'
+      songs: {
+        title: 'Bài hát',
+        text: 'Dán lời, xếp thứ tự hát, lưu vào Thư viện Bài hát và in trang hợp âm.'
+      },
+      'show-control': {
+        title: 'Điều khiển khi chiếu',
+        text: 'Chuẩn bị trước giờ nhóm, chuyển slide, bật lớp phủ và ẩn hình.'
       },
       outputs: {
-        title: 'Chiếu nhiều màn hình',
-        text: 'Màn chính, màn song ngữ và màn ban hát, mỗi nơi một nội dung.'
+        title: 'Nhiều màn hình chiếu',
+        text: 'Mỗi màn một nội dung, một bản dịch Kinh Thánh riêng.'
       },
-      remote: {
-        title: 'Bấm slide bằng điện thoại',
-        text: 'Kết nối bằng mã QR, chia vai trò cho từng người.'
+      design: {
+        title: 'Thiết kế',
+        text: 'Tạo bố cục và chủ đề riêng của hội thánh rồi áp vào slide.'
+      },
+      notes: {
+        title: 'Sổ tay và Ghi trực tiếp',
+        text: 'Soạn bài giảng trước, hoặc ghi lên màn hình ngay trong lúc giảng.'
+      },
+      phones: {
+        title: 'Điện thoại',
+        text: 'Bấm slide, xem hợp âm và ghi bài từ điện thoại cùng mạng Wi-Fi.'
       }
     }
   },

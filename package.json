@@ -6,6 +6,7 @@
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
     "serve": "vitepress serve docs",
+    "videos": "node tools/videos/fetch.mjs",
     "i18n": "node tools/i18n.mjs",
     "i18n:stamp": "node tools/i18n.mjs stamp"
   },

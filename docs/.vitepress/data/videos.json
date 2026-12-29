@@ -1,0 +1,168 @@
+{
+  "release": "video-huong-dan-3.3.1",
+  "appVersion": "3.3.1",
+  "videos": [
+    {
+      "id": "meet",
+      "guide": "/guide/app-map",
+      "files": {
+        "vi": {
+          "file": "1-lam-quen-voi-koinonia-vi.mp4",
+          "bytes": 32709579,
+          "seconds": 157,
+          "sha256": "50ddebff2eea45f452909ac4dd209e1f0630d132a8306e1daef17a41f28bb7de"
+        },
+        "en": {
+          "file": "1-meet-koinonia-en.mp4",
+          "bytes": 32787703,
+          "seconds": 166,
+          "sha256": "19b89612b925278b6e1cf042d2144b7c2efb660260ec8ba6c05ac52e2c70a948"
+        }
+      }
+    },
+    {
+      "id": "five-steps",
+      "guide": "/guide/getting-started",
+      "files": {
+        "vi": {
+          "file": "2-nam-buoc-dau-tien-vi.mp4",
+          "bytes": 9275018,
+          "seconds": 82,
+          "sha256": "653d217d5af82078d41cd6acdf164383d619c87f8e4720df79d3cd944b1fb3d4"
+        },
+        "en": {
+          "file": "2-first-five-steps-en.mp4",
+          "bytes": 9313858,
+          "seconds": 86,
+          "sha256": "6e91eb99a21a3cf76abb59c9ed86ede847521d2ec737541ee61dcd5dd43fc7a0"
+        }
+      }
+    },
+    {
+      "id": "bible-slides",
+      "guide": "/guide/content",
+      "files": {
+        "vi": {
+          "file": "3-kinh-thanh-len-slide-vi.mp4",
+          "bytes": 15042465,
+          "seconds": 73,
+          "sha256": "e2686ce039f95c4ef8ef3b41fd7046473dc97e4e81e0d424afd9ee5c6efce0d6"
+        },
+        "en": {
+          "file": "3-bible-verses-on-slides-en.mp4",
+          "bytes": 15131741,
+          "seconds": 76,
+          "sha256": "da514db4e6d820e87f4bbd287341ec7d526a2f232c0a115d3fa58e0188a1fd79"
+        }
+      }
+    },
+    {
+      "id": "songs",
+      "guide": "/guide/content",
+      "files": {
+        "vi": {
+          "file": "4-bai-hat-vi.mp4",
+          "bytes": 16471355,
+          "seconds": 89,
+          "sha256": "ddae60a23c684c96c2a46e7cabdbc1bd45e915c7d830b7c4ac769540038eec90"
+        },
+        "en": {
+          "file": "4-songs-en.mp4",
+          "bytes": 16555269,
+          "seconds": 91,
+          "sha256": "42f094a792f86c11ec7d5fdb1106414c3fe37ccc7a9815c1d10cf8699dfa0603"
+        }
+      }
+    },
+    {
+      "id": "show-control",
+      "guide": "/guide/controller",
+      "files": {
+        "vi": {
+          "file": "5-dieu-khien-khi-chieu-vi.mp4",
+          "bytes": 18903045,
+          "seconds": 86,
+          "sha256": "c7863eacc94fc3907b588dc60d8adbe6fef2284b750cda4e60742859d3962d87"
+        },
+        "en": {
+          "file": "5-running-the-show-en.mp4",
+          "bytes": 18637696,
+          "seconds": 86,
+          "sha256": "e9dc3295709a49f02c1c83dccce3346202d954edd52702033961e96e1a701325"
+        }
+      }
+    },
+    {
+      "id": "outputs",
+      "guide": "/guide/outputs",
+      "files": {
+        "vi": {
+          "file": "6-nhieu-man-hinh-chieu-vi.mp4",
+          "bytes": 14433994,
+          "seconds": 66,
+          "sha256": "7c79c131132122d3366185fa50a0355de0b14f9dd38df8ecf5dbcfdcff2941c4"
+        },
+        "en": {
+          "file": "6-multiple-outputs-en.mp4",
+          "bytes": 14603485,
+          "seconds": 72,
+          "sha256": "ebae056d1b261bfc4a38d1ef6fe0beb5590215a6c726a4c4617cbd40e0cb3400"
+        }
+      }
+    },
+    {
+      "id": "design",
+      "guide": "/guide/design",
+      "files": {
+        "vi": {
+          "file": "7-thiet-ke-vi.mp4",
+          "bytes": 15678205,
+          "seconds": 73,
+          "sha256": "1c936039ac5ae494254e7393ea3d71c52dd40493002d7543e989ca84df0bb628"
+        },
+        "en": {
+          "file": "7-design-en.mp4",
+          "bytes": 15562564,
+          "seconds": 75,
+          "sha256": "99994606941b0de3cd9641e39e627dae365e5eb619bd03be0d829d4b8820c558"
+        }
+      }
+    },
+    {
+      "id": "notes",
+      "guide": "/guide/notebook",
+      "files": {
+        "vi": {
+          "file": "8-so-tay-va-ghi-truc-tiep-vi.mp4",
+          "bytes": 13694284,
+          "seconds": 79,
+          "sha256": "2e68e0a747b3606f495213a0869b808bafa9cc0708eba491b04b74dec088aad5"
+        },
+        "en": {
+          "file": "8-notebooks-and-live-notes-en.mp4",
+          "bytes": 13606114,
+          "seconds": 81,
+          "sha256": "e19154e3ffda434b03c1ecf125c0e4323be87127ea5fd7bc0ec5a92116e538fa"
+        }
+      }
+    },
+    {
+      "id": "phones",
+      "guide": "/guide/remote",
+      "files": {
+        "vi": {
+          "file": "9-dien-thoai-vi.mp4",
+          "bytes": 11804398,
+          "seconds": 76,
+          "sha256": "d17ebc3f6d996912ea25dc4fca75edcbd9822debb624aec44d9eb252c643847c"
+        },
+        "en": {
+          "file": "9-phones-en.mp4",
+          "bytes": 11752887,
+          "seconds": 79,
+          "sha256": "b762145ae0493a43ce4e4c4c45049a6921a23c514a9dcc033fc4ba61cb58cb32"
+        }
+      }
+    }
+  ]
+}

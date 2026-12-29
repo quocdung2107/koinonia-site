@@ -31,6 +31,9 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Download tutorial videos
+        run: npm run videos
+
       - name: Build site
         run: npm run build
 

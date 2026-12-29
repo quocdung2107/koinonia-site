@@ -1,4 +1,5 @@
 import catalog from './bible-packs.json'
+import videoCatalog from './videos.json'
 import type { Messages } from '../i18n/vi'
 
 /**
@@ -9,7 +10,8 @@ import type { Messages } from '../i18n/vi'
  * docs/public/products/, viết tên và mô tả ở `songs.items` trong ../i18n/vi.ts.
  * Có `file` thì hiện nút tải, chưa có thì ghi "Sắp có".
  *
- * THÊM VIDEO: điền `youtube` cho bài tương ứng trong `lessons`.
+ * VIDEO: danh sách nằm ở `videos.json`, file .mp4 nằm ở GitHub Releases, ảnh và
+ * phụ đề nằm ở docs/public/videos/. Cách thêm: xem tools/videos/README.md.
  *
  * GÓI KINH THÁNH: `bible-packs.json` do tools/bible-packs/build.py sinh ra,
  * không sửa tay. Đăng các file .zip xong thì điền `packBaseUrl`.
@@ -47,21 +49,27 @@ export const songs: Song[] = [
 
 /* ---------- Bài học ---------- */
 
+export interface VideoFile {
+  file: string
+  bytes: number
+  seconds: number
+  sha256: string
+}
+
 export interface Lesson {
   id: keyof Messages['lessons']['items']
   guide: string
-  /** Mã video YouTube: phần sau "watch?v=" trong địa chỉ video. */
-  youtube?: string
+  /** Theo khoá trong i18n/index.ts, riêng tiếng Việt là `vi`. */
+  files: Record<string, VideoFile>
 }
 
-export const lessons: Lesson[] = [
-  { id: 'start', guide: '/guide/getting-started' },
-  { id: 'content', guide: '/guide/content' },
-  { id: 'bibles', guide: '/guide/bible-data' },
-  { id: 'playback', guide: '/guide/group-playback' },
-  { id: 'outputs', guide: '/guide/outputs' },
-  { id: 'remote', guide: '/guide/remote' }
-]
+export const lessons = videoCatalog.videos as Lesson[]
+
+/** Phiên bản Koinonia dùng để quay video. */
+export const videoAppVersion = videoCatalog.appVersion
+
+/** Bản phát hành trên GitHub giữ các file video và phụ đề .srt. */
+export const videoReleaseUrl = `https://github.com/quocdung2107/koinonia-site/releases/download/${videoCatalog.release}`
 
 /* ---------- Gói Kinh Thánh ---------- */
 
