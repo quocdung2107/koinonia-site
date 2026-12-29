@@ -9,17 +9,17 @@ export const site = {
   },
 
   release: {
-    version: "3.1.0",
-    date: "2026-12-07",
+    version: "3.3.1",
+    date: "2026-12-27",
     platform: "Windows · macOS · Linux",
-    // Các file cài của bản 3.1.0 (tên file trên trang Releases).
+    // Các file cài của bản 3.3.1 (tên file trên trang Releases).
     // Tên hiện của mỗi `kind` nằm ở download.kinds trong i18n/vi.ts.
     files: [
-      { os: "Windows", kind: "msi", file: "Koinonia-Bible-3.1.0-x64.msi" },
-      { os: "macOS", kind: "dmg", file: "Koinonia-Bible-3.1.0-mac-x64.dmg" },
-      { os: "macOS", kind: "zip", file: "Koinonia-Bible-3.1.0-mac-x64.zip" },
-      { os: "Linux", kind: "appimage", file: "Koinonia-Bible-3.1.0-linux-x86_64.AppImage" },
-      { os: "Linux", kind: "deb", file: "Koinonia-Bible-3.1.0-linux-amd64.deb" }
+      { os: "Windows", kind: "msi", file: "Koinonia-Bible-3.3.1-x64.msi" },
+      { os: "macOS", kind: "dmg", file: "Koinonia-Bible-3.3.1-mac-x64.dmg" },
+      { os: "macOS", kind: "zip", file: "Koinonia-Bible-3.3.1-mac-x64.zip" },
+      { os: "Linux", kind: "appimage", file: "Koinonia-Bible-3.3.1-linux-x86_64.AppImage" },
+      { os: "Linux", kind: "deb", file: "Koinonia-Bible-3.3.1-linux-amd64.deb" }
     ] as { os: string; kind: keyof Messages["download"]["kinds"]; file: string }[]
   },
 

@@ -1,10 +1,30 @@
 ---
 title: Release history
 description: The main changes in each version of Koinonia Bible.
-sourceHash: "b863232067"
+sourceHash: "4b34f1368a"
 ---
 
 # Release history
+
+## 3.3.1 · December 27, 2026
+
+This version includes every change from 3.2.0 and 3.3.0. Install it over the version you have; your data stays as it is.
+
+**Phone camera over Wi‑Fi.** Open the remote control page on a phone and tap **Use this phone as a camera**. No app to install and no internet needed. Up to 4 phones; pick which camera goes on screen in the Sources column of the Controller window. A crowded Wi‑Fi network can make the picture stutter, so a separate router for the media team helps.
+
+**Song library.** Save songs with lyrics by section, chords, several languages and several singing orders, and find them right inside Bulk import. The chord sheet can transpose; the Band screen on a phone shows the chords of the song on screen. Import and export ChordPro, JSON and OpenLyrics.
+
+**Live notes while preaching.** Each line you type goes on screen at once; type `[TTH 1:1-6]` to pour in the Bible verses and split them into pages; type `[?` and a few words to find a verse when you don't remember the reference. Phones and laptops can write or translate for each screen through a browser. At the end, save it as a study notebook and export timestamps for YouTube chapters.
+
+**Bible.** How Bible verses look is now set once in the theme. The 1925 Vietnamese Bible can switch between reference numbering and the printed Bible's numbering; merged verses show as "11-12". KJV1769 now has English book names (Genesis, GEN).
+
+**Several projection screens.** Screens can run on their own, each with its own translation; pick the physical display right in the Controller window, and a screen goes back to the right display after you unplug and replug the cable.
+
+**The Controller window** has three areas and a Prepare mode (Ctrl+E). One shared control block for every video on a slide.
+
+**Languages.** All interface text and the phone page follow the language pack; right-to-left scripts are supported.
+
+**Safer while presenting.** A slide that fails to draw keeps the last good picture on screen; Projects back themselves up; there is an Export error report button.
 
 ## 3.1.0 · December 7, 2026
 

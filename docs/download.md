@@ -1,11 +1,11 @@
 ---
 title: Tải xuống
-description: Tải Koinonia Bible 3.1.0 cho Windows, macOS và Linux.
+description: Tải Koinonia Bible 3.3.1 cho Windows, macOS và Linux.
 ---
 
 # Tải xuống
 
-Koinonia Bible miễn phí cho cá nhân, Hội Thánh và mục đích phi lợi nhuận. Bản 3.1.0 có cho Windows, macOS và Linux. Ứng dụng chạy ngoại tuyến hoàn toàn; chỉ cần mạng Wi-Fi nội bộ nếu bạn muốn điều khiển bằng điện thoại.
+Koinonia Bible miễn phí cho cá nhân, Hội Thánh và mục đích phi lợi nhuận. Bản 3.3.1 có cho Windows, macOS và Linux. Ứng dụng chạy ngoại tuyến hoàn toàn; chỉ cần mạng Wi-Fi nội bộ nếu bạn muốn điều khiển bằng điện thoại.
 
 <DownloadCard />
 

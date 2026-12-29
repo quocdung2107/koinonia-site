@@ -1,12 +1,12 @@
 ---
 title: Download
-description: Download Koinonia Bible 3.1.0 for Windows, macOS and Linux.
-sourceHash: "06ad1551d1"
+description: Download Koinonia Bible 3.3.1 for Windows, macOS and Linux.
+sourceHash: "f98e1723d7"
 ---
 
 # Download
 
-Koinonia Bible is free for individuals, churches and non-profit use. Version 3.1.0 is available for Windows, macOS and Linux. The app runs entirely offline; you only need a local Wi-Fi network if you want to control it from a phone.
+Koinonia Bible is free for individuals, churches and non-profit use. Version 3.3.1 is available for Windows, macOS and Linux. The app runs entirely offline; you only need a local Wi-Fi network if you want to control it from a phone.
 
 <DownloadCard />
 

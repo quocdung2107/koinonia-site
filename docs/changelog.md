@@ -5,6 +5,26 @@ description: Những thay đổi chính qua từng phiên bản Koinonia Bible.
 
 # Lịch sử cập nhật
 
+## 3.3.1 · 27/12/2026
+
+Bản này gồm mọi thay đổi của 3.2.0 và 3.3.0. Cài đè lên bản đang dùng, dữ liệu giữ nguyên.
+
+**Camera điện thoại qua Wi‑Fi.** Điện thoại mở trang Điều khiển từ xa và bấm **Dùng điện thoại này làm camera**, không cần cài app và không cần internet. Tối đa 4 điện thoại; chọn camera lên màn ở cột Nguồn của cửa sổ Điều khiển. Wi‑Fi đông người có thể làm hình giật, nên dùng router riêng cho ban truyền thông.
+
+**Thư viện Bài hát.** Lưu bài có lời theo đoạn, hợp âm, nhiều ngôn ngữ và nhiều thứ tự hát; tìm bài ngay trong Nhập hàng loạt. Trang hợp âm dịch giọng được; màn Ban nhạc trên điện thoại hiện hợp âm của bài đang chiếu. Nhập và xuất ChordPro, JSON, OpenLyrics.
+
+**Ghi trực tiếp khi giảng.** Gõ từng dòng là lên màn ngay; gõ `[TTH 1:1-6]` thì tự đổ câu Kinh Thánh và chia trang; gõ `[?` và vài chữ để tìm câu khi không nhớ địa chỉ. Điện thoại và laptop cùng ghi hoặc dịch cho từng màn hình qua trình duyệt. Kết thúc buổi lưu thành Sổ tay và xuất mốc thời gian cho chương YouTube.
+
+**Kinh Thánh.** Cách hiện câu Kinh Thánh đặt một lần trong Chủ đề. Bản 1925 chuyển được giữa số câu đối chiếu và số câu theo bản giấy; câu in gộp hiện "11-12". KJV1769 nay có tên sách tiếng Anh (Genesis, GEN).
+
+**Nhiều màn hình chiếu.** Màn hình Tự điều khiển, mỗi màn chọn bản dịch riêng; chọn màn hình vật lý ngay trong cửa sổ Điều khiển, rút cáp cắm lại thì tự về đúng màn.
+
+**Cửa sổ Điều khiển** chia ba vùng, có chế độ Chuẩn bị (Ctrl+E). Một khối điều khiển chung cho mọi video trong slide.
+
+**Ngôn ngữ.** Mọi chữ giao diện và trang điện thoại theo gói ngôn ngữ; hỗ trợ chữ viết từ phải sang trái.
+
+**Khi chiếu an toàn hơn.** Slide không vẽ được thì màn giữ hình tốt gần nhất; Phiên tự sao lưu; có nút Xuất báo cáo lỗi.
+
 ## 3.1.0 · 07/12/2026
 
 **Kịch bản chạy theo Nhóm.** Mỗi Nhóm slide có thể có kịch bản riêng: thứ tự bước (một slide xuất hiện nhiều lần được, ví dụ điệp khúc), vùng lặp, thời gian giữ từng bước và việc cần làm khi hết. Kịch bản chạy theo đồng hồ bước hoặc lấy một file nhạc làm đồng hồ, nên lời bài hát đổi đúng theo bản nhạc. Xem [Kịch bản chạy theo Nhóm](/guide/group-playback).
