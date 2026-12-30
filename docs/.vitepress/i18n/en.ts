@@ -92,20 +92,119 @@ export const en: Messages = {
   },
 
   home: {
-    open: 'Read Scripture, prepare lessons and present on multiple screens, all in one app made for the church.',
-    create:
-      'Paste song lyrics, pick Bible verses or write an outline in the Study notebook. Koinonia generates slides from your project’s layouts and theme, splitting lines and fitting the text for you.',
-    control:
-      'Run the service from the Controller window on the computer, or from a phone on the same Wi-Fi. Each person gets a role and sees only the buttons they are allowed to use.',
-    outputs:
-      'One computer feeds the projector, the TV, the band monitor and phones. Screen Flow decides which slide each one shows.',
-    present:
-      'One press of Next moves every screen to the next step. Group scripts can run slides in time with music, while animations and animated backgrounds flow from slide to slide.',
-    community:
-      'Interface in English and Vietnamese, accent-free Bible search, runs entirely on your computer. Free for churches and Christian communities.',
-    end: (platform, version) => `Free · ${platform} · Version ${version}`,
-    download: 'Download',
-    guide: 'Read the guide'
+    tongues: { vi: 'Vietnamese', en: 'English', ko: 'Korean', es: 'Spanish', zh: 'Chinese' },
+
+    hall: {
+      label: 'A church hall during the service',
+      next: 'Next',
+      prev: 'Back',
+      again: 'Start over',
+      band: 'Band screen',
+      left: 'Language on the left TV',
+      right: 'Language on the right TV',
+      prepare: 'Coming up: Amazing Grace',
+      thanks: 'Thank you, band!',
+      nextLine: 'Next line',
+      welcome: 'Take a seat at the computer. Press Next to start the service.',
+      genesis: (main, left, right) =>
+        left === right
+          ? `${main} in the middle, ${left} on both TVs. You pressed the button once.`
+          : `${main} in the middle, ${left} and ${right} on the TVs. You pressed the button once.`,
+      song: 'Time to sing. The TVs match the main screen, and the band sees the next line early.',
+      john: 'Now the sermon. The church reads the verse while the band screen keeps the last song.',
+      goodbye: 'That’s the service. Press Next to see how Koinonia helps during the week.'
+    },
+
+    about: {
+      title: 'Koinonia is presentation software for churches',
+      text: 'Read and search the Bible, make your slides, and put them on a projector or TV, all in one place. You don’t need one program to find verses, another to make slides and a third to show them.',
+      facts: [
+        'Free for individuals and churches',
+        'Works without the Internet',
+        'Runs on Windows, macOS and Linux',
+        'Comes with the King James Bible and the Vietnamese Bible of 1925'
+      ]
+    },
+
+    prepare: {
+      title: 'During the week: songs, Scripture and the sermon',
+      text: 'The first two boxes really work, so go ahead and type in them.',
+      song: {
+        title: 'Songs',
+        text: 'Paste the lyrics with a blank line between sections. Koinonia recognizes verses and choruses and splits them into slides for you.',
+        input: 'Song lyrics',
+        hint: 'This box only splits at blank lines. In the app you can also set the song order, lines per slide, text size and background.',
+        more: (n) => `and ${n} more`
+      },
+      bible: {
+        title: 'Scripture',
+        text: 'A few words are enough to find a verse. Pick it and it becomes a slide, reference included.',
+        input: 'Find a Bible verse',
+        sample: 'god love',
+        none: 'This page only has twelve verses, and that one isn’t here. Try “light” or “shepherd”.',
+        hint: 'This page has twelve verses to try. The app has the whole Bible.'
+      },
+      sermon: {
+        title: 'Sermons',
+        text: 'Write your outline in the Study notebook, right beside the Bible. The verses you add go onto slides with their references.',
+        input: 'Study notebook',
+        lines: ['God so loved the world', 'He gave before we knew to ask', 'John 3:16'],
+        hint: 'Changed the outline? Generate again and the slides are replaced where they were.'
+      },
+      pptx: 'Already have PowerPoint slides? Koinonia opens .pptx files so you can keep editing them.'
+    },
+
+    flow: {
+      title: 'Every screen can show something different',
+      text: 'This is the service from the top of the page. Each row is one press of Next. You decide at home what each screen will show, and on Sunday you just press the button. In Koinonia this is called Screen Flow.',
+      columns: { main: 'Main', left: 'Left TV', right: 'Right TV', band: 'Band' },
+      actions: { show: 'Other slide', mirror: 'Mirror', hold: 'Hold' },
+      kinds: { welcome: 'Greeting', genesis: 'Scripture', song: 'Song', john: 'Scripture', goodbye: 'Greeting' },
+      link: 'Read how to set up Screen Flow'
+    },
+
+    phone: {
+      title: 'The pastor and the band can change slides from their phones',
+      text: 'They scan a QR code and enter a PIN, with nothing to install. The person at the computer approves each phone and chooses what it can control.',
+      roles: {
+        pastor: { name: 'Pastor', text: 'Moves through the sermon slides. A slip of the thumb won’t jump to another part of the service.' },
+        band: { name: 'Band', text: 'Controls the band’s own screen, and only during the songs.' },
+        interpreter: { name: 'Interpreter', text: 'Watches the screen on their phone. The PIN is all they need.' }
+      },
+      first: 'First',
+      last: 'Last',
+      watch: 'View only, no buttons'
+    },
+
+    app: {
+      title: 'And this is what the operator sees',
+      text: 'The live slide is in the middle, with the previous and next slides on either side. If you spot a typo, fix it. The church only sees the change after you click Sync.',
+      alt: 'The Koinonia Controller window showing Amazing Grace',
+      caption: (version) => `The Controller window, from the tutorial videos recorded in version ${version}.`,
+      videos: (n) => `Watch the ${n} tutorial videos`
+    },
+
+    faq: {
+      title: 'Questions people often ask',
+      items: {
+        free: { q: 'Is it really free?', a: 'Yes, for individuals, churches and non-profit use. There are no ads and no paid plan.' },
+        single: { q: 'We only have one projector. Will it work for us?', a: 'Yes, one projector is enough. If you get a TV later, add another screen in Settings.' },
+        offline: { q: 'What if our church has no Internet?', a: 'You can still read, prepare and present. To use a phone as a remote, the phone and the computer need to share a Wi-Fi network, but that network doesn’t need Internet access.' },
+        pptx: { q: 'Can we reuse our old PowerPoint slides?', a: 'Yes. Text, images, shapes and most animations are kept and can be edited. Video, audio, SmartArt and charts aren’t supported yet.' },
+        pc: { q: 'How powerful does the computer need to be?', a: 'An ordinary office computer is fine for reading and showing slides. Animated backgrounds need more, and you can turn them off on a slower computer.' }
+      },
+      more: 'See more questions'
+    },
+
+    get: {
+      title: 'Download it and try it before Sunday',
+      text: (platform) => `Available for ${platform}. The download page tells you which file fits your computer.`,
+      phone: 'Koinonia installs on a computer. Copy this link, send it to your computer and open it there to download.',
+      download: (version) => `Download Koinonia ${version}`,
+      copy: 'Copy the download link',
+      copied: 'Link copied',
+      guide: 'Read the setup guide'
+    }
   },
 
   download: {

@@ -103,20 +103,120 @@ export const vi = {
   /* ---------- Trang chủ ---------- */
 
   home: {
-    open: 'Đọc Kinh Thánh, soạn bài và trình chiếu nhiều màn hình trong một ứng dụng dành cho Hội Thánh.',
-    create:
-      'Dán lời bài hát, chọn câu Kinh Thánh hoặc viết dàn bài trong Sổ tay. Koinonia sinh slide theo bố cục và chủ đề của Phiên, tự chia dòng và thu chữ cho vừa khung.',
-    control:
-      'Cửa sổ Điều khiển trên máy tính, hoặc điện thoại trong cùng mạng Wi-Fi. Mỗi người được cấp vai trò và chỉ thấy những nút được phép.',
-    outputs:
-      'Một máy tính xuất ra máy chiếu, TV, màn hình ban nhạc và điện thoại. Luồng màn hình quyết định mỗi nơi hiện slide nào.',
-    present:
-      'Một cú bấm Tiếp đưa mọi màn hình sang bước kế. Kịch bản theo Nhóm có thể chạy slide theo nhạc nền, hoạt cảnh và nền động chạy liền mạch giữa các slide.',
-    community:
-      'Giao diện tiếng Việt và tiếng Anh, tìm kiếm Kinh Thánh không dấu, chạy hoàn toàn trên máy. Miễn phí cho Hội Thánh và cộng đoàn Cơ Đốc.',
-    end: (platform: string, version: string) => `Miễn phí · ${platform} · Phiên bản ${version}`,
-    download: 'Tải xuống',
-    guide: 'Hướng dẫn'
+    /** Tên tiếng của hai TV, ghép vào câu "hai TV là tiếng … và tiếng …". */
+    tongues: { vi: 'Việt', en: 'Anh', ko: 'Hàn', es: 'Tây Ban Nha', zh: 'Hoa' },
+
+    hall: {
+      label: 'Hội trường trong giờ nhóm',
+      next: 'Tiếp',
+      prev: 'Lùi',
+      again: 'Xem lại từ đầu',
+      band: 'Màn ban hát',
+      left: 'Tiếng chiếu trên TV bên trái',
+      right: 'Tiếng chiếu trên TV bên phải',
+      prepare: 'Chuẩn bị: Amazing Grace',
+      thanks: 'Cảm ơn ban hát!',
+      nextLine: 'Câu kế',
+      welcome: 'Mời bạn ngồi vào bàn máy. Bấm Tiếp để bắt đầu buổi nhóm.',
+      genesis: (main: string, left: string, right: string) =>
+        left === right
+          ? `Màn giữa là tiếng ${main}, hai TV là tiếng ${left}. Bạn chỉ bấm có một lần.`
+          : `Màn giữa là tiếng ${main}, hai TV là tiếng ${left} và tiếng ${right}. Bạn chỉ bấm có một lần.`,
+      song: 'Tới giờ hát. Hai TV chiếu giống màn chính, còn ban hát thấy trước câu sắp hát.',
+      john: 'Mục sư lên giảng. Hội chúng đọc Kinh Thánh, màn ban hát vẫn giữ lời bài vừa rồi.',
+      goodbye: 'Buổi nhóm xong rồi. Bấm Tiếp để xem Koinonia giúp được gì trong tuần.'
+    },
+
+    about: {
+      title: 'Koinonia là phần mềm trình chiếu cho Hội Thánh',
+      text: 'Đọc và tra Kinh Thánh, soạn slide, rồi chiếu lên máy chiếu hay TV: bạn làm hết trong một chỗ. Khỏi phải mở phần mềm này để tìm câu, phần mềm kia để làm slide, rồi thêm một phần mềm nữa để chiếu.',
+      facts: [
+        'Miễn phí cho cá nhân và Hội Thánh',
+        'Không có Internet vẫn chạy',
+        'Cài được trên Windows, macOS và Linux',
+        'Có sẵn Kinh Thánh Tiếng Việt 1925 và King James'
+      ]
+    },
+
+    prepare: {
+      title: 'Trong tuần: soạn bài hát, Kinh\u00a0Thánh, bài\u00a0giảng',
+      text: 'Hai ô đầu gõ được thật, bạn thử luôn ở đây.',
+      song: {
+        title: 'Bài hát',
+        text: 'Dán lời vào, mỗi đoạn cách nhau một dòng trống. Koinonia nhận ra phiên khúc, điệp khúc và chia thành slide cho bạn.',
+        input: 'Lời bài hát',
+        hint: 'Ở đây chỉ chia theo dòng trống. Trong phần mềm, bạn chỉnh được thứ tự hát, số dòng, cỡ chữ và nền.',
+        more: (n: number) => `và ${n} slide nữa`
+      },
+      bible: {
+        title: 'Kinh Thánh',
+        text: 'Nhớ vài chữ là tìm ra câu, gõ không dấu cũng được. Chọn câu nào thì câu đó thành slide, có sẵn địa chỉ.',
+        input: 'Tìm câu Kinh Thánh',
+        sample: 'duc chua troi yeu',
+        none: 'Trang này chỉ để sẵn mười hai câu, chưa có câu bạn tìm. Gõ thử “su sang” hoặc “met moi”.',
+        hint: 'Trang này để sẵn mười hai câu cho bạn thử. Trong phần mềm có đủ cả Kinh Thánh.'
+      },
+      sermon: {
+        title: 'Bài giảng',
+        text: 'Viết dàn bài trong Sổ tay ngay cạnh Kinh Thánh. Gõ địa chỉ trong ngoặc vuông, câu Kinh Thánh tự vào slide.',
+        input: 'Sổ tay bài học',
+        lines: ['Đức Chúa Trời yêu thế gian', 'Ngài ban cho trước khi ta biết xin', '[GIA 3:16]'],
+        hint: 'Sửa bài rồi thì bấm Sinh lại, slide được thay đúng chỗ cũ.'
+      },
+      pptx: 'Đã có slide PowerPoint? Koinonia mở được file .pptx để bạn sửa tiếp.'
+    },
+
+    flow: {
+      title: 'Mỗi màn hình chiếu một nội dung riêng',
+      text: 'Đây là buổi nhóm ở đầu trang, mỗi hàng là một lần bấm Tiếp. Màn nào chiếu gì bạn xếp trước ở nhà, tới giờ nhóm chỉ còn bấm. Phần này trong Koinonia tên là Luồng màn hình.',
+      columns: { main: 'Màn chính', left: 'TV trái', right: 'TV phải', band: 'Ban hát' },
+      actions: { show: 'Slide khác', mirror: 'Sao chiếu', hold: 'Giữ nguyên' },
+      kinds: { welcome: 'Lời chào', genesis: 'Kinh Thánh', song: 'Bài hát', john: 'Kinh Thánh', goodbye: 'Lời chào' },
+      link: 'Đọc cách xếp Luồng màn hình'
+    },
+
+    phone: {
+      title: 'Mục sư và ban hát tự chuyển slide bằng điện thoại',
+      text: 'Quét mã QR rồi nhập mã PIN là dùng được, không phải cài gì lên điện thoại. Người ngồi máy duyệt từng điện thoại và chọn ai được bấm phần nào.',
+      roles: {
+        pastor: { name: 'Mục sư', text: 'Tiến, lùi các slide bài giảng. Có lỡ tay cũng không chạy sang phần khác.' },
+        band: { name: 'Ban hát', text: 'Điều khiển màn riêng của ban hát, chỉ trong phần thánh ca.' },
+        interpreter: { name: 'Người phiên dịch', text: 'Xem màn chiếu ngay trên điện thoại. Có mã PIN là xem được.' }
+      },
+      first: 'Về đầu',
+      last: 'Đến cuối',
+      watch: 'Chỉ xem, không có nút bấm'
+    },
+
+    app: {
+      title: 'Còn đây là chỗ của người ngồi máy',
+      text: 'Slide đang chiếu ở giữa, slide trước và slide kế ở hai bên. Lỡ thấy sai chính tả thì cứ sửa, hội chúng chỉ thấy bản mới sau khi bạn bấm Đồng bộ.',
+      alt: 'Cửa sổ Điều khiển của Koinonia đang phát bài Amazing Grace',
+      caption: (version: string) => `Cửa sổ Điều khiển, ảnh lấy từ video hướng dẫn quay bằng bản ${version}.`,
+      videos: (n: number) => `Xem ${n} video hướng dẫn`
+    },
+
+    faq: {
+      title: 'Mấy câu hay được hỏi',
+      items: {
+        free: { q: 'Có thật là miễn phí không?', a: 'Miễn phí cho cá nhân, Hội Thánh và mục đích phi lợi nhuận. Không quảng cáo, không có gói trả tiền.' },
+        single: { q: 'Hội Thánh tôi chỉ có một máy chiếu, dùng được không?', a: 'Được. Một máy chiếu là đủ. Sau này có thêm TV thì bạn thêm một màn hình trong phần Cài đặt.' },
+        offline: { q: 'Nhà thờ không có Internet thì sao?', a: 'Vẫn đọc, soạn và chiếu bình thường. Muốn điều khiển bằng điện thoại thì điện thoại và máy tính ở chung một mạng Wi-Fi, mạng đó không cần ra Internet.' },
+        pptx: { q: 'Slide PowerPoint cũ có dùng lại được không?', a: 'Được. Chữ, ảnh, hình và phần lớn hoạt cảnh giữ lại và sửa được. Video, âm thanh, SmartArt và biểu đồ thì chưa.' },
+        pc: { q: 'Máy tính cần mạnh cỡ nào?', a: 'Máy văn phòng bình thường là chạy tốt phần đọc và chiếu slide. Nền động nặng hơn; máy yếu thì bạn tắt đi được.' }
+      },
+      more: 'Xem các câu hỏi khác'
+    },
+
+    get: {
+      title: 'Tải về, bấm thử một lượt trước Chúa Nhật',
+      text: (platform: string) => `Có bản cho ${platform}. Trang tải xuống chỉ rõ máy nào dùng bản nào.`,
+      phone: 'Koinonia cài trên máy tính. Bạn chép đường link này, gửi qua máy tính rồi mở để tải.',
+      download: (version: string) => `Tải Koinonia ${version}`,
+      copy: 'Chép link tải',
+      copied: 'Đã chép link',
+      guide: 'Đọc hướng dẫn cài đặt'
+    }
   },
 
   /* ---------- Tải xuống ---------- */

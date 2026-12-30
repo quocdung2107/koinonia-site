@@ -96,3 +96,20 @@ html.koinonia-dark-home .VPContent .vp-doc.container {
     padding: 0 6px;
   }
 }
+
+/* Máy tính bảng dựng đứng: tám mục vẫn rộng hơn màn hình, làm cả trang trượt ngang. */
+@media (min-width: 768px) and (max-width: 879px) {
+  .VPNavBarMenu .VPNavBarMenuLink,
+  .VPNavBarMenu .VPNavBarMenuGroup .button {
+    padding: 0 4px;
+  }
+
+  .VPNavBarMenu .VPNavBarMenuLink,
+  .VPNavBarMenu .VPNavBarMenuGroup .text {
+    font-size: 12.5px;
+  }
+
+  .VPNavBar .wrapper {
+    padding: 0 16px;
+  }
+}

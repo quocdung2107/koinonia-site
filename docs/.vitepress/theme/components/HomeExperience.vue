@@ -1,915 +1,439 @@
 <script setup lang="ts">
-import { ref, onMounted, onBeforeUnmount } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import { withBase } from 'vitepress'
 import { site } from '../../site'
 import { useI18n } from '../../i18n/useI18n'
-
-const { t, link } = useI18n()
+import {
+  fold, lines, searchVerses, song, splitSong, steps, tvLanguages,
+  type FlowAction, type ScreenId, type Step, type Tongue
+} from '../../data/home'
+import videos from '../../data/videos.json'
+import HomeSlide from './home/HomeSlide.vue'
+import { drawHall, type Box } from './home/hall'
 
 /**
- * Trang chủ v2 — "Bản đồ tín hiệu".
+ * Trang chủ: người xem ngồi vào bàn máy của một buổi nhóm và tự bấm Tiếp.
  *
- * Thay hoàn toàn cách tiếp cận scroll-snap "từng khối rời rạc" trước đây
- * bằng MỘT canvas liên tục: các đường tín hiệu góc cạnh (SVG, vẽ theo vị
- * trí DOM thật) chạy xuyên suốt từ đầu đến cuối trang, tách nhánh rồi hội
- * tụ lại theo đúng ý nghĩa sản phẩm — mỗi đường màu = một đường tín hiệu
- * output (TV / máy chiếu / màn hình phụ / điện thoại điều khiển / màn
- * hình ban nhạc). Không dùng ảnh nền, không đường cong, không glow.
+ * - Nội dung buổi nhóm (câu Kinh Thánh, bài hát, việc của từng màn): data/home.ts
+ * - Mọi chữ khác, theo ngôn ngữ của trang: `home` trong i18n/vi.ts, i18n/en.ts
+ * - Tranh hội trường: home/hall.ts, vẽ lại mỗi khi khung đổi cỡ
  *
- * Nội dung bên trong từng "screen" (các thanh placeholder) là khung chờ —
- * gán `image` cho từng ScreenSpec khi có ảnh chụp thật của app, khung
- * (kích thước, tỉ lệ, viền, vị trí, đường tín hiệu nối tới) giữ nguyên.
+ * Chữ và slide nằm sẵn trong HTML lúc dựng site; chỉ tranh và nút bấm cần JS.
  */
+const { t, link, lang } = useI18n()
+const h = computed(() => t.value.home)
 
-type ScreenType = 'tv' | 'monitor' | 'phone' | 'projector' | 'band'
-type ColorKey = 'create' | 'control' | 'tv' | 'projector' | 'band'
+/* ---------- Buổi nhóm ---------- */
 
-interface ScreenBar {
-  width: string
-  opacity?: number
-}
-
-interface ScreenSpec {
-  key: string
-  type: ScreenType
-  color: ColorKey
-  style: string
-  label?: string
-  bars: ScreenBar[]
-  /** Ảnh chụp thật của app (docs/public/home/...) — thêm sau khi có. Khi
-   *  có giá trị, ảnh thay cho các thanh placeholder, khung giữ nguyên. */
-  image?: string
-}
-
-interface Beat {
-  /** Cũng là khoá của đoạn chữ trong `home` (i18n/vi.ts). */
-  id: 'open' | 'create' | 'control' | 'outputs' | 'present' | 'community' | 'end'
-  kind: 'open' | 'content' | 'centered' | 'end'
-  sectionStyle?: string
-  stageStyle?: string
-  tag?: string
-  kwLines?: string[]
-  kwHeadingStyle?: string
-  kwStyle?: string
-  screens?: ScreenSpec[]
-}
-
-const beats: Beat[] = [
-  {
-    id: 'open',
-    kind: 'open'
-  },
-
-  {
-    id: 'create',
-    kind: 'content',
-    kwStyle: 'left:6%; top:20%; max-width:340px; --kw-color: var(--c-create);',
-    tag: '01 · CREATE',
-    kwLines: ['Create'],
-    screens: [
-      {
-        key: 'create-editor',
-        type: 'monitor',
-        color: 'create',
-        style: 'left:calc(52% - 95px); top:52%;',
-        label: 'EDITOR',
-        bars: [
-          { width: '62%', opacity: 0.8 },
-          { width: '88%' },
-          { width: '40%', opacity: 0.4 }
-        ]
-      }
-    ]
-  },
-
-  {
-    id: 'control',
-    kind: 'content',
-    sectionStyle: 'min-height: 58vh;',
-    kwStyle: 'left:6%; top:52%; max-width:380px; --kw-color: var(--c-control);',
-    tag: '02 · CONTROL',
-    kwLines: ['Control'],
-    screens: [
-      {
-        key: 'control-remote',
-        type: 'phone',
-        color: 'control',
-        style: 'left:calc(72% - 39px); top:2%;',
-        label: 'REMOTE',
-        bars: [{ width: '70%' }, { width: '50%', opacity: 0.5 }]
-      }
-    ]
-  },
-
-  {
-    id: 'outputs',
-    kind: 'content',
-    sectionStyle: 'min-height: 88vh;',
-    stageStyle: 'min-height: 74vh;',
-    kwStyle: 'left:6%; top:4%; max-width:440px;',
-    kwHeadingStyle: 'font-size:clamp(2.2rem,5.4vw,4.2rem);',
-    tag: '03 · OUTPUTS',
-    kwLines: ['One signal.', 'Many screens.'],
-    screens: [
-      {
-        key: 'outputs-band',
-        type: 'band',
-        color: 'band',
-        style: 'left:calc(94% - 78px); top:6%;',
-        label: 'BAND MONITOR',
-        bars: [{ width: '75%' }]
-      },
-      {
-        key: 'outputs-phone',
-        type: 'phone',
-        color: 'control',
-        style: 'left:calc(72% - 39px); top:20%;',
-        label: 'PHONE',
-        bars: [{ width: '65%' }]
-      },
-      {
-        key: 'outputs-monitor',
-        type: 'monitor',
-        color: 'create',
-        style: 'left:calc(50% - 76px); top:56%;',
-        label: 'SIDE SCREEN',
-        bars: [{ width: '60%' }, { width: '85%', opacity: 0.6 }]
-      },
-      {
-        key: 'outputs-tv',
-        type: 'tv',
-        color: 'tv',
-        style: 'left:calc(6% - 60px); top:60%;',
-        label: 'TV',
-        bars: [{ width: '80%' }, { width: '55%', opacity: 0.5 }]
-      },
-      {
-        key: 'outputs-projector',
-        type: 'projector',
-        color: 'projector',
-        style: 'left:calc(28% - 44px); top:78%;',
-        label: 'PROJECTOR',
-        bars: [{ width: '70%' }]
-      }
-    ]
-  },
-
-  {
-    id: 'present',
-    kind: 'content',
-    sectionStyle: 'min-height: 60vh;',
-    stageStyle: 'min-height: 46vh;',
-    kwStyle: 'left:38%; top:4%; --kw-color: var(--c-tv);',
-    tag: '04 · PRESENT',
-    kwLines: ['Present'],
-    screens: [
-      {
-        key: 'present-tv',
-        type: 'tv',
-        color: 'tv',
-        style: 'left:calc(6% - 60px); top:56%;',
-        bars: [{ width: '90%' }, { width: '40%', opacity: 0.5 }]
-      },
-      {
-        key: 'present-band',
-        type: 'band',
-        color: 'band',
-        style: 'left:calc(94% - 78px); top:60%;',
-        bars: [{ width: '50%' }]
-      }
-    ]
-  },
-
-  {
-    id: 'community',
-    kind: 'centered',
-    tag: '05 · COMMUNITY',
-    kwLines: ['Built for', 'the church']
-  },
-
-  {
-    id: 'end',
-    kind: 'end'
-  }
-]
-
-const text = (id: Beat['id']) =>
-  id === 'end' ? t.value.home.end(site.release.platform, site.release.version) : t.value.home[id]
-
-const containerRef = ref<HTMLElement | null>(null)
-const diagramRef = ref<HTMLElement | null>(null)
-const svgRef = ref<SVGSVGElement | null>(null)
-const beatRefs = ref<HTMLElement[]>([])
-
-function setBeatRef(i: number, el: Element | null) {
-  if (el) beatRefs.value[i] = el as HTMLElement
-}
-
-const logoFailed = ref(false)
-
-// Ảnh screen chưa tồn tại (chưa gán/đặt sai tên) -> ẩn thẻ <img> lỗi, giữ
-// khung nền tối rỗng (giống cách xử lý ảnh scene cũ) thay vì icon vỡ.
-function onScreenImageError(event: Event) {
-  ;(event.target as HTMLImageElement).style.display = 'none'
-}
-
-let cleanupFns: Array<() => void> = []
-
-onMounted(() => {
-  const svg = svgRef.value
-  const diagram = diagramRef.value
-  const container = containerRef.value
-  if (!svg || !diagram || !container) return
-
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-
-  function beatTop(i: number) {
-    const r = beatRefs.value[i].getBoundingClientRect()
-    return r.top + window.scrollY
-  }
-  function beatBottom(i: number) {
-    const r = beatRefs.value[i].getBoundingClientRect()
-    return r.top + window.scrollY + r.height
-  }
-  function beatMid(i: number) {
-    return (beatTop(i) + beatBottom(i)) / 2
-  }
-  function laneX(frac: number) {
-    const r = diagram!.getBoundingClientRect()
-    return r.left + window.scrollX + frac * r.width
-  }
-  function elbow(x1: number, y1: number, x2: number, y2: number, ratio?: number) {
-    if (Math.abs(x1 - x2) < 0.5) return `M ${x1} ${y1} L ${x2} ${y2}`
-    const ym = y1 + (y2 - y1) * (ratio == null ? 0.5 : ratio)
-    return `M ${x1} ${y1} L ${x1} ${ym} L ${x2} ${ym} L ${x2} ${y2}`
-  }
-
-  type Pt = [number, number, number]
-  interface Route {
-    color: string
-    width?: number
-    pts: Pt[]
-    _el?: SVGPathElement
-    _len?: number
-    _yStart?: number
-    _yEnd?: number
-  }
-  let routes: Route[] = []
-
-  function buildRoutes() {
-    routes = []
-    const narrow = window.innerWidth <= 780
-
-    if (narrow) {
-      // trục dọc đơn giản cho màn hình nhỏ: ít lane hơn, vẫn tách/hợp
-      const cx = 0.5, lx = 0.28, rx = 0.72
-      routes.push({ color: 'var(--trunk)', pts: [[0, cx, beatTop(0)], [0, cx, beatMid(0)], [1, cx, beatBottom(1)]] })
-      routes.push({ color: 'var(--trunk)', pts: [[1, cx, beatBottom(1)], [2, cx, beatTop(2)]] })
-      routes.push({ color: 'var(--c-control)', pts: [[2, cx, beatTop(2)], [2, rx, beatBottom(2)], [3, rx, beatTop(3) + 40]] })
-      routes.push({ color: 'var(--c-create)', pts: [[2, cx, beatTop(2)], [2, lx, beatBottom(2)], [3, lx, beatTop(3) + 40]] })
-      routes.push({ color: 'var(--trunk)', pts: [[3, lx, beatBottom(3)], [4, cx, beatTop(4)]] })
-      routes.push({ color: 'var(--trunk)', pts: [[3, rx, beatBottom(3)], [4, cx, beatTop(4) + 30]] })
-      routes.push({ color: 'var(--trunk)', pts: [[4, cx, beatTop(4)], [6, cx, beatMid(6)]] })
-      return
-    }
-
-    // ---- sơ đồ lane desktop ----
-    const A = 0.42, B = 0.58 // hai lane trung tính mở đầu
-    const TV = 0.06, PROJ = 0.28, MON = 0.5, PHONE = 0.72, BAND = 0.94
-
-    // trục trung tính: open -> create -> control
-    routes.push({ color: 'var(--trunk)', width: 1.6, pts: [[0, A, beatMid(0)], [1, A, beatTop(1)], [1, A, beatBottom(1)], [2, A, beatTop(2)]] })
-    routes.push({ color: 'var(--trunk)', width: 1.6, pts: [[0, B, beatMid(0)], [1, B, beatTop(1)], [1, B, beatBottom(1)], [2, B, beatTop(2)]] })
-
-    // control: B tách thành PHONE + BAND (có màu)
-    routes.push({ color: 'var(--c-control)', pts: [[2, B, beatTop(2)], [2, PHONE, beatMid(2)], [3, PHONE, beatTop(3) + 60], [4, PHONE, beatBottom(4) - 40]] })
-    routes.push({ color: 'var(--c-band)', pts: [[2, B, beatTop(2)], [2, BAND, beatMid(2)], [3, BAND, beatTop(3) + 60], [4, BAND, beatBottom(4) - 40]] })
-
-    // A tiếp tục trung tính qua control -> outputs, tại đó tách TV / PROJ / MON
-    routes.push({ color: 'var(--trunk)', width: 1.6, pts: [[2, A, beatTop(2)], [3, A, beatTop(3)]] })
-    routes.push({ color: 'var(--c-tv)', pts: [[3, A, beatTop(3)], [3, TV, beatTop(3) + 60], [4, TV, beatBottom(4) - 40]] })
-    routes.push({ color: 'var(--c-projector)', pts: [[3, A, beatTop(3)], [3, PROJ, beatTop(3) + 60], [4, PROJ, beatBottom(4) - 60]] })
-    routes.push({ color: 'var(--c-create)', pts: [[3, A, beatTop(3)], [3, MON, beatTop(3) + 60], [4, MON, beatBottom(4) - 60]] })
-
-    // community: năm nhánh hội tụ về hai, rồi về một ở cuối
-    routes.push({ color: 'var(--trunk)', width: 1.6, pts: [[4, TV, beatBottom(4)], [5, 0.34, beatMid(5)]] })
-    routes.push({ color: 'var(--trunk)', width: 1.6, pts: [[4, PROJ, beatBottom(4)], [5, 0.34, beatMid(5)]] })
-    routes.push({ color: 'var(--trunk)', width: 1.6, pts: [[4, MON, beatBottom(4)], [5, 0.34, beatMid(5)]] })
-    routes.push({ color: 'var(--trunk)', width: 1.6, pts: [[4, PHONE, beatBottom(4)], [5, 0.66, beatMid(5)]] })
-    routes.push({ color: 'var(--trunk)', width: 1.6, pts: [[4, BAND, beatBottom(4)], [5, 0.66, beatMid(5)]] })
-    routes.push({ color: 'var(--trunk)', width: 1.8, pts: [[5, 0.34, beatMid(5)], [6, 0.5, beatMid(6)]] })
-    routes.push({ color: 'var(--trunk)', width: 1.8, pts: [[5, 0.66, beatMid(5)], [6, 0.5, beatMid(6)]] })
-  }
-
-  function pathFromPts(pts: Pt[]) {
-    let d = ''
-    for (let i = 0; i < pts.length - 1; i++) {
-      const p1 = pts[i]
-      const p2 = pts[i + 1]
-      const x1 = laneX(p1[1])
-      const y1 = p1[2]
-      const x2 = laneX(p2[1])
-      const y2 = p2[2]
-      const seg = elbow(x1, y1, x2, y2)
-      d += (i === 0 ? '' : ' ') + (i === 0 ? seg : seg.replace(/^M [^L]+/, `L ${x1} ${y1} `))
-    }
-    return d
-  }
-
-  function render() {
-    if (!svg || !diagram) return
-    buildRoutes()
-    // Chiều cao SVG phải khớp đúng phần nội dung của component (từ đỉnh
-    // beat đầu tới đáy beat cuối), KHÔNG dùng document.body.scrollHeight —
-    // body còn chứa nav phía trên và footer chung của site phía dưới, nên
-    // svg sẽ cao hơn chính .signal-map, tràn ra ngoài rồi sinh thêm một
-    // thanh cuộn phụ (overflow-y auto trên .signal-map) bên cạnh thanh
-    // cuộn chính của trang.
-    const diagramRect = diagram.getBoundingClientRect()
-    const svgHeight = diagramRect.bottom + window.scrollY
-    svg.setAttribute('height', String(svgHeight))
-    svg.innerHTML = ''
-
-    routes.forEach((route, idx) => {
-      const d = pathFromPts(route.pts)
-      const el = document.createElementNS('http://www.w3.org/2000/svg', 'path')
-      el.setAttribute('d', d)
-      el.setAttribute('stroke', route.color)
-      el.setAttribute('stroke-width', String(route.width || 2.4))
-      el.setAttribute('fill', 'none')
-      el.setAttribute('stroke-linecap', 'butt')
-      el.setAttribute('stroke-linejoin', 'miter')
-      el.dataset.idx = String(idx)
-      svg.appendChild(el)
-    })
-
-    if (!reduceMotion) {
-      routes.forEach((route, idx) => {
-        const el = svg!.querySelector<SVGPathElement>(`path[data-idx="${idx}"]`)
-        if (!el) return
-        const len = el.getTotalLength()
-        el.style.strokeDasharray = String(len)
-        el.style.strokeDashoffset = String(len)
-        route._el = el
-        route._len = len
-        const ys = route.pts.map((p) => p[2])
-        route._yStart = Math.min(...ys)
-        route._yEnd = Math.max(...ys)
-      })
-      updateDraw()
-    }
-  }
-
-  function updateDraw() {
-    const viewMid = window.scrollY + window.innerHeight * 0.72
-    routes.forEach((route) => {
-      if (!route._el || route._yStart === undefined || route._yEnd === undefined || route._len === undefined) return
-      const span = route._yEnd - route._yStart || 1
-      let progress = (viewMid - route._yStart) / span
-      progress = Math.max(0, Math.min(1, progress))
-      route._el.style.strokeDashoffset = String(route._len * (1 - progress))
-    })
-  }
-
-  let ticking = false
-  function onScroll() {
-    if (reduceMotion || ticking) return
-    ticking = true
-    requestAnimationFrame(() => {
-      updateDraw()
-      ticking = false
-    })
-  }
-
-  let resizeTimer: ReturnType<typeof setTimeout>
-  function onResize() {
-    clearTimeout(resizeTimer)
-    resizeTimer = setTimeout(render, 150)
-  }
-
-  window.addEventListener('scroll', onScroll, { passive: true })
-  window.addEventListener('resize', onResize)
-
-  const initialTimer = setTimeout(render, 80)
-  let cancelled = false
-  if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(() => {
-      if (!cancelled) render()
-    })
-  }
-  // component được mount client-side (route home) sau khi sự kiện 'load'
-  // của trang đã qua từ lâu -> chủ động vẽ lại 2 khung hình sau khi layout
-  // ổn định, thay vì chờ 'load'.
-  requestAnimationFrame(() => requestAnimationFrame(() => { if (!cancelled) render() }))
-
-  let screenObserver: IntersectionObserver | null = null
-  const screenEls = container.querySelectorAll('.screen')
-  if ('IntersectionObserver' in window) {
-    screenObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) entry.target.classList.add('is-visible')
-        })
-      },
-      { threshold: 0.25 }
-    )
-    screenEls.forEach((s) => screenObserver!.observe(s))
-  } else {
-    screenEls.forEach((s) => s.classList.add('is-visible'))
-  }
-
-  cleanupFns.push(() => {
-    cancelled = true
-    clearTimeout(initialTimer)
-    clearTimeout(resizeTimer)
-    window.removeEventListener('scroll', onScroll)
-    window.removeEventListener('resize', onResize)
-    screenObserver?.disconnect()
-  })
+/** Màn chính theo ngôn ngữ của trang; trang chưa có câu Kinh Thánh thì dùng tiếng Anh. */
+const mainTongue = computed<Tongue>(() => {
+  const code = lang.value.split('-')[0]
+  return tvLanguages.some((l) => l.code === code) ? (code as Tongue) : 'en'
+})
+const picked = ref<{ left?: Tongue; right?: Tongue }>({})
+const left = computed<Tongue>({
+  get: () => picked.value.left ?? (mainTongue.value === 'en' ? 'es' : 'en'),
+  set: (v) => (picked.value.left = v)
+})
+const right = computed<Tongue>({
+  get: () => picked.value.right ?? 'ko',
+  set: (v) => (picked.value.right = v)
 })
 
+const at = ref(0)
+const current = computed(() => steps[at.value])
+
+interface Shown { text: string; note?: string; lang?: string; title?: boolean; scene: Step['scene'] }
+
+/** Màn `screen` hiện gì ở bước `step`: đúng luật Sao chiếu, Giữ nguyên, Slide khác. */
+function shown(step: Step, screen: ScreenId): Shown {
+  if (screen === 'band') {
+    if (step.id === 'song' || step.id === 'john') return { text: song.next, note: h.value.hall.nextLine, lang: 'en', scene: 'night' }
+    return { text: step.id === 'goodbye' ? h.value.hall.thanks : h.value.hall.prepare, scene: step.bandScene }
+  }
+  if (step.id === 'song') return { text: song.now, note: song.author, lang: 'en', scene: step.scene }
+  const tongue = screen === 'main' ? mainTongue.value : screen === 'left' ? left.value : right.value
+  const [text, note] = lines[step.id][tongue]
+  return { text, note, lang: tongue, title: step.id === 'welcome' || step.id === 'goodbye', scene: step.scene }
+}
+
+const caption = computed(() => {
+  const { id } = current.value
+  const { tongues, hall } = h.value
+  return id === 'genesis'
+    ? hall.genesis(tongues[mainTongue.value], tongues[left.value], tongues[right.value])
+    : hall[id]
+})
+
+/* ---------- Tranh hội trường ---------- */
+
+const hallEl = ref<HTMLElement | null>(null)
+const barEl = ref<HTMLElement | null>(null)
+const picture = ref('')
+const view = ref('0 0 100 100')
+const wide = ref(false)
+const place = ref<{ main?: Box; left?: Box; right?: Box }>({})
+const px = (b?: Box) => (b ? { left: `${b.x}px`, top: `${b.y}px`, width: `${b.w}px` } : undefined)
+const pickAt = (b?: Box) => (b ? { left: `${b.x}px`, top: `${b.y + (b.w * 9) / 16 + 6}px`, width: `${b.w}px` } : undefined)
+
+const light = computed(() => {
+  const r = current.value.room
+  return { '--shade': r.shade, '--dark': r.dark, '--sun': r.sun, '--glow': r.glow, '--tint': r.tint }
+})
+
+function draw() {
+  const el = hallEl.value
+  // Khung chưa hiện (rộng 0) thì đừng vẽ: vòng lặp xếp ghế sẽ không bao giờ dừng.
+  if (!el || el.clientWidth < 50 || el.clientHeight < 50) return
+  const hall = drawHall(el.clientWidth, el.clientHeight)
+  view.value = `0 0 ${el.clientWidth} ${el.clientHeight}`
+  picture.value = hall.svg
+  place.value = hall
+  wide.value = !hall.narrow
+}
+
+/* ---------- Nút Tiếp, Lùi: hết buổi nhóm thì đi tiếp xuống trang ---------- */
+
+const root = ref<HTMLElement | null>(null)
+const slim = ref(false)
+const atEnd = ref(false)
+const parts = () => [...(root.value?.querySelectorAll<HTMLElement>('section[data-part]') ?? [])]
+const calm = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
+const navHeight = () => (window.innerWidth >= 960 ? 64 : 0)
+const go = (el?: HTMLElement) =>
+  window.scrollTo({ top: el ? el.getBoundingClientRect().top + window.scrollY - navHeight() + 1 : 0, behavior: calm() ? 'auto' : 'smooth' })
+
+function next() {
+  if (!slim.value) {
+    if (at.value < steps.length - 1) at.value++
+    else go(parts()[0])
+    return
+  }
+  if (atEnd.value) {
+    at.value = 0
+    return go()
+  }
+  go(parts().find((p) => p.getBoundingClientRect().top > navHeight() + 40))
+}
+
+function prev() {
+  if (!slim.value) at.value = Math.max(0, at.value - 1)
+  else go(parts().reverse().find((p) => p.getBoundingClientRect().top < navHeight() - 40))
+}
+
+function replay(i: number) {
+  at.value = i
+}
+
+function onScroll() {
+  const el = hallEl.value
+  if (!el) return
+  slim.value = el.getBoundingClientRect().bottom < window.innerHeight * 0.45
+  const last = parts().at(-1)
+  atEnd.value = !!last && last.getBoundingClientRect().top < window.innerHeight * 0.5
+}
+
+function onKey(e: KeyboardEvent) {
+  if (slim.value || e.altKey || e.ctrlKey || e.metaKey) return
+  if ((e.target as HTMLElement).closest('input, textarea, select, [role="tablist"]')) return
+  if (e.key === 'ArrowRight') next()
+  else if (e.key === 'ArrowLeft') prev()
+}
+
+/* ---------- Thử bài hát ---------- */
+
+const lyrics = ref(song.sample)
+const slides = computed(() => splitSong(lyrics.value))
+const SHOW = 4
+
+/* ---------- Thử tìm câu ---------- */
+
+const verses = computed(() => searchVerses[mainTongue.value] ?? searchVerses.en!)
+const typed = ref<string>()
+const query = computed({ get: () => typed.value ?? h.value.prepare.bible.sample, set: (v) => (typed.value = v) })
+const words = computed(() => fold(query.value).split(/\s+/).filter(Boolean))
+const matches = (word: string) => words.value.some((w) => fold(word).startsWith(w))
+const hasPhrase = (text: string) => fold(text).includes(words.value.join(' '))
+const found = computed(() =>
+  words.value.length
+    ? verses.value
+        .filter(([text]) => {
+          const inVerse = fold(text).split(/[^\p{L}\d-]+/u)
+          return words.value.every((w) => inVerse.some((v) => v.startsWith(w)))
+        })
+        // Câu có đúng cụm vừa gõ đứng trước câu chỉ có đủ các chữ.
+        .sort((a, b) => Number(hasPhrase(b[0])) - Number(hasPhrase(a[0])))
+        .slice(0, 3)
+    : []
+)
+const chosen = ref<string>()
+const verse = computed(() => found.value.find(([, r]) => r === chosen.value) ?? found.value[0])
+/** Tách câu thành chữ và khoảng trống để tô chữ khớp, không dùng v-html. */
+const pieces = (text: string) => text.split(/([\p{L}\d-]+)/u)
+
+/* ---------- Bài giảng, điện thoại, tải về ---------- */
+
+const sermonVerse = computed(() => (searchVerses[mainTongue.value] ?? searchVerses.en!)[0])
+
+type Role = 'pastor' | 'band' | 'interpreter'
+const role = ref<Role>('pastor')
+const roleShows = computed(() => {
+  const [i, screen]: [number, ScreenId] =
+    role.value === 'pastor' ? [3, 'main'] : role.value === 'band' ? [2, 'band'] : [3, 'left']
+  return shown(steps[i], screen)
+})
+
+const copied = ref(false)
+const address = ref('')
+async function copyLink() {
+  const url = new URL(link('/download'), window.location.origin).href
+  try {
+    await navigator.clipboard.writeText(url)
+    copied.value = true
+  } catch {
+    address.value = url
+  }
+}
+
+const flowName = (s: Step, screen: ScreenId) =>
+  screen === 'main' ? h.value.flow.kinds[s.id] : h.value.flow.actions[s.flow[screen] as FlowAction]
+const columns: ScreenId[] = ['main', 'left', 'right', 'band']
+const poster = computed(() => {
+  const files = videos.videos.find((v) => v.id === 'show-control')!.files as Record<string, { file: string }>
+  return `/videos/${(files[mainTongue.value] ?? files.en).file.replace(/\.mp4$/, '')}.webp`
+})
+
+let watcher: ResizeObserver | undefined
+onMounted(async () => {
+  await nextTick()
+  watcher = new ResizeObserver(draw)
+  watcher.observe(hallEl.value!)
+  onScroll()
+  window.addEventListener('scroll', onScroll, { passive: true })
+  window.addEventListener('keydown', onKey)
+})
 onBeforeUnmount(() => {
-  cleanupFns.forEach((fn) => fn())
-  cleanupFns = []
+  watcher?.disconnect()
+  window.removeEventListener('scroll', onScroll)
+  window.removeEventListener('keydown', onKey)
 })
 </script>
 
 <template>
-  <div ref="containerRef" class="signal-map">
-    <svg ref="svgRef" id="routeSvg"></svg>
+  <div ref="root" class="kh">
+    <section ref="hallEl" class="hall" :class="{ 'is-singing': current.room.sing, 'is-wide': wide }" :style="light" :aria-label="h.hall.label">
+      <svg class="hall__room" :viewBox="view" aria-hidden="true" v-html="picture" />
 
-    <main ref="diagramRef" id="diagram">
-      <section
-        v-for="(beat, i) in beats"
-        :key="beat.id"
-        :ref="(el) => setBeatRef(i, el as Element | null)"
-        class="beat"
-        :class="{ 'beat--open': beat.kind === 'open', 'beat--end': beat.kind === 'end' }"
-        :style="beat.sectionStyle"
-      >
-        <div
-          class="stage"
-          :class="{ 'stage--centered': beat.kind === 'centered' }"
-          :style="beat.stageStyle"
-        >
-          <template v-if="beat.kind === 'open' || beat.kind === 'end'">
-            <img
-              v-if="!logoFailed"
-              class="logo-mark logo-mark--img"
-              :src="withBase('/home/logoK.png')"
-              alt="Koinonia"
-              @error="logoFailed = true"
-            />
-            <div v-else class="logo-mark" />
-
-            <h1 v-if="beat.kind === 'open'" class="wordmark">Koinonia</h1>
-            <h2 v-else class="wordmark wordmark--sm">Download Koinonia</h2>
-
-            <p v-if="beat.kind === 'open'" class="tagline-en">Create. Present. Connect.</p>
-            <p class="tagline-vi">{{ text(beat.id) }}</p>
-
-            <div v-if="beat.kind === 'end'" class="actions">
-              <a class="btn btn--primary" :href="link('/download')">{{ t.home.download }}</a>
-              <a class="btn btn--ghost" :href="link(site.links.docs)">{{ t.home.guide }}</a>
-            </div>
-          </template>
-
-          <template v-else-if="beat.kind === 'centered'">
-            <div class="keyword-block keyword-block--static">
-              <span class="tag">{{ beat.tag }}</span>
-              <h2 class="kw">
-                <span v-for="(line, li) in beat.kwLines" :key="li" class="kw-line">{{ line }}</span>
-              </h2>
-              <p class="vi">{{ text(beat.id) }}</p>
-            </div>
-          </template>
-
-          <template v-else>
-            <div class="keyword-block" :style="beat.kwStyle">
-              <span class="tag">{{ beat.tag }}</span>
-              <h2 class="kw" :style="beat.kwHeadingStyle">
-                <span v-for="(line, li) in beat.kwLines" :key="li" class="kw-line">{{ line }}</span>
-              </h2>
-              <p class="vi">{{ text(beat.id) }}</p>
-            </div>
-
-            <div
-              v-for="s in beat.screens"
-              :key="s.key"
-              class="screen"
-              :class="'screen--' + s.type"
-              :style="s.style"
-            >
-              <div class="screen__inner">
-                <img
-                  v-if="s.image"
-                  :src="withBase(s.image)"
-                  :alt="s.label || beat.tag"
-                  loading="lazy"
-                  @error="onScreenImageError"
-                />
-                <template v-else>
-                  <div
-                    v-for="(bar, bi) in s.bars"
-                    :key="bi"
-                    class="screen__bar"
-                    :style="{ width: bar.width, opacity: bar.opacity ?? 1, '--sc-color': 'var(--c-' + s.color + ')' }"
-                  ></div>
-                </template>
-              </div>
-              <span
-                v-if="s.label"
-                class="screen__label"
-                :style="{ '--sc-color': 'var(--c-' + s.color + ')' }"
-              >{{ s.label }}</span>
-            </div>
-          </template>
+      <div v-for="screen in (['main', 'left', 'right'] as const)" :key="screen" class="screen" :class="`screen--${screen}`" :style="px(place[screen])">
+        <div v-for="(s, i) in steps" :key="s.id" class="screen__slide" :class="{ 'is-on': i === at }" :aria-hidden="i !== at">
+          <HomeSlide v-bind="shown(s, screen)" :tag="screen === 'main' && i === 0 ? 'h1' : undefined" />
         </div>
-      </section>
-    </main>
+      </div>
+
+      <label v-for="side in (['left', 'right'] as const)" :key="side" class="tongue" :class="`tongue--${side}`" :style="pickAt(place[side])">
+        <span class="kh-hide">{{ h.hall[side] }}</span>
+        <select v-if="side === 'left'" v-model="left">
+          <option v-for="l in tvLanguages" :key="l.code" :value="l.code">{{ l.name }}</option>
+        </select>
+        <select v-else v-model="right">
+          <option v-for="l in tvLanguages" :key="l.code" :value="l.code">{{ l.name }}</option>
+        </select>
+      </label>
+    </section>
+
+    <section data-part class="part part--apricot">
+      <div class="wrap about">
+        <h2>{{ h.about.title }}</h2>
+        <p class="lead">{{ h.about.text }}</p>
+        <ul class="facts">
+          <li v-for="f in h.about.facts" :key="f">{{ f }}</li>
+        </ul>
+      </div>
+    </section>
+
+    <section data-part class="part part--white">
+      <div class="wrap">
+        <h2>{{ h.prepare.title }}</h2>
+        <p class="lead">{{ h.prepare.text }}</p>
+
+        <div class="try">
+          <div class="try__text">
+            <h3>{{ h.prepare.song.title }}</h3>
+            <p>{{ h.prepare.song.text }}</p>
+          </div>
+          <div class="try__in">
+            <label for="kh-song">{{ h.prepare.song.input }}</label>
+            <textarea id="kh-song" v-model="lyrics" rows="10" maxlength="4000" spellcheck="false" />
+            <small>{{ h.prepare.song.hint }}</small>
+          </div>
+          <div class="try__out" aria-live="polite">
+            <div class="deck">
+              <div v-for="(s, i) in slides.slice(0, SHOW)" :key="i" class="card"><HomeSlide :text="s" scene="night" /></div>
+            </div>
+            <p v-if="slides.length > SHOW" class="more">{{ h.prepare.song.more(slides.length - SHOW) }}</p>
+          </div>
+        </div>
+
+        <div class="try">
+          <div class="try__text">
+            <h3>{{ h.prepare.bible.title }}</h3>
+            <p>{{ h.prepare.bible.text }}</p>
+          </div>
+          <div class="try__in">
+            <label for="kh-verse">{{ h.prepare.bible.input }}</label>
+            <input id="kh-verse" v-model="query" type="search" maxlength="80" autocomplete="off" spellcheck="false" />
+            <ul class="found">
+              <li v-for="[text, reference] in found" :key="reference">
+                <button type="button" :aria-pressed="verse?.[1] === reference" @click="chosen = reference">
+                  <b>{{ reference }}</b>
+                  <span><template v-for="(p, i) in pieces(text)" :key="i"><mark v-if="i % 2 && matches(p)">{{ p }}</mark><template v-else>{{ p }}</template></template></span>
+                </button>
+              </li>
+            </ul>
+            <p v-if="!found.length" class="none">{{ h.prepare.bible.none }}</p>
+            <small v-else>{{ h.prepare.bible.hint }}</small>
+          </div>
+          <div class="try__out" aria-live="polite">
+            <div v-if="verse" class="card card--big"><HomeSlide :text="verse[0]" :note="verse[1]" scene="light" /></div>
+          </div>
+        </div>
+
+        <div class="try">
+          <div class="try__text">
+            <h3>{{ h.prepare.sermon.title }}</h3>
+            <p>{{ h.prepare.sermon.text }}</p>
+          </div>
+          <div class="try__in">
+            <span class="try__label">{{ h.prepare.sermon.input }}</span>
+            <div class="paper">
+              <strong>{{ h.prepare.sermon.lines[0] }}</strong>
+              <span>{{ h.prepare.sermon.lines[1] }}</span>
+              <span class="paper__ref">{{ h.prepare.sermon.lines[2] }}</span>
+            </div>
+            <small>{{ h.prepare.sermon.hint }}</small>
+          </div>
+          <div class="try__out">
+            <div class="deck">
+              <div class="card"><HomeSlide :text="h.prepare.sermon.lines[0]" :note="h.prepare.sermon.lines[1]" scene="word" title /></div>
+              <div class="card"><HomeSlide :text="sermonVerse[0]" :note="sermonVerse[1]" scene="word" /></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="aside">{{ h.prepare.pptx }}</p>
+      </div>
+    </section>
+
+    <section data-part class="part part--plum">
+      <div class="wrap">
+        <h2>{{ h.flow.title }}</h2>
+        <p class="lead">{{ h.flow.text }}</p>
+        <div class="flow">
+          <div class="flow__row flow__row--head" aria-hidden="true">
+            <span v-for="c in columns" :key="c">{{ h.flow.columns[c] }}</span>
+          </div>
+          <button
+            v-for="(s, i) in steps"
+            :key="s.id"
+            type="button"
+            class="flow__row"
+            :class="{ 'is-on': i === at }"
+            :aria-pressed="i === at"
+            @click="replay(i)"
+          >
+            <span v-for="c in columns" :key="c" class="flow__cell">
+              <span class="card"><HomeSlide v-bind="shown(s, c)" /></span>
+              <em><span class="kh-hide">{{ h.flow.columns[c] }}: </span>{{ flowName(s, c) }}</em>
+            </span>
+          </button>
+        </div>
+        <a class="go" :href="link('/guide/outputs#luong-man-hinh')">{{ h.flow.link }}</a>
+      </div>
+    </section>
+
+    <section data-part class="part part--apricot">
+      <div class="wrap phone">
+        <div>
+          <h2>{{ h.phone.title }}</h2>
+          <p class="lead">{{ h.phone.text }}</p>
+          <div class="roles">
+            <button v-for="(r, id) in h.phone.roles" :key="id" type="button" :aria-pressed="role === id" @click="role = id">
+              <b>{{ r.name }}</b>
+              <span>{{ r.text }}</span>
+            </button>
+          </div>
+        </div>
+        <div class="device" aria-live="polite">
+          <div class="device__glass">
+            <b>{{ h.phone.roles[role].name }}</b>
+            <div class="card"><HomeSlide v-bind="roleShows" /></div>
+            <div v-if="role === 'interpreter'" class="device__watch">{{ h.phone.watch }}</div>
+            <div v-else class="device__keys">
+              <template v-if="role === 'band'"><i>{{ h.phone.first }}</i><i>{{ h.phone.last }}</i></template>
+              <i class="big">{{ h.hall.prev }}</i><i class="big main">{{ h.hall.next }}</i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-part class="part part--white">
+      <div class="wrap">
+        <h2>{{ h.app.title }}</h2>
+        <p class="lead">{{ h.app.text }}</p>
+        <figure class="shot">
+          <img :src="withBase(poster)" width="720" height="405" loading="lazy" :alt="h.app.alt" />
+          <figcaption>{{ h.app.caption(videos.appVersion) }}</figcaption>
+        </figure>
+        <a class="go" :href="link('/products/videos')">{{ h.app.videos(videos.videos.length) }}</a>
+      </div>
+    </section>
+
+    <section data-part class="part part--violet">
+      <div class="wrap faq">
+        <h2>{{ h.faq.title }}</h2>
+        <div>
+          <details v-for="(x, id) in h.faq.items" :key="id" :open="String(id) === 'free'">
+            <summary>{{ x.q }}</summary>
+            <p>{{ x.a }}</p>
+          </details>
+          <a class="go" :href="link('/faq')">{{ h.faq.more }}</a>
+        </div>
+      </div>
+    </section>
+
+    <section data-part class="part part--coral">
+      <div class="wrap">
+        <h2>{{ h.get.title }}</h2>
+        <p class="lead only-pc">{{ h.get.text(site.release.platform) }}</p>
+        <p class="lead only-phone">{{ h.get.phone }}</p>
+        <div class="actions">
+          <button type="button" class="btn btn--main only-phone" @click="copyLink">{{ copied ? h.get.copied : h.get.copy }}</button>
+          <a class="btn btn--main only-pc" :href="link('/download')">{{ h.get.download(site.release.version) }}</a>
+          <a class="btn" :href="link(site.links.docs)">{{ h.get.guide }}</a>
+        </div>
+        <p v-if="address" class="address">{{ address }}</p>
+      </div>
+    </section>
+
+    <div ref="barEl" class="bar" :class="{ 'is-slim': slim }">
+      <div class="bar__in">
+        <p class="bar__say" aria-live="polite">{{ caption }}</p>
+        <div class="bar__band">
+          <div class="screen screen--band">
+            <div v-for="(s, i) in steps" :key="s.id" class="screen__slide" :class="{ 'is-on': i === at }" :aria-hidden="i !== at">
+              <HomeSlide v-bind="shown(s, 'band')" />
+            </div>
+          </div>
+          <span>{{ h.hall.band }}</span>
+        </div>
+        <div class="bar__keys">
+          <button type="button" @click="prev">{{ h.hall.prev }}</button>
+          <button type="button" class="next" :class="{ 'is-calling': at === 0 && !slim }" @click="next">{{ slim && atEnd ? h.hall.again : h.hall.next }}</button>
+        </div>
+      </div>
+    </div>
   </div>
 </template>
 
-<style scoped>
-.signal-map {
-  --bg: #0c0c0d;
-  --surface: #171512;
-  --text-1: #f4f1ea;
-  --text-2: #8a8579;
-  --text-3: #56534c;
-  --line: #262420;
-  --trunk: #55524a;
-
-  --c-create: #c1622f;
-  --c-control: #6f7c62;
-  --c-tv: #cf9b3f;
-  --c-projector: #7c8a99;
-  --c-band: #9a7089;
-
-  position: relative;
-  background: var(--bg);
-  color: var(--text-1);
-  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  /* Chỉ chặn cuộn ngang (vài đường tín hiệu/screen sát mép có thể tràn
-     nhẹ ra ngoài ở màn hình hẹp) — overflow-y phải khai báo rõ "visible",
-     nếu không trình duyệt tự suy ra overflow-y: auto (theo spec, khi chỉ
-     một trục overflow khác "visible" thì trục còn lại cũng bị ép khỏi
-     "visible"), biến chính khối này thành một vùng cuộn riêng, sinh thêm
-     thanh cuộn phụ bên cạnh thanh cuộn chính của trang. */
-  overflow-x: hidden;
-  overflow-y: visible;
-}
-
-.signal-map ::selection {
-  background: var(--c-create);
-  color: #100b08;
-}
-
-#routeSvg {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 0;
-  pointer-events: none;
-  overflow: visible;
-}
-
-#diagram {
-  position: relative;
-  max-width: 1320px;
-  margin: 0 auto;
-  padding: 0 clamp(20px, 5vw, 56px);
-}
-
-.stage {
-  position: relative;
-  z-index: 1;
-  min-height: 46vh;
-  padding: clamp(3rem, 8vh, 6rem) 0;
-}
-
-.beat--open .stage {
-  min-height: 64vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding-top: clamp(4rem, 12vh, 7rem);
-}
-
-.beat--end .stage {
-  min-height: 58vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-
-.stage--centered {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-}
-
-.keyword-block {
-  position: absolute;
-  max-width: 420px;
-}
-
-.keyword-block--static {
-  position: static;
-}
-
-.keyword-block--static .vi {
-  margin: 0 auto;
-}
-
-.keyword-block .tag {
-  display: inline-block;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.68rem;
-  letter-spacing: 0.14em;
-  color: var(--kw-color, var(--text-2));
-  margin-bottom: 10px;
-}
-
-.keyword-block h2.kw {
-  font-family: 'Big Shoulders Display', sans-serif;
-  font-weight: 800;
-  text-transform: uppercase;
-  line-height: 0.86;
-  letter-spacing: 0.01em;
-  font-size: clamp(2.6rem, 6.4vw, 5.2rem);
-  margin: 0 0 0.5rem;
-  color: var(--text-1);
-}
-
-.kw-line {
-  display: block;
-}
-
-.keyword-block p.vi {
-  font-size: 1rem;
-  line-height: 1.6;
-  color: var(--text-2);
-  max-width: 34ch;
-  margin: 0;
-}
-
-.screen {
-  position: absolute;
-  background: var(--surface);
-  border: 1.5px solid var(--line);
-  opacity: 0;
-  transform: translateY(18px) scale(0.97);
-  transition: opacity 0.75s cubic-bezier(0.2, 0.7, 0.3, 1), transform 0.75s cubic-bezier(0.2, 0.7, 0.3, 1);
-}
-
-.screen.is-visible {
-  opacity: 1;
-  transform: none;
-}
-
-.screen__inner {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 8px;
-  padding: 14%;
-}
-
-.screen__inner img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  position: absolute;
-  inset: 0;
-}
-
-.screen__bar {
-  height: 7%;
-  background: var(--sc-color, var(--text-2));
-  opacity: 0.55;
-  border-radius: 1px;
-}
-
-.screen__label {
-  position: absolute;
-  left: 0;
-  bottom: -22px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.62rem;
-  letter-spacing: 0.12em;
-  color: var(--sc-color, var(--text-2));
-}
-
-.screen--tv {
-  width: min(230px, 30vw);
-  aspect-ratio: 16 / 9;
-  border-width: 7px;
-}
-
-.screen--projector {
-  width: min(150px, 22vw);
-  aspect-ratio: 4 / 3;
-  border-radius: 3px 3px 14px 14px;
-}
-
-.screen--monitor {
-  width: min(190px, 26vw);
-  aspect-ratio: 16 / 10;
-}
-
-.screen--monitor::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  bottom: -22px;
-  width: 5px;
-  height: 22px;
-  background: var(--line);
-  transform: translateX(-50%);
-}
-
-.screen--phone {
-  width: 78px;
-  aspect-ratio: 9 / 18.5;
-  border-radius: 12px;
-  border-width: 5px;
-}
-
-.screen--band {
-  width: min(150px, 22vw);
-  aspect-ratio: 5 / 2;
-  border-radius: 2px;
-}
-
-.wordmark {
-  font-family: 'Big Shoulders Display', sans-serif;
-  font-weight: 800;
-  text-transform: uppercase;
-  font-size: clamp(2.4rem, 7vw, 4.5rem);
-  letter-spacing: 0.02em;
-  margin: 0;
-}
-
-.wordmark--sm {
-  font-size: clamp(2rem, 5.6vw, 3.6rem);
-  margin-bottom: 0.4em;
-}
-
-.logo-mark {
-  width: 34px;
-  height: 34px;
-  background: var(--text-1);
-  clip-path: polygon(0 0, 68% 0, 100% 32%, 100% 100%, 32% 100%, 0 68%);
-  margin-bottom: 22px;
-}
-
-.logo-mark--img {
-  object-fit: contain;
-  background: none;
-  clip-path: none;
-}
-
-.tagline-en {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.85rem;
-  letter-spacing: 0.1em;
-  color: var(--text-2);
-  margin: 14px 0 4px;
-  text-transform: uppercase;
-}
-
-.tagline-vi {
-  font-size: 1rem;
-  color: var(--text-2);
-  margin: 0;
-}
-
-.actions {
-  display: flex;
-  gap: 12px;
-  margin-top: 28px;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 13px 24px;
-  font-weight: 600;
-  font-size: 0.95rem;
-  text-decoration: none;
-  border: 1px solid var(--line);
-  color: var(--text-1);
-  transition: border-color 0.2s ease, background 0.2s ease;
-}
-
-.btn--primary {
-  background: var(--text-1);
-  color: #100b08;
-  border-color: var(--text-1);
-}
-
-.btn--primary:hover {
-  background: var(--c-create);
-  border-color: var(--c-create);
-  color: var(--text-1);
-}
-
-.btn--ghost:hover {
-  border-color: var(--text-2);
-}
-
-.btn:focus-visible {
-  outline: 2px solid var(--c-create);
-  outline-offset: 2px;
-}
-
-@media (max-width: 780px) {
-  .beat,
-  .stage {
-    min-height: 0 !important;
-  }
-
-  .keyword-block {
-    position: static !important;
-    max-width: none;
-    margin-bottom: 22px;
-  }
-
-  .stage {
-    display: flex;
-    flex-direction: column;
-    padding: 2.2rem 0 !important;
-  }
-
-  .beat--open .stage,
-  .beat--end .stage {
-    padding-top: 3.2rem !important;
-  }
-
-  .screen {
-    position: static !important;
-    margin: 0 0 28px;
-    transform: translateY(14px);
-  }
-
-  .screen.is-visible {
-    transform: none;
-  }
-
-  .screen__inner {
-    position: static !important;
-    inset: auto;
-    padding: 14% 12%;
-  }
-
-  .screen__inner img {
-    position: static;
-  }
-
-  .screen__bar {
-    height: 6px !important;
-  }
-
-  .screen__label {
-    position: static !important;
-    display: block;
-    left: auto;
-    bottom: auto;
-    margin-top: 8px;
-  }
-
-  .screen--monitor::after {
-    display: none;
-  }
-
-  .beat:not(.beat--open):not(.beat--end) .stage {
-    padding-left: 4px;
-  }
-
-  #routeSvg {
-    width: 100%;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .screen {
-    transition: none;
-    opacity: 1;
-    transform: none;
-  }
-}
-</style>
+<style src="./home/home.css"></style>
