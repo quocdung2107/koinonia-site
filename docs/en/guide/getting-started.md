@@ -1,69 +1,77 @@
 ---
-title: Introduction & installation
-description: What Koinonia Bible 3.4.0 is, how to install it on Windows, macOS and Linux, and what to do the first time you open it.
-sourceHash: "376fb52566"
+title: Install and get started
+description: Install Koinonia Bible 3.4.0 on Windows, macOS or Linux and put your first slide on the screen.
+sourceHash: "7f394008c4"
 ---
 
-# Introduction & installation
+# Install and get started {#introduction-installation}
 
-Koinonia Bible is a desktop app for reading the Bible, preparing lessons and running the presentation during a service. One app takes the place of three you usually find at the tech desk: Bible software, slide software and projector control software.
+Koinonia Bible runs on the computer at your church's tech desk. You read the Bible, prepare lessons, make slides and project them during the service, all in one app.
 
-This guide covers **version 3.4.0**. The version you are running is shown in **Settings → About**.
+This guide is for **version 3.4.0**. To see which version you have, click ⚙ in the title bar and open **About**.
 
 ## What's in the app
 
-| Area | What it's for |
-|---|---|
-| **Bible** | Read, search, compare translations, highlight, take notes, write study notebooks |
-| **Studio** | Build slides from Scripture, songs, text, notebooks or PowerPoint |
-| **Design** | Choose a ready-made set or create your own layouts and themes |
-| **Session library** | Your services, the song Collection, Saved slides, music and Templates |
-| **Show control** | The operator's window while presenting |
-| **Outputs** | The windows the congregation sees, one per projector or TV |
-| **Phones** | A web page on your local network for changing slides, taking sermon notes, reading chords or acting as a camera |
+The title bar has four tabs. Ctrl+1 to Ctrl+4 switch between them:
 
-The first four are tabs in the title bar; switch between them with Ctrl+1 to Ctrl+4. See [Interface overview](/guide/app-map).
+| Tab | Go there to |
+|---|---|
+| **Bible** | Read, find verses, compare translations, take notes, write in a notebook |
+| **Studio** | Make slides and put the service in order |
+| **Design** | Choose backgrounds, colors, fonts and where the text sits |
+| **Session library** | Reopen past services, find songs, reuse saved slides |
+
+While you present there is also a **Show control window** for the operator and one window on each projector or TV. Phones can join in too, to change slides, show chords or act as a camera.
 
 ## Installing
 
-Get the right file from the [Download](/download) page.
+Get the file for your computer from the [Download](/download) page.
 
-**Windows.** Install from the Microsoft Store, or run `Koinonia-Bible-3.4.0-x64.msi`. The MSI file is not code-signed, so Windows may show a SmartScreen warning; choose **More info → Run anyway**. After installing, you can open `.kon` files by double-clicking them.
+**Windows.** Install from the Microsoft Store, or run `Koinonia-Bible-3.4.0-x64.msi`. The MSI file is not code-signed, so Windows may show a blue warning. Click **More info**, then **Run anyway**. Once installed, `.kon` files open with a double-click.
 
-**macOS.** Choose the `.dmg` file for your chip (see [Download](/download)), open it and drag Koinonia Bible to Applications. The app is not notarized by Apple, so macOS blocks it the first time. Go to **System Settings → Privacy & Security** and click **Open Anyway**.
+**macOS.** Pick the `.dmg` for your chip, open it and drag Koinonia Bible to Applications. Apple has not notarized the app, so the Mac won't open it the first time. Go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
-**Linux.** For the AppImage, make it executable (`chmod +x Koinonia-Bible-3.4.0-linux-x86_64.AppImage`) and run it. On Ubuntu or Debian, install the `.deb` package with your package manager or `sudo apt install ./Koinonia-Bible-3.4.0-linux-amd64.deb`.
+**Linux.** For the AppImage, run this command and then open the file:
+
+```
+chmod +x Koinonia-Bible-3.4.0-linux-x86_64.AppImage
+```
+
+On Ubuntu or Debian, install the `.deb` package:
+
+```
+sudo apt install ./Koinonia-Bible-3.4.0-linux-amd64.deb
+```
 
 ## Switch the app to English {#doi-sang-tieng-anh}
 
-The interface starts in Vietnamese the first time you open the app. To change it, click ⚙ at the right of the title bar, stay on the first tab (**Chung**, General) and choose English under **Ngôn ngữ** (Language). The app remembers your choice, and this guide uses the English names from here on.
+Koinonia starts in Vietnamese. Click ⚙ at the right of the title bar, stay on the first tab (**Chung**) and pick English under **Ngôn ngữ**. The app remembers it. From here on, this guide uses the English names.
 
 ## Basic or Full
 
-On a new computer, Koinonia asks which mode you want to start in.
+The first time it opens, Koinonia asks which mode you want. If you're not sure, choose **Basic**. It covers songs, Scripture and sermons with fewer buttons on the screen.
 
-- **Basic** shows only what you need to prepare and show a service.
-- **Full** adds animations, run scripts, Group Locks, Screen Flow, phone roles, paired computers, Shared songs and Connections (API).
+**Full** adds animations, songs that run with music, Group Locks, Screen Flow, phone roles, paired computers, Shared songs and connections to other devices.
 
-Change it any time in **Settings → General**. Switching modes never deletes data, and anything you are already using stays visible.
+You can change it any time in **Settings → General**. Your work stays as it is, and Basic doesn't hide a feature you are already using.
 
 ## The first time you open it
 
-The app opens in **Studio** with a session ready. Five steps take you to your first slide on screen.
+The app opens in **Studio** with a session already made. Each service is one session. These five steps put a slide on the screen.
 
-1. **Create a session for the service.** Open the **Session library**, type a name, pick a Template if you like (such as *Sunday worship*) and click **Create session**. See [Sessions](/guide/projects).
-2. **Add content.** In **Studio**, click **+ Add content** and choose **Bible** or **Bulk import**. See [Adding content](/guide/content).
-3. **Choose a look.** In the **Design** tab, pick a ready-made set. See [Design](/guide/design).
-4. **Connect the screen.** Plug in the projector or TV, click **Present** to open Show control, and choose the display to use. See [Outputs](/guide/outputs).
-5. **Try it.** Click **Start show**, then click a slide. See [Show control](/guide/controller).
+1. **Create a session.** Open the **Session library**, type a name for the service and click **Create session**. Choose a Template such as *Sunday worship* and your slides come with a background. See [Sessions](/guide/projects).
+2. **Choose the screen.** Plug in the projector or TV. In **Studio**, open **Session settings**, go to **Outputs** and pick it. See [Outputs](/guide/outputs).
+3. **Add content.** Click **+ Add content** and choose **Bible** or **Bulk import**. See [Adding content](/guide/content).
+4. **Start.** Click **Present** in the title bar to open the Show control window, then click **Start show**.
+5. **Try it.** Click a slide, press → for the next one, press **Blank** for a black screen. When you're done, click **End show…**. See [Show control](/guide/controller).
 
-The app shows the same five steps the first time. Open them again from the **?** button in the toolbar.
+Studio shows the same five steps and ticks off the ones you've done. If you close the list, click **?** and choose **Show the first five steps again**.
 
 ## What to read next
 
-| You are | Read |
+| Your job | Read |
 |---|---|
 | Writing sermons or lessons | [Reading the Bible](/guide/reader), [Notes & Topics](/guide/notes), [Study notebook](/guide/notebook) |
-| Preparing slides | [Studio](/guide/studio), [Adding content](/guide/content), [Songs](/guide/songs), [Design](/guide/design) |
-| Running the projector | [Outputs](/guide/outputs), [Show control](/guide/controller), [Live notes](/guide/live-notes), [Service checklist](/guide/service-checklist) |
-| A pastor, worship leader or band member | [Phones](/guide/remote) |
+| Making slides during the week | [Studio](/guide/studio), [Adding content](/guide/content), [Songs](/guide/songs), [Design](/guide/design) |
+| Running the screen on Sunday | [Show control](/guide/controller), [Outputs](/guide/outputs), [Live notes](/guide/live-notes), [Service checklist](/guide/service-checklist) |
+| Preaching, leading worship, playing | [Phones](/guide/remote) |

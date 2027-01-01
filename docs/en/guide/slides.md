@@ -1,48 +1,53 @@
 ---
 title: Layers & Format
-description: Working with text, image, video and shape layers on the canvas; text formatting, fill and border, position and the shape library.
-sourceHash: "a64c85270f"
+description: Add text, pictures, video and shapes to a slide, change how they look and fix text that doesn't fit.
+sourceHash: "57417b9b09"
 ---
 
 # Layers & Format
 
-Each slide has a background and a stack of layers. There are four kinds of layer: **text**, **image**, **video** and **shape**. A layer generated from a layout has a role (title, body and so on) and receives text according to that role; layers you add yourself are free layers.
+A slide is a background with layers stacked on top. A layer is **text**, a **picture**, a **video** or a **shape**.
+
+Slides made from a song or a Bible passage already have a few layers, one for each part such as the title or the body. Layers you add yourself are never moved by the layout.
 
 ## The Layers tab
 
-The layers are listed in stacking order, topmost first. **Add layer** creates a text, image or video layer, or opens the **Shape library**. Each row has show/hide and lock buttons; a locked layer cannot be dragged by accident on the canvas. Double-click a name to rename it. Selecting in the list and on the canvas is the same thing: click, Ctrl and Shift work as they do everywhere else in the app.
+The layer on top of the slide is first in the list. Click **Add layer** to add text, a picture or a video, or to open the **Shape library**.
+
+Each row lets you hide or lock the layer. A locked layer can't be dragged by accident. Double-click a name to change it, which helps a lot on slides with many layers.
 
 ## The Format tab
 
-The sections always appear in the same order; any that do not apply to the selected kind of layer are hidden.
+Select a layer and this tab shows what applies to it.
 
-**Layer.** The layer's name, kind and role (if it came from a layout).
+- **Content:** the text itself. For pictures and video, the file and how it fits: **Fit inside**, **Fill and crop** or **Stretch**. Video also has autoplay, loop, mute and volume.
+- **Text:** font, size, color, alignment, line spacing, shadow and outline.
+- **Fill and border:** the color, border and rounded corners of the box.
+- **Position and size:** type numbers when you need to be exact, or rotate and flip.
 
-**Content.** The text of a text layer. For images and video: choose the file, how it fits (contain, cover, stretch), the focal point and zoom; video adds autoplay, loop, mute and volume. While presenting, Show control has a seek bar for video.
+To color just a few words, double-click the text layer, select them and use **Format the selected text**.
 
-**Text.** Font, theme text style, size, bold, italic, underline, color, horizontal and vertical alignment, line spacing, text effects (shadow, outline, box background) and their strength. **Shrink text to fit the box** keeps long text inside its box. To style only part of the text, select it while editing and use **Format the selected text**.
+Turn on **Shrink text to fit the box** when the length of the text varies.
 
-**Fill and border.** The layer's background color, border color and thickness, and rounded corners. Shape layers also have gradient fill.
-
-**Position and size.** Coordinates, width, height, keep proportions, rotation, flip horizontally, flip vertically. You can type into every number field.
-
-With several layers selected, the shared sections appear in one panel. A field showing **Mixed** means the layers differ; editing it applies the value to all of them.
+With several layers selected you edit them together. A box that reads **Mixed** means the layers differ. Change it and they all take the same value.
 
 ## Shape library
 
-166 ready-made shapes in categories: arrows, stars, speech bubbles, flowchart, brackets, arcs and more. Search by name or category. Click a shape to insert it; if you insert several in a row, each is offset slightly so they do not stack exactly. An inserted shape is a shape layer whose color, border, gradient and rotation you can change and which you can animate. To put text in a shape, place a text layer on top.
+There are 166 shapes, including arrows, stars, speech bubbles and flowchart blocks. Type a name to search. Click a shape to put it on the slide, then change its color or border and rotate it. For text inside a shape, put a text layer on top.
 
-## Slides and groups of slides
+## Common slide jobs {#slides-and-groups-of-slides}
 
-| Task | How |
+| To | Do this |
 |---|---|
-| Duplicate a slide | **Duplicate slide** in the slide tree's command bar |
-| Split a long slide in two | **Split slide into 2** |
-| Merge two slides | Select exactly 2 slides, then **Merge 2 slides** |
-| Duplicate a layer | **Duplicate** in the bar above the canvas; the copy is a free layer, and editing it does not affect the original |
-| Group layers | **Group** moves several layers as one block, **Ungroup** separates them |
-| Hide a slide from the playlist | Hide it in the tree; Next and Previous skip hidden slides |
+| Split a slide that is too long | Select it, ⋯ → **Split slide into 2** |
+| Join two short slides | Select both, ⋯ → **Merge 2 slides** |
+| Skip a slide without deleting it | Select it and click the hide button. Next will pass over it |
+| Move several layers together | Select them and click **Group** above the slide |
 
-## Overflowing text
+## Text that doesn't fit {#overflowing-text}
 
-Slides generated from content are measured as they are created: text shrinks to no less than 80%, then continues on a new slide if it is still too long. Slides that still overflow have a badge in the tree. By default Koinonia does not keep measuring while you edit by hand, so that editing stays smooth; click **Check all** to measure the whole session again, or turn on **Check text overflow while designing** in **Session settings → Default settings**.
+When Koinonia makes a slide, it shrinks the text if needed, down to 80% of its normal size. If that's not enough, the rest goes on a new slide.
+
+After you edit a slide by hand, the app doesn't keep measuring, because that would slow the computer down. So click **Check all** in the slide list before the service. Any slide with overflowing text gets a warning mark.
+
+If your computer is fast and you want the warning while you type, turn on **Check text overflow while designing** in **Session settings → Default settings**.

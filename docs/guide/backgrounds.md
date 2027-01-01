@@ -1,67 +1,64 @@
 ---
 title: Nền động
-description: Cảnh nền chuyển động vẽ bằng GPU, hoạt hình Lottie, mẫu theo mùa lễ, đổi theo bước và gói mẫu JSON.
+description: Đặt nền chuyển động cho slide như bầu trời sao, ánh nến, tuyết rơi, và giữ cho máy chạy mượt.
 ---
 
 # Nền động
 
-Nền động là cảnh chuyển động liên tục phía sau chữ: bầu trời sao, cực quang, ánh nến, mặt nước, tuyết rơi. Cảnh được vẽ bằng GPU theo thời gian thực, không phải video, nên nhẹ, không lặp đoạn và chạy liền mạch giữa các slide cùng cảnh.
+Nền động là những cảnh chuyển động nhẹ phía sau chữ: sao, ánh nến, mặt nước, tuyết rơi. Nó không phải video nên không có đoạn lặp lại, và khi bạn chuyển slide, nền vẫn chạy tiếp không bị giật.
 
-## Mở hộp Nền động
+## Đặt nền động cho slide {#mo-hop-nen-đong}
 
-Ở tab Soạn, cột phải, tab **Slide**, mục **Nền** có nút **Tuỳ chỉnh nền động…**. Hộp thoại có hai tab:
+Ở tab Soạn, chọn slide, mở tab **Slide** ở cột phải, tìm mục **Nền** rồi bấm **Tuỳ chỉnh nền động…**.
 
-- **Cảnh**: danh sách cảnh đang dùng (tối đa ba cảnh chồng nhau, vẽ từ trên xuống) và tham số của cảnh đang chọn.
-- **Mẫu**: mẫu dựng sẵn và mẫu bạn đã lưu.
+Nhanh nhất là sang tab **Mẫu** và bấm một mẫu: Giáng Sinh, Phục Sinh, Lễ Ngũ Tuần, Xuân, Thu, Đêm thờ phượng, Cầu nguyện, Biển lặng… Khung xem trước dùng đúng slide bạn đang sửa, nên thấy ngay chữ có dễ đọc không. Nếu chữ chìm vào nền, hộp này sẽ báo, và bạn bấm **Thêm lớp phủ tối 40%**.
 
-Khung xem trước dùng đúng slide đang sửa. Nếu chữ khó đọc trên nền, hộp báo tỉ lệ tương phản và gợi ý **Thêm lớp phủ tối 40%**. **Áp cho N slide đang chọn** đặt cùng nền cho nhiều slide.
+Đang chọn nhiều slide thì bấm nút **Áp cho … slide đang chọn** để đặt một lượt.
 
-## Cảnh có sẵn
+## Tự pha cảnh {#canh-co-san}
+
+Tab **Cảnh** cho bạn chồng tối đa ba cảnh lên nhau và chỉnh màu, tốc độ, mật độ từng cảnh. Thích một cảnh nhưng muốn nó khác đi chút, bấm **Đổi ngẫu nhiên** vài lần.
 
 | Nhóm | Cảnh |
 |---|---|
 | Ánh sáng | Tia sáng, Tia sáng từ ảnh nền, Ánh nến |
 | Vũ trụ | Bầu trời sao, Tinh vân, Thiên hà, Cực quang |
 | Nước | Mặt nước gợn sóng, Phản chiếu mặt nước, Giọt nước trên kính |
-| Thời tiết, thiên nhiên | Sương mù, Hạt rơi (tuyết, lá, cánh hoa, mưa, đom đóm, bụi sáng, pháo giấy, đốm sáng, ảnh tự chọn), Gió lay |
+| Thiên nhiên | Sương mù, Hạt rơi (tuyết, lá, cánh hoa, mưa, đom đóm, pháo giấy…), Gió lay |
 | Trừu tượng | Dải màu chuyển động, Ghim biến dạng |
-| Hoạt hình | Hoạt hình Lottie |
+| Hoạt hình | Tệp Lottie của bạn |
 
-Mỗi cảnh có tham số riêng (màu, mật độ, tốc độ, độ sáng, góc…) và chế độ hoà trộn. **Đổi ngẫu nhiên** tạo một biến thể khác của cùng cảnh.
+**Gió lay** và **Ghim biến dạng** làm cho chính tấm ảnh nền chuyển động, như lá cây lay nhẹ. Bấm đúp lên ảnh để cắm ghim: ghim cố định giữ chỗ đó đứng yên, ghim lắc kéo phần ảnh quanh nó đung đưa.
 
-**Gió lay** và **Ghim biến dạng** làm ảnh nền chuyển động: bấm đúp lên ảnh để thêm ghim; ghim cố định giữ phần ảnh đứng yên, ghim lắc hoặc nhấp nhô kéo phần ảnh quanh nó.
+## Mẫu của bạn {#mau-dung-san}
 
-**Hoạt hình Lottie** nhận file `.lottie` hoặc `.lottie.json`.
+Chỉnh xong một cảnh vừa ý, bấm **Lưu làm mẫu** để tuần sau dùng lại.
 
-## Mẫu dựng sẵn
+### Gửi mẫu cho người khác {#goi-mau}
 
-Giáng Sinh, Phục Sinh, Lễ Ngũ Tuần, Mùa xuân, Mùa thu, Đêm thờ phượng, Cầu nguyện, Thiên hà, Cực quang, Mưa, Biển lặng, Đốm sáng. Chỉnh xong một cảnh ưng ý thì **Lưu làm mẫu**.
+**Xuất gói…** ghi các mẫu thành một tệp nhỏ, người nhận bấm **Nhập gói…**. Ảnh và tệp Lottie lấy từ máy bạn không nằm trong gói, phải gửi riêng. Mẫu lưu theo máy, không đi theo Phiên.
 
-## Đổi nền theo bước
+## Đổi nền khi bấm Tiếp {#đoi-nen-theo-buoc}
 
-Nền động có thể đổi tham số khi người vận hành bấm Tiếp. Chọn một bước Build trong hộp, chỉnh tham số; khi tới bước đó cảnh chuyển mượt sang giá trị mới trong khoảng thời gian bạn đặt. Ví dụ: bầu trời sáng dần khi câu Kinh Thánh cuối hiện ra.
+Nền có thể thay đổi theo từng lần bấm Tiếp, ví dụ trời sáng dần khi câu cuối hiện ra. Trong hộp Nền động, chọn bước cần đổi rồi chỉnh lại cảnh và thời gian chuyển. Lúc chiếu, tới bước đó nền tự chuyển dần sang cảnh mới.
 
-## Nền động trong chủ đề và trong lớp
+## Nền động trong chủ đề {#nen-đong-trong-chu-đe-va-trong-lop}
 
-Chủ đề cũng mang được nền động: slide được áp chủ đề nhận luôn cảnh nền. Một lớp ảnh có thể chứa cảnh riêng (**Cảnh trong lớp**), chạy trong khung của lớp đó khi trình chiếu.
+Đặt nền động vào [chủ đề](/guide/design#chu-de) thì mọi slide dùng chủ đề đó đều có. Một lớp ảnh cũng chứa được cảnh riêng, chỉ chạy trong khung của nó.
 
-## Gói mẫu
+## Khi máy chạy không mượt {#hieu-nang}
 
-**Xuất gói…** lưu các mẫu thành file JSON (tối đa 1 MB) để gửi cho người khác; **Nhập gói…** nạp gói nhận được. Gói chỉ chứa dữ liệu tham số; hoạt hình Lottie và ảnh từ đường dẫn trên máy không đi kèm gói. Mẫu và gói lưu theo máy, không đi theo file Phiên.
+Vào **Cài đặt Phiên → Cài đặt mặc định → Nền động**, xem **Chất lượng trên máy này**.
 
-## Hiệu năng
-
-**Cài đặt Phiên → Cài đặt mặc định → Nền động → Chất lượng trên máy này**:
-
-| Mức | Khi nào dùng |
+| Mức | Dùng khi |
 |---|---|
-| Tự động | Mặc định; tự hạ chất lượng khi máy chậm và nâng lại khi rảnh |
+| Tự động | Cứ để mức này trước. Máy chậm thì nó tự giảm, rảnh lại tự tăng |
 | Cao | Máy có card đồ hoạ tốt |
-| Tiết kiệm | Máy văn phòng, máy cũ |
-| Tắt | Chỉ hiện khung tĩnh |
+| Tiết kiệm | Máy văn phòng hoặc máy cũ |
+| Tắt | Nền đứng yên |
 
-**Hiện bảng đo hiệu năng trên màn hình chiếu** giúp kiểm tra máy chiếu thật trước buổi nhóm; nhớ tắt khi chiếu.
+Muốn biết máy thật sự chịu được tới đâu, bật **Hiện bảng đo hiệu năng trên màn hình chiếu** lúc tập, rồi nhớ tắt trước giờ nhóm.
 
-Trên điện thoại, nền động mặc định hiện khung tĩnh để tiết kiệm pin; người xem bật nút **Nền động** nếu muốn.
+Điện thoại mặc định chỉ hiện nền đứng yên để đỡ tốn pin. Người xem tự bật nút **Nền động** nếu thích.
 
-Ảnh và file Lottie trong cảnh được tham chiếu theo đường dẫn trên máy, nên khi mang Phiên sang máy khác cần chép kèm các file đó.
+Mang Phiên sang máy khác mà nền dùng ảnh hoặc tệp Lottie riêng thì chép theo cả các tệp đó.

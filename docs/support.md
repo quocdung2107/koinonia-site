@@ -1,40 +1,36 @@
 ---
 title: Hỗ trợ
-description: Cách nhận hỗ trợ, báo lỗi và góp ý cho Koinonia Bible.
+description: Cách báo lỗi, báo bài hát chia sẻ, xoá tài khoản và góp ý cho Koinonia.
 ---
 
 # Hỗ trợ
 
-## Tự tra cứu trước
-
-- [Hướng dẫn sử dụng](/guide/getting-started) cho bản 3.4.0, theo từng khu vực của ứng dụng.
-- [Xử lý sự cố](/guide/troubleshooting) liệt kê triệu chứng thường gặp và cách khắc phục.
-- [Câu hỏi thường gặp](/faq).
+Nhiều câu đã có lời đáp sẵn ở [Xử lý sự cố](/guide/troubleshooting) và [Câu hỏi thường gặp](/faq). Chưa thấy thì viết cho chúng tôi.
 
 ## Liên hệ
 
 Email: [quocdung.hs@gmail.com](mailto:quocdung.hs@gmail.com)
 
-Để được xử lý nhanh, email báo lỗi nên có:
+Khi báo lỗi, xin gửi kèm:
 
-1. Phiên bản ứng dụng (xem ở **Cài đặt → Giới thiệu**) và nơi cài (Microsoft Store, file MSI, macOS, Linux).
-2. Hệ điều hành và số màn hình đang cắm.
-3. Các bước dẫn tới lỗi, điều bạn mong đợi và điều thật sự xảy ra.
-4. Tệp từ nút **Xuất báo cáo lỗi** ở **Cài đặt → Giới thiệu**.
-5. Ảnh chụp màn hình. Nếu lỗi liên quan tới một Phiên cụ thể, đính kèm file `.kon` xuất từ Phiên đó (chỉ khi nội dung không có gì riêng tư).
+1. Số phiên bản (xem ở **Cài đặt → Giới thiệu**) và bạn cài từ Microsoft Store hay từ tệp tải về.
+2. Hệ điều hành, đang cắm mấy màn hình.
+3. Bạn đã bấm gì, chờ thấy điều gì và thực tế thấy điều gì.
+4. Tệp lấy từ nút **Xuất báo cáo lỗi…** ở **Cài đặt → Giới thiệu**.
+5. Ảnh chụp màn hình. Lỗi chỉ xảy ra ở một Phiên thì gửi thêm tệp `.kon` của Phiên đó, nếu bên trong không có gì riêng tư.
 
 ## Báo bài hát chia sẻ
 
-Cách nhanh nhất là bấm **Báo** ở bài đó trong ứng dụng. Gửi email cũng được: ghi tên bài, tên hội thánh đăng bài và lý do. Nếu bạn là tác giả hoặc người giữ bản quyền, cho biết căn cứ để chúng tôi gỡ bài. Xem [Quy định khi chia sẻ bài hát](/terms#quy-dinh-noi-dung).
+Bấm **Báo** ở bài đó ngay trong ứng dụng, hoặc gửi email ghi tên bài, tên hội thánh đã chia sẻ và lý do. Nếu bạn là tác giả hay người giữ bản quyền, cho biết căn cứ để chúng tôi gỡ bài. Xem [Quy định khi chia sẻ bài hát](/terms#quy-dinh-noi-dung).
 
 ## Xoá tài khoản
 
-Gửi email từ chính địa chỉ Google bạn dùng để đăng nhập. Tài khoản và mọi bài hội thánh đã công khai sẽ được xoá khỏi máy chủ.
+Gửi email từ chính địa chỉ bạn dùng để đăng nhập. Tài khoản và mọi bài hội thánh đã chia sẻ sẽ được xoá khỏi máy chủ.
 
 ## Góp ý tính năng
 
-Góp ý gửi qua cùng địa chỉ email. Hãy mô tả tình huống thật trong buổi nhóm mà bạn đang gặp; mô tả công việc giúp tìm ra cách làm đúng hơn là mô tả nút bấm mong muốn.
+Viết qua cùng địa chỉ email. Kể cho chúng tôi nghe chuyện đã xảy ra trong buổi nhóm của bạn thì dễ tìm ra cách làm nhất.
 
 ## Cập nhật
 
-Bản Microsoft Store tự cập nhật. Bản cài từ file tải về: xem [Tải xuống](/download) và [Lịch sử cập nhật](/changelog).
+Bản cài từ Microsoft Store tự cập nhật. Cài từ tệp thì lấy bản mới ở trang [Tải xuống](/download). Mỗi bản có gì mới, xem [Lịch sử cập nhật](/changelog).

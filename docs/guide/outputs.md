@@ -1,83 +1,61 @@
 ---
 title: Màn hình chiếu & Luồng màn hình
-description: Gán máy chiếu và TV, màn phụ theo màn chính hoặc tự điều khiển, bản dịch riêng từng màn và Luồng màn hình.
+description: Nối máy chiếu và TV, chiếu hai thứ tiếng trên hai màn, cho mỗi màn hiện một nội dung riêng.
 ---
 
 # Màn hình chiếu & Luồng màn hình
 
-Mỗi **Màn hình chiếu** là một cửa sổ toàn màn hình gán vào một màn vật lý: máy chiếu hội trường, TV sảnh chờ, màn phụ cho ban hát. Có đúng một **Màn hình chính**, là mốc cho danh sách phát, điều hướng và điện thoại. Màn hình chính cố định, không đổi được. Các màn khác là màn phụ.
-
-Nếu Hội Thánh chỉ dùng một máy chiếu, bạn chỉ cần phần đầu trang này.
-
-## Cấu hình
-
-**Cài đặt Phiên → Màn hình chiếu**:
-
-| Thiết lập | Ý nghĩa |
-|---|---|
-| **Tên Màn hình chiếu** | Đặt theo công dụng: "Màn chính", "Song ngữ", "Ban hát" |
-| **Thêm / Xóa Màn hình chiếu** | Quản lý danh sách |
-| **Cách chạy** | **Theo màn hình Chính**, hoặc **Tự điều khiển** (bên dưới) |
-| **Bản dịch Kinh Thánh** | **Như slide**, hoặc một bản dịch riêng cho màn này |
-| Khung | Tỉ lệ và kích thước khung slide của màn đó, chọn sẵn hoặc tuỳ chỉnh |
-| **Dùng màn hình vật lý** | Gán vào máy chiếu, TV cụ thể; **Tự động chọn màn hình** để ứng dụng tự dò; màn có nhãn **(chính)** là màn máy tính |
-| **Tắt hoạt cảnh cho Màn hình chiếu này** | Cho màn yếu hoặc nội dung cần đơn giản |
-| **Phát** / **Mở tất cả Màn hình chiếu** | Mở cửa sổ chiếu |
-
-Gán máy chiếu cũng làm được ngay trong cửa sổ Điều khiển: bấm **Chuẩn bị** (Ctrl+E), chọn màn vật lý, bấm **Nhận diện** để số hiện lên từng màn. Cắm máy chiếu và để hệ điều hành nhận màn trước khi gán.
-
-Cấu hình này lưu trong Phiên. Muốn tuần nào cũng có sẵn, lưu Phiên thành [Khuôn](/guide/projects#khuon-phien-tho-phuong).
+Hội thánh chỉ có một máy chiếu thì bạn đọc phần đầu là đủ.
 
 ## Một máy chiếu
 
-1. Cắm máy chiếu.
-2. Bấm **Trình chiếu** để mở cửa sổ Điều khiển, gán Màn hình chính vào máy chiếu.
+1. Cắm máy chiếu vào máy tính và đợi Windows, macOS hoặc Linux nhận ra nó.
+2. Trong Koinonia, bấm **Trình chiếu**. Ở cửa sổ Điều khiển, bấm **Chuẩn bị** (Ctrl+E) rồi chọn máy chiếu cho Màn hình chính. Nút **Nhận diện** hiện số lên từng màn để bạn khỏi đoán.
 3. Bấm **Bắt đầu chiếu**.
 
-## Màn phụ: theo màn chính hay tự điều khiển
+Nếu cả hai màn đều hiện màn hình làm việc giống nhau thì máy tính đang ở chế độ nhân đôi. Trên Windows, bấm Windows+P rồi chọn **Mở rộng**.
 
-**Theo màn hình Chính** là mặc định: bấm Tiếp một lần, mọi màn cùng đổi, mỗi màn theo Luồng đã đặt.
+## Thêm màn thứ hai {#cau-hinh}
 
-**Tự điều khiển** dành cho màn có người bấm riêng, ví dụ TV ở phòng thiếu nhi. Màn này không nhận lệnh của màn chính; bạn điều khiển nó ở thẻ riêng trong cửa sổ Điều khiển hoặc bằng điện thoại.
+Mở **Cài đặt Phiên → Màn hình chiếu**, bấm **Thêm Màn hình chiếu**, đặt tên theo chỗ của nó ("TV sảnh", "Ban hát") rồi chọn **Dùng màn hình vật lý**. Mỗi màn có tỉ lệ khung riêng, nên máy chiếu 16:9 và TV 4:3 dùng chung một Phiên được.
 
-## Bản dịch riêng cho từng màn
+Một màn luôn là **Màn hình chính**. Bấm Tiếp là bấm cho màn này, các màn khác đi theo.
 
-Chọn **Bản dịch Kinh Thánh** cho một màn phụ thì mọi slide Kinh Thánh hiện trên màn đó bằng bản dịch ấy, không cần soạn thêm slide. Ví dụ màn chính tiếng Việt, TV bên phải tiếng Anh. Cách này áp cho câu Kinh Thánh; lời bài hát song ngữ vẫn cần slide riêng và Luồng màn hình.
+Cài đặt màn hình lưu trong Phiên. Tuần nào cũng dùng cùng bộ màn này thì lưu thành [Khuôn Phiên](/guide/projects#khuon-phien-tho-phuong).
 
-Tự điều khiển, bản dịch riêng và Luồng màn hình có ở chế độ **Đầy đủ**.
+## Mỗi màn một bản dịch Kinh Thánh {#ban-dich-rieng-cho-tung-man}
+
+Màn chính chiếu tiếng Việt, TV bên phải chiếu tiếng Anh, mà bạn chỉ soạn slide một lần. Ở màn bên phải, đổi **Bản dịch Kinh Thánh** từ **Như slide** sang bản tiếng Anh. Câu nào lên màn chính thì cũng câu đó hiện bằng tiếng Anh ở màn kia.
+
+Cách này chỉ dành cho câu Kinh Thánh. Lời bài hát hai thứ tiếng cần slide lời dịch và Luồng màn hình ở dưới.
+
+Phần này, cùng với màn tự điều khiển và Luồng màn hình, có ở chế độ **Đầy đủ**.
+
+## Màn có người điều khiển riêng {#man-phu-theo-man-chinh-hay-tu-đieu-khien}
+
+Ví dụ TV ở phòng thiếu nhi chiếu chương trình khác hẳn hội trường. Đổi **Cách chạy** của màn đó sang **Tự điều khiển**. Bấm Tiếp ở màn chính sẽ không đụng tới nó nữa. Người phụ trách điều khiển nó ở thẻ riêng trong cửa sổ Điều khiển, hoặc bằng điện thoại.
 
 ## Luồng màn hình
 
-Với nhiều màn, **Cài đặt Phiên → Luồng màn hình** trả lời câu hỏi: *khi Màn hình chính ở slide X, màn phụ làm gì?*
+Luồng màn hình cho biết khi màn chính đang ở một slide thì màn phụ hiện gì. Mở **Cài đặt Phiên → Luồng màn hình**, chọn màn phụ rồi đặt cho từng slide:
 
-| Hành động | Màn phụ |
+| Chọn | Màn phụ sẽ |
 |---|---|
-| Theo mặc định | Dùng quy tắc chung |
-| **Sao chiếu** | Hiện y hệt Màn hình chính, cùng slide, cùng bước |
-| **Hiện slide…** | Hiện một slide khác do bạn chỉ định |
-| **Giữ nguyên** | Giữ nội dung đang có |
-| **Ẩn hình** | Màn đen |
+| **Sao chiếu** | Hiện y như màn chính |
+| **Hiện slide…** | Hiện một slide khác bạn chỉ định |
+| **Giữ nguyên** | Giữ thứ đang có |
+| **Ẩn hình** | Đen |
 
-Ví dụ: màn song ngữ dùng **Hiện slide…** trỏ tới slide lời dịch tương ứng; màn ban hát dùng **Giữ nguyên** trong lúc giảng để giữ lời bài vừa hát; màn sảnh chờ dùng **Ẩn hình** hoặc một slide thông báo.
+Ví dụ màn lời dịch dùng **Hiện slide…** trỏ tới slide tiếng Anh. Màn ban hát đặt **Giữ nguyên** suốt bài giảng.
 
-Trình sửa chia ba cột: trình tự của Màn hình chính, hành động của màn phụ đang sửa, và kho slide nguồn (tìm theo tiêu đề, nội dung, tham chiếu). Chọn nhiều mục hai bên rồi kéo:
+### Đặt cho cả bài hát một lượt
 
-| Bạn chọn | Kết quả |
-|---|---|
-| 1 nguồn → nhiều đích | Cùng một slide nguồn cho mọi đích |
-| N nguồn → N đích | Ghép lần lượt 1-1 |
-| N nguồn → M đích, khác số lượng | Ứng dụng hỏi lại, không tự đoán |
+Chọn các slide của màn chính ở cột bên trái, chọn bấy nhiêu slide lời dịch ở kho slide bên phải, rồi kéo sang. Ứng dụng ghép theo thứ tự: slide một với slide một, slide hai với slide hai. Số slide hai bên lệch nhau thì nó hỏi lại bạn. Trước khi áp, bạn luôn được xem trước.
 
-Mọi thay đổi hiện bản **xem trước** trước khi áp. **Sao chép từ Màn hình chiếu khác** lấy nguyên kịch bản của màn khác; **Về mặc định** xoá thiết lập riêng.
+Hội thánh có ba màn mà hai màn giống nhau thì dùng **Sao chép từ Màn hình chiếu khác**.
 
-Cây slide ở tab Soạn hiện biểu tượng luồng của từng slide, kể cả cảnh báo khi một luật **Hiện slide** trỏ tới slide đã bị xoá.
+Sửa Luồng trong lúc đang chiếu thì màn phụ vẫn chạy như cũ cho tới khi bạn bấm **Đồng bộ**.
 
-Sửa Luồng màn hình trong lúc đang chiếu: các màn phụ tiếp tục chạy kịch bản cũ cho tới khi bạn bấm **Đồng bộ**. Màn hình chiếu mới thêm vào thì theo kịch bản mới ngay.
+## Khoá Nhóm khác Luồng ở chỗ nào? {#phan-biet-voi-khoa-man-hinh-chieu}
 
-## Phân biệt với Khoá Màn hình chiếu
-
-| | Khoá Màn hình chiếu | Luồng màn hình |
-|---|---|---|
-| Trả lời | Slide này thuộc màn nào? | Màn phụ làm gì khi màn chính ở slide X? |
-| Danh sách phát của màn chính | Bỏ slide đã khoá ra | Không đổi |
-| Đặt ở | Bảng Khoá của Nhóm | Cài đặt Phiên → Luồng màn hình |
+[Khoá Nhóm](/guide/groups#nam-khoa-đoc-lap) vào một màn sẽ lấy các slide đó ra khỏi màn chính, nên bấm Tiếp không gặp chúng nữa. Luồng màn hình giữ nguyên danh sách của màn chính và quyết định màn phụ hiện gì ở từng slide. Chiếu lời song ngữ thường cần cả hai: khoá slide lời dịch vào màn phụ, rồi đặt Luồng để nó hiện đúng lúc.

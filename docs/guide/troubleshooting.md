@@ -1,92 +1,90 @@
 ---
 title: Xử lý sự cố
-description: Triệu chứng thường gặp và cách khắc phục khi cài đặt, soạn slide, trình chiếu và điều khiển bằng điện thoại.
+description: Cách xử lý khi Koinonia không mở được, slide không đổi, điện thoại không nối hoặc video không có tiếng.
 ---
 
 # Xử lý sự cố
 
-Đang giữa buổi nhóm thì xem bảng ở cuối [Checklist buổi nhóm](/guide/service-checklist#xu-ly-su-co-giua-buoi). Trang này dành cho việc tìm nguyên nhân.
+Đang giữa buổi nhóm thì mở [bảng xử lý nhanh](/guide/service-checklist#xu-ly-su-co-giua-buoi). Trang này để tìm nguyên nhân khi có thì giờ.
 
 ## Cài đặt và khởi động
 
-**Windows báo "Windows đã bảo vệ máy tính của bạn" khi chạy file MSI.** File chưa ký số. Chọn **Thông tin thêm → Vẫn chạy**, hoặc cài từ Microsoft Store.
+**Windows báo "Windows đã bảo vệ máy tính của bạn".** Tệp MSI chưa có chữ ký số nên Windows hỏi lại. Chọn **Thông tin thêm → Vẫn chạy**, hoặc cài từ Microsoft Store.
 
-**macOS báo không mở được vì không xác minh được nhà phát triển.** Vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, bấm **Vẫn mở**.
+**macOS không cho mở.** Vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, bấm **Vẫn mở**.
 
-**AppImage không chạy.** Cấp quyền thực thi cho file. Một số bản phân phối cần cài thêm gói FUSE.
+**Linux: bấm vào tệp AppImage không có gì xảy ra.** Tệp cần được phép chạy. Mở thuộc tính của tệp và bật quyền đó. Một số bản Linux phải cài thêm gói FUSE.
 
-**Ứng dụng vẫn chạy ngầm sau khi đóng.** Thoát bằng nút ✕ của cửa sổ chính để tắt cả màn hình chiếu và tiến trình nền. Nếu vẫn còn, kết thúc tiến trình Koinonia trong Task Manager (Windows) hoặc Activity Monitor (macOS) rồi mở lại.
+**Đóng rồi mà ứng dụng vẫn chạy.** Phải đóng cửa sổ chính bằng nút ✕ thì mọi thứ mới tắt hết. Nếu vẫn còn, tắt Koinonia trong Task Manager (Windows) hoặc Activity Monitor (macOS).
 
-**Một phần trong hướng dẫn không thấy trong ứng dụng.** Bạn đang ở chế độ Cơ bản. Chuyển sang **Đầy đủ** ở **Cài đặt → Chung**.
+**Hướng dẫn nói có một nút mà tìm không thấy.** Chuyển sang chế độ **Đầy đủ** ở **Cài đặt → Chung**.
 
 ## Soạn slide
 
-**Mở ứng dụng không thấy slide đã làm.** Xem tên Phiên trên thanh tiêu đề, có thể bạn đang mở Phiên khác. Bấm vào tên để chọn lại. Lỡ xoá nội dung thì dùng [Bản sao lưu](/guide/projects#ban-sao-luu).
+**Mở lên không thấy slide đã làm.** Xem tên Phiên ở thanh trên cùng, có thể bạn đang mở Phiên khác. Lỡ xoá mất thì lấy lại từ [Bản sao lưu](/guide/projects#ban-sao-luu).
 
-**Chữ bị cắt hoặc tràn.** Bấm **Kiểm tra toàn bộ** ở cây slide để thấy slide tràn. Xử lý bằng **Tách slide thành 2**, bật **Tự thu nhỏ chữ cho vừa khung**, hoặc sinh lại qua **Xem trước** và tăng số phần.
+**Chữ bị tràn hoặc bị cắt.** Bấm **Kiểm tra toàn bộ** để tìm hết slide bị tràn. Với từng slide, dùng **Tách slide thành 2** hoặc bật **Tự thu nhỏ chữ cho vừa khung**.
 
-**Sửa chủ đề mà slide cũ không đổi.** Đúng thiết kế: slide giữ bản chụp chủ đề và bố cục lúc sinh. Dùng **Áp…** hoặc **Sinh lại**. Xem [Bố cục & Chủ đề](/guide/design#nguyen-tac-slide-giu-ban-chup).
+**Đổi chủ đề rồi mà slide cũ vẫn như trước.** Slide đã tạo không tự đổi theo. Bấm **Áp…** ở tab Slide để đổi. [Vì sao lại vậy?](/guide/design#nguyen-tac-slide-giu-ban-chup)
 
-**Không kéo được slide, hiện hộp "Bị chặn bởi Khoá Nhóm".** Nhóm đang khoá. Hộp nêu khoá nào; bấm **Bỏ khoá và tiếp tục** nếu bạn thật sự muốn đổi.
+**Kéo slide không được, hiện hộp "Bị chặn bởi Khóa Nhóm".** Ai đó đã khoá Nhóm này. Chắc chắn muốn đổi thì bấm **Bỏ khoá và tiếp tục**.
 
-**Nhập PowerPoint thiếu video, SmartArt, biểu đồ.** Các phần này chưa nhập được; xem báo cáo của từng slide và thêm lại bằng lớp ảnh, video.
+**Nhập PowerPoint bị thiếu.** Video, âm thanh, SmartArt và biểu đồ chưa nhập được. Chụp biểu đồ thành ảnh rồi thêm vào slide là cách nhanh nhất.
 
-**Bố cục báo "chưa có bản cho" tỉ lệ khung đang dùng.** Bố cục đang được co giãn từ biến thể khác. Xếp lại slide rồi **Lưu làm biến thể cho khung …**.
-
-**Địa chỉ `[...]` trong Sổ tay báo không tìm thấy.** Kiểm tra mã viết tắt của sách (xem trong hộp Chọn sách), số chương, số câu; khoảng câu chỉ trong một chương.
+**Gõ `[...]` trong Sổ tay mà báo không tìm thấy câu.** Xem lại mã sách ở hộp Chọn sách, số chương và số câu. Mỗi địa chỉ chỉ lấy được câu trong một chương; đoạn qua hai chương thì gõ hai địa chỉ.
 
 ## Trình chiếu
 
-**Bấm Tiếp mà màn chiếu không đổi.** Màn hình chiếu chưa mở. Bấm **Bắt đầu chiếu** trên cửa sổ Điều khiển. Nếu đang **Tự điều khiển**, màn đó chỉ nhận lệnh ở thẻ của nó.
+**Bấm Tiếp mà màn chiếu không đổi.** Bạn đã bấm **Bắt đầu chiếu** chưa? Nếu rồi, xem thẻ đang chọn ở hàng trên của cửa sổ Điều khiển có đúng là màn đó không.
 
-**Sửa slide mà màn chiếu không cập nhật.** Đang chiếu thì tab Soạn là bản nháp. Bấm **Đồng bộ**.
+**Sửa slide mà màn chiếu vẫn như cũ.** Bấm **Đồng bộ**.
 
-**Slide bị bỏ qua khi bấm Tiếp.** Slide đang ẩn, hoặc thuộc Nhóm khoá cho Màn hình chiếu khác. Mở **Xem Danh sách phẳng (thứ tự thật)** để kiểm.
+**Bấm Tiếp thì nhảy qua mất một slide.** Slide đó đang ẩn, hoặc Nhóm của nó bị khoá cho màn khác.
 
-**Bấm Tiếp mà cả slide hiện một lượt.** Không dòng nào trong **Thứ tự chạy** đặt kiểu **Bước**.
+**Muốn hiện từng dòng mà cả slide hiện một lượt.** Trong **Thứ tự chạy** của slide, các dòng phải đặt kiểu **Bước**.
 
-**Màn phụ không theo màn chính, hoặc kẹt ở màn đen.** Màn phụ đang ghi đè thủ công hoặc đang Ẩn hình. Bấm **Theo màn hình Chính** hoặc **Hiện lại**; nếu vẫn vậy, kiểm tra Luồng màn hình.
+**Hình lên nhầm màn.** Bấm **Chuẩn bị**, rồi **Nhận diện**, rồi chọn lại màn. Chuyện này hay gặp khi cắm máy chiếu sau khi đã mở Koinonia.
 
-**Máy chiếu nhận nhầm màn.** Kiểm tra **Dùng màn hình vật lý** trong Cài đặt Phiên → Màn hình chiếu, nhất là khi cắm máy chiếu sau lúc cấu hình. Nút **Nhận diện** hiện số lên từng màn.
+**Màn phụ đứng yên hoặc đen.** Bấm **Theo màn hình Chính** ở thẻ của nó. Vẫn vậy thì xem lại [Luồng màn hình](/guide/outputs#luong-man-hinh).
 
-**Hoạt cảnh hoặc nền động giật.** Hạ **Nền động** xuống Tiết kiệm, tắt hoạt cảnh cho Màn hình chiếu đó, hoặc chọn ⋯ **→ Tắt hoạt cảnh** trong cửa sổ Điều khiển. Bật bảng đo hiệu năng để xem máy chiếu thật chạy được bao nhiêu khung hình.
+**Nền động hoặc hoạt cảnh bị giật.** Đổi [chất lượng nền động](/guide/backgrounds#hieu-nang) sang **Tiết kiệm**. Chưa đủ thì mở ⋯ → **Tắt hoạt cảnh** ở cửa sổ Điều khiển.
 
-**Slide nhạc chạy lệch so với bài hát.** Xem dòng **Lệch** ở mục Kịch bản, tăng **Bù trễ máy này** nếu slide luôn trễ đều.
+**Slide luôn chậm hơn nhạc một chút.** Rê chuột lên thanh thời gian ở mục Kịch bản để xem độ lệch, rồi chỉnh **Bù trễ máy này (ms)** trong hộp kịch bản.
 
-**Ảnh hoặc nền Lottie mất khi mở Phiên trên máy khác.** Ảnh trong nền động và file Lottie được tham chiếu theo đường dẫn trên máy, không đi theo `.kon`. Chép kèm các file đó.
+**Mở Phiên trên máy khác thì mất ảnh nền động.** Ảnh và tệp Lottie dùng trong nền động không nằm trong `.kon`. Chép chúng sang máy kia rồi chọn lại.
 
 ## Điện thoại
 
-**Điện thoại không mở được trang.** Kiểm tra điện thoại đang ở đúng Wi-Fi (không phải 4G), server đang **Đang chạy**, thử gõ tay địa chỉ IP.
+**Quét mã mà trang không mở.** Điện thoại phải ở cùng Wi-Fi với máy tính, không phải 4G. Wi-Fi dành cho khách thường chặn các máy thấy nhau, thử mạng khác.
 
-**Nhập PIN báo sai.** PIN đổi mỗi lần bật server. Số lần thử sai có giới hạn.
+**Trình duyệt báo trang không an toàn.** Trang chạy trên chính máy tính của bạn nên trình duyệt không nhận ra. Chọn tiếp tục.
 
-**Trình duyệt cảnh báo khi dùng điện thoại làm camera.** Trang chạy trong mạng nội bộ nên không có chứng chỉ công khai. Chọn tiếp tục, rồi cho phép dùng camera.
+**Nhập PIN báo sai.** Mã đổi mỗi lần bật server, nhìn lại mã đang hiện trên máy tính. Sai năm lần thì phải đợi 30 giây, sai tiếp thì đợi lâu hơn.
 
-**Nút trên điện thoại bị mờ.** Vai trò không có quyền đó, sửa trong **Quản lý vai trò**.
+**Nút trên điện thoại bị mờ.** Vai trò của điện thoại đó không có quyền này. Sửa ở **Quản lý vai trò**.
 
-**Điện thoại hiện dải cảnh báo đỏ.** Nhóm giới hạn của vai trò đã bị xoá hoặc hết slide. Trỏ vai trò sang Nhóm khác.
-
-**Slide trên điện thoại hơi khác màn chiếu.** Trình duyệt điện thoại vẽ chữ khác đôi chút. Màn chiếu là chuẩn.
+**Có dòng cảnh báo đỏ.** Nhóm dành cho vai trò đó đã bị xoá hoặc không còn slide. Chọn Nhóm khác cho vai trò.
 
 ## Lời theo nhạc
 
-**Bấm Căn lời mà không tải được.** Lần đầu cần Internet để tải khoảng 330 MB. Tải sẵn ở máy khác thì dùng **Lấy từ tệp có sẵn…**.
+**Không tải được phần nghe lời.** Lần đầu cần Internet để tải khoảng 330 MB. Mạng yếu thì tải ở máy khác, chép sang rồi dùng **Lấy từ tệp có sẵn…**.
 
-**Nhiều dòng ghi "Nghe không khớp".** Lời khác bản thu. Sửa chữ cho đúng lời hát, thêm những lần hát lại còn thiếu, rồi căn lại.
+**Nhiều dòng "Nghe không khớp".** Người hát trong bản thu hát khác với lời bạn dán, hoặc hát lặp thêm một đoạn. Sửa lời cho đúng như đang nghe rồi căn lại.
 
 ## Ghi video
 
-**Video không có tiếng bàn trộn.** Kiểm tra dây và kênh ra của bàn trộn, chọn đúng ngõ vào ở **Tiếng từ bàn trộn**, xem vạch **Mức tiếng** có chạy không. Trên Windows, kiểm tra ứng dụng được phép dùng micro.
+**Video không có tiếng.** Xem vạch **Mức tiếng** có chạy khi nói vào micro không. Không chạy thì kiểm tra dây, kênh ra của bàn trộn và ngõ vào đã chọn. Trên Windows, xem thêm ứng dụng có được phép dùng micro không.
 
-**Tiếng đi trước hình.** Tăng **Lùi tiếng bàn trộn**.
+**Nghe nhạc hai lần.** Tắt **Ghi kèm tiếng của Koinonia (nhạc, video)**.
+
+**Tiếng tới trước hình.** Tăng **Lùi tiếng bàn trộn**.
 
 ## Dùng chung bài hát
 
-**Không thấy máy kia.** Hai máy phải cùng mạng, cùng phiên bản Koinonia, và tường lửa cho phép ở mạng riêng. Gõ tay địa chỉ hiện dưới mã nếu không tự tìm thấy.
+**Hai máy không thấy nhau.** Hai máy phải cùng mạng và cùng phiên bản Koinonia. Windows có hỏi về tường lửa thì chọn cho phép ở mạng riêng. Vẫn không thấy thì gõ địa chỉ hiện dưới mã.
 
-**Không nối được qua Internet.** Mạng của một trong hai bên chặn nối thẳng. Dùng **Lưu Gói bài hát…** để chuyển tệp.
+**Khác mạng thì không nối được.** Nhiều mạng chặn cách nối này. Gửi bài bằng **Lưu Gói bài hát…**.
 
-## Vẫn chưa giải quyết được
+## Vẫn chưa được? {#van-chua-giai-quyet-đuoc}
 
-Kiểm tra bạn đang dùng bản mới nhất, thoát hẳn và mở lại ứng dụng. Nếu vẫn lỗi, bấm **Xuất báo cáo lỗi…** ở **Cài đặt → Giới thiệu** rồi liên hệ qua trang [Hỗ trợ](/support).
+Cập nhật lên bản mới nhất rồi thử lại. Nếu còn lỗi, bấm **Xuất báo cáo lỗi…** ở **Cài đặt → Giới thiệu** và gửi tệp đó qua trang [Hỗ trợ](/support).

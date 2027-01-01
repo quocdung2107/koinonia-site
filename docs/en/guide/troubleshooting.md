@@ -1,95 +1,93 @@
 ---
 title: Troubleshooting
-description: Common symptoms and fixes for installing, building slides, presenting and phone control.
-sourceHash: "9a0bde1c60"
+description: What to do when Koinonia won't open, slides don't change, a phone won't connect or a video has no sound.
+sourceHash: "aeecf47a1d"
 ---
 
 # Troubleshooting
 
-In the middle of a service? Use the table at the end of the [Service checklist](/guide/service-checklist#xu-ly-su-co-giua-buoi). This page is for finding the cause.
+If you are in the middle of a service, go to the [quick table](/guide/service-checklist#xu-ly-su-co-giua-buoi). This page is for finding the cause when you have time.
 
 ## Installing and starting
 
-**The app opened in Vietnamese.** That is the default the first time. See [Switch the app to English](/guide/getting-started#doi-sang-tieng-anh).
+**Windows says "Windows protected your PC".** The MSI file has no digital signature, so Windows asks. Choose **More info → Run anyway**, or install from the Microsoft Store.
 
-**Windows says "Windows protected your PC" when you run the MSI file.** The file is not code-signed. Choose **More info → Run anyway**, or install from the Microsoft Store.
+**macOS won't open it.** Go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
-**macOS says the app cannot be opened because the developer cannot be verified.** Go to **System Settings → Privacy & Security** and click **Open Anyway**.
+**The app opened in Vietnamese.** That's how it starts the first time. See [Switch the app to English](/guide/getting-started#doi-sang-tieng-anh).
 
-**The AppImage does not run.** Make the file executable. Some distributions also need the FUSE package.
+**Linux: nothing happens when you click the AppImage.** The file needs permission to run. Open its properties and allow it. Some versions of Linux also need the FUSE package.
 
-**The app keeps running after you close it.** Quit with the ✕ button of the main window to close all Outputs and the background process. If it is still there, end the Koinonia process in Task Manager (Windows) or Activity Monitor (macOS) and open the app again.
+**The app keeps running after you close it.** Everything stops only when you close the main window with ✕. If it's still there, end Koinonia in Task Manager (Windows) or Activity Monitor (macOS).
 
-**Something in this guide is missing from the app.** You are in Basic mode. Switch to **Full** in **Settings → General**.
+**The guide mentions a button you can't find.** Switch to **Full** mode in **Settings → General**.
 
-## Building slides
+## Making slides {#building-slides}
 
-**Your slides are not there when you open the app.** Check the session name in the title bar; you may be in a different session. Click the name to switch. If you deleted something by mistake, use [Backups](/guide/projects#ban-sao-luu).
+**Your slides aren't there when you open the app.** Look at the session name in the title bar; you may be in another session. If you deleted them, get them back from [Backups](/guide/projects#ban-sao-luu).
 
-**Text is cut off or overflows.** Click **Check all** in the slide tree to find the slides. Fix them with **Split slide into 2**, turn on **Shrink text to fit the box**, or regenerate through **Preview** with more parts.
+**Text is cut off or doesn't fit.** Click **Check all** to find every slide that overflows. For a single slide, use **Split slide into 2** or turn on **Shrink text to fit the box**.
 
-**You edited a theme but older slides did not change.** This is by design: slides keep a snapshot of the theme and layout from when they were generated. Use **Apply…** or **Regenerate**. See [Design](/guide/design#nguyen-tac-slide-giu-ban-chup).
+**You changed the theme but old slides look the same.** Slides you already made don't change by themselves. Click **Apply…** in the Slide tab. [Why it works this way](/guide/design#nguyen-tac-slide-giu-ban-chup)
 
-**You cannot drag a slide and see "Blocked by Group Lock".** The Group is locked. The dialog names the lock; click **Unlock and continue** if you really want the change.
+**A slide won't move and a "Blocked by Group Lock" box appears.** Someone locked that Group. If you're sure, click **Unlock and continue**.
 
-**A PowerPoint import is missing video, SmartArt or charts.** These cannot be imported yet; check each slide's report and add them back as image or video layers.
+**Parts of a PowerPoint file are missing.** Video, sound, SmartArt and charts can't be imported yet. The quickest fix for a chart is to save it as a picture and add that to the slide.
 
-**A layout says it has no version for the aspect ratio you are using.** It is being stretched from another variant. Rearrange the slide, then use **Save as … variant**.
-
-**A `[...]` reference in a notebook is not found.** Check the book code (shown in the Select a book dialog; the KJV uses English codes, the 1925 Vietnamese Bible uses Vietnamese ones), the chapter and the verse numbers. A range must stay within one chapter.
+**A `[...]` reference in a notebook says it can't be found.** Check the book code in the Select a book window, then the chapter and verse numbers. One reference covers verses in one chapter only. For a passage that runs over two chapters, type two references.
 
 ## Presenting
 
-**You press Next but the screen does not change.** The Output is not open. Click **Start show** in Show control. If the output is **Independent**, it only takes commands from its own card.
+**You press Next and the screen doesn't change.** See whether you've clicked **Start show**. If you have, check that the card selected in the top row of Show control is the right screen.
 
-**You edited a slide but the screen does not update.** While you are presenting, Studio is a draft. Click **Sync**.
+**You edited a slide but the screen still shows the old one.** Click **Sync**.
 
-**A slide is skipped when you press Next.** It is hidden, or it belongs to a Group locked to another Output. Open **Show Flat list (true order)** to check.
+**Next skips a slide.** That slide is hidden, or its Group is locked to another output.
 
-**You press Next and the whole slide appears at once.** No row in the **Run order** has the **Step** trigger.
+**Lines should appear one at a time, but the whole slide comes up.** In the slide's **Run order**, those lines must be set to **Step**.
 
-**A secondary output does not follow the Main output, or is stuck on black.** It has a manual override or is blanked. Click **Follow Main screen** or **Unblank**; if that does not help, check Screen Flow.
+**The picture is on the wrong screen.** Turn on **Prepare**, click **Identify** and choose the screen again. This often happens when the projector is plugged in after Koinonia was opened.
 
-**The projector shows the wrong display.** Check **Use physical display** in Session settings → Output, especially if you connected the projector after setting it up. **Identify** puts a number on each display.
+**A second screen is stuck or black.** Click **Follow Main screen** on its card. If that doesn't help, check its [Screen Flow](/guide/outputs#luong-man-hinh).
 
-**Animations or animated backgrounds stutter.** Lower **Animated backgrounds** to Saver, disable animations for that Output, or choose ⋯ **→ Turn animations off** in Show control. Turn on the performance meter to see how many frames the real projector can handle.
+**Animated backgrounds or animations stutter.** Set the [background quality](/guide/backgrounds#hieu-nang) to **Saver**. If that isn't enough, open ⋯ → **Turn animations off** in Show control.
 
-**Slides run out of time with the song.** Look at the **Drift** line under Script, and increase **This machine's lead** if slides are always late by the same amount.
+**Slides are always a little behind the music.** Hover over the time bar in the Scripts section to see the delay, then adjust **This machine's lead (ms)** in the run script dialog.
 
-**Images or Lottie backgrounds are missing when you open the session on another computer.** Images in animated backgrounds and Lottie files are referenced by their path on the computer and do not travel with `.kon`. Copy those files too.
+**An animated background lost its picture on another computer.** Pictures and Lottie files used in animated backgrounds are not in the `.kon` file. Copy them over and choose them again.
 
 ## Phones
 
-**The phone cannot open the page.** Check that the phone is on the right Wi-Fi (not mobile data) and that the server says **Running**, then try typing the IP address by hand.
+**The code scans but the page doesn't open.** The phone must be on the same Wi-Fi as the computer, not on mobile data. Guest Wi-Fi often stops devices from seeing each other, so try another network.
 
-**The PIN is rejected.** The PIN changes every time you start the server. The number of wrong attempts is limited.
+**The browser says the page isn't secure.** The page comes from your own computer, which the browser doesn't recognize. Choose to continue.
 
-**The browser shows a warning when you use a phone as a camera.** The page runs on your local network, so it has no public certificate. Choose to continue, then allow the camera.
+**The PIN is rejected.** It changes each time the server starts, so look at the one on the computer now. After five wrong tries the phone waits 30 seconds, and longer if it happens again.
 
-**A button on the phone is dimmed.** The role does not allow that action; change it in **Manage roles**.
+**A button on the phone is grayed out.** That phone's role doesn't allow it. Change it in **Manage roles**.
 
-**The phone shows a red warning bar.** The Group that the role is limited to was deleted or has no slides left. Point the role to another Group.
-
-**Slides on the phone look slightly different from the screen.** Phone browsers draw text a little differently. The projection screen is the reference.
+**There is a red warning bar.** The Group for that role was deleted or has no slides left. Choose another Group for the role.
 
 ## Timed lyrics
 
-**Time lyrics cannot download.** The first time needs the Internet, for about 330 MB. If you downloaded the files on another computer, use **Use existing files…**.
+**The listening files won't download.** The first time needs the Internet for about 330 MB. If your connection is slow, download them on another computer, copy them over and click **Use existing files…**.
 
-**Many lines say "Doesn't match".** The words differ from the recording. Correct them, add any repeats that are missing, and time the song again.
+**Many lines say "Doesn't match".** The singer on the recording uses other words than the ones you pasted, or repeats a section. Change the lyrics to what you hear and time them again.
 
 ## Recording
 
-**The video has no sound from the mixer.** Check the cable and the output channel on the mixer, choose the right input under **Sound from the mixer**, and watch whether the **Sound level** bar moves. On Windows, check that the app may use the microphone.
+**The video has no sound.** See whether the **Sound level** bar moves when someone speaks into a microphone. If it doesn't, check the cable, the mixer's output channel and the input you chose. On Windows, also check that the app may use the microphone.
 
-**The sound comes before the picture.** Increase **Delay mixer sound**.
+**The music is in the video twice.** Turn off **Also record sound from Koinonia (music, videos)**.
 
-## Songs across computers
+**The sound comes before the picture.** Raise **Delay mixer sound**.
 
-**The other computer is not found.** Both must be on the same network, run the same version of Koinonia and be allowed through the firewall on private networks. If it is not found automatically, type the address shown under the code.
+## Sharing songs between computers {#songs-across-computers}
 
-**No connection over the Internet.** One of the two networks blocks direct connections. Use **Save Song bundle…** and move the file.
+**The computers can't find each other.** They must be on the same network and run the same version of Koinonia. If Windows asks about the firewall, allow private networks. If that doesn't help, type the address shown under the code.
 
-## Still not solved?
+**They won't connect from different networks.** Many networks block this kind of connection. Send the songs with **Save Song bundle…**.
 
-Check that you have the latest version, quit the app completely and open it again. If the problem remains, click **Export error report…** in **Settings → About**, then contact us through the [Support](/support) page.
+## Still stuck? {#still-not-solved}
+
+Update to the latest version and try again. If the problem is still there, click **Export error report…** in **Settings → About** and send us the file through the [Support](/support) page.

@@ -34,12 +34,15 @@ export const site = {
     msStore: "https://apps.microsoft.com/detail/9N0ZHC3CM1D2"
   },
 
-  // Trang /community đọc bài hát các hội thánh công khai từ app, trong kho Supabase của Koinonia.
+  // Trang /community đọc bài hát các hội thánh chia sẻ từ app, trong kho Supabase của Koinonia.
   // Đây là khoá CÔNG KHAI, chỉ đọc được những gì RLS cho phép. Không bao giờ đặt khoá secret hay
   // service_role vào đây, vì tệp này chạy ở trình duyệt của người xem.
   community: {
     supabaseUrl: "https://zaivqiejqbcrvspuojkp.supabase.co",
-    supabaseKey: "sb_publishable_rWEXK1gfe9jLOExHU9SWzQ_QiU9Fq-D"
+    supabaseKey: "sb_publishable_rWEXK1gfe9jLOExHU9SWzQ_QiU9Fq-D",
+    // Bản Koinonia đầu tiên có Bộ sưu tập, nhập tệp bài hát và chia sẻ bài. Khi release.version ở trên
+    // tới bản này thì các dòng "Có từ Koinonia …" ở trang Cộng đồng tự ẩn, không phải sửa gì thêm.
+    since: "3.4.0"
   },
 
   license: "MIT"

@@ -1,57 +1,62 @@
 ---
 title: Overlays
-description: Logos, tickers, images, video, background covers, clocks, speaker names, cameras and custom designs on top of the slides.
-sourceHash: "2ff5844ca7"
+description: Put a logo, scrolling text, a countdown, a speaker's name or a camera picture on top of the slides.
+sourceHash: "786e531fc6"
 ---
 
 # Overlays
 
-Overlays are content that sits on top of the slides and stays still when slides change: a logo in the corner, a ticker, a countdown, a speaker's name, a camera picture. They belong to the session.
+An overlay sits on top of the slides and stays there when you change them. A logo in the corner, a countdown before the service and the preacher's name are all overlays.
 
-Manage them under **Overlays** in the **Sources** column of Show control. Click **Prepare** (Ctrl+E) to add, edit and delete; while presenting, click one to turn it on or off, or press 1 to 9.
+## Adding and turning on an overlay
+
+1. Open Show control and turn on **Prepare** (Ctrl+E).
+2. Under **Overlays** in the **Sources** column, click **Add Overlay**, choose the kind, fill it in and save.
+3. Click **Apply overlay to** and choose the screens it should appear on. Until you do, it can't be turned on.
+4. Turn **Prepare** off. During the show, click the overlay to turn it on or off, or use the keys 1 to 9.
+
+Overlays are saved in the session and go with its `.kon` file.
 
 ## Kinds of overlay
 
-| Kind | Main settings |
+| Kind | Use it for |
 |---|---|
-| **Logo** | Image file, position, margin, width |
-| **Ticker** | Several items in a row, position, speed, direction, font size, separator |
-| **Image** | File, position, width, **Cover** or **Contain (keep ratio)** |
-| **Video** | File, sound on or off, volume |
-| **Background** | Color, image or video, with opacity |
-| **Clock** | **System time** or **Countdown**, tick sound, color, position |
-| **Two-line Announcement** | A name and role, or any two lines of text, in several styles |
-| **Live source (camera)** | A camera, capture device or phone; full screen, as the slide background or in a small corner window |
-| **Custom design** | Built from text, images and shapes like a slide, and reusable as a template |
+| **Logo** | Your church's logo in a corner |
+| **Ticker** | Announcements that scroll across; each line you type is one item |
+| **Image**, **Video** | A picture or clip placed over the slide |
+| **Background** | Covering the whole slide with a color, picture or video, such as a waiting screen |
+| **Clock** | The time of day, or a countdown |
+| **Two-line Announcement** | A speaker's name and role |
+| **Live source (camera)** | A webcam, video camera or phone |
+| **Custom design** | Anything you draw, the way you'd draw a slide |
 
-For each overlay you can choose which screens show it and how it animates on and off.
+A **Background** at 100% opacity hides the slide completely. Lower it and the slide shows through.
 
-A **Background** at 100% opacity covers the slide completely. Below that, it tints the slide.
+## Several speakers in one service {#danh-sach-ten}
 
-A **Clock** set to **Shared timer (Session)** shows the same number on every screen and in Show control.
+You don't need an overlay for each person. In one **Two-line Announcement**, put everybody under **Lines**, one person per line, or click **Paste many** if you have a list written as `Name | Role`. During the show, click a name to show it. Alt+↓ and Alt+↑ go to the next and the previous person.
 
-## Lists of names {#danh-sach-ten}
-
-One **Two-line Announcement** can hold many lines, for example the name of everyone who will speak. While presenting, click the line you want; Alt+↑ and Alt+↓ move between lines. A **Custom design** with fill-in fields uses the same list, so one drawing works for every name.
+**Custom design** overlays have the same list, so one drawing works for everybody.
 
 ## Cameras
 
-1. Plug in a webcam or capture device, or [connect a phone as a camera](/guide/remote#dien-thoai-lam-camera).
-2. Add a **Live source (camera)** overlay and choose the device.
-3. Choose how to show it. **Slide background** keeps song lyrics on top of the camera picture.
+Plug in a webcam or capture device, or [use a phone as a camera](/guide/remote#dien-thoai-lam-camera). Add a **Live source (camera)** overlay and choose the device.
 
-## How to work with them
+**Show as** gives you three ways to place it: full screen, a small box in a corner, or **Slide background (slide text stays on top)**. The last one puts the lyrics over a picture of the band. If the words are hard to read, raise **Text contrast tint**.
 
-Set up every overlay before the service and name each one after when it is used ("Logo, whole service", "Countdown, before the service", "Speaker, start of sermon"). While presenting, you only turn them on and off.
+If the sound already goes through your mixer, choose **No sound**.
+
+## How a Sunday might go {#how-to-work-with-them}
 
 | When | Turn on | Turn off |
 |---|---|---|
 | 10 minutes before | Countdown, waiting background | |
-| Start | | Countdown, waiting background |
-| Whole service | Logo | |
-| Start of sermon | Speaker (about 20 seconds) | Speaker |
+| Start | Logo | Countdown, waiting background |
+| The preacher comes up | Preacher's name, for about 20 seconds | |
 | Announcements | Ticker | |
 
-To have this set of overlays in every session, save the session as a [Template](/guide/projects#khuon-phien-tho-phuong).
+Make these beforehand and name them after the moment you'll use them, such as "Countdown before service".
 
-People using a phone whose role allows **Toggle overlays** can turn overlays on and off from the phone.
+To have all of them again next week, export the session to a `.kon` file and import it to get a copy. [Session Templates](/guide/projects#khuon-phien-tho-phuong) in 3.4.0 don't keep overlays.
+
+Someone with a phone can turn overlays on and off too, if their role allows **Toggle overlays**.

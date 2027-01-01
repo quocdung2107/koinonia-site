@@ -1,47 +1,48 @@
 ---
 title: Bản dịch Kinh Thánh
-description: Bản dịch đi kèm, nạp bản dịch từ XML, kiểm tra câu thiếu, trùng, dời chỗ và xoá bản dịch.
+description: Hai bản dịch có sẵn, cách thêm bản dịch khác và cách dùng số câu như sách in.
 ---
 
 # Bản dịch Kinh Thánh
 
-Quản lý bản dịch ở ⚙ **Cài đặt → Kinh Thánh**.
+Koinonia có sẵn hai bản, dùng được ngay khi chưa có Internet: **Kinh Thánh Tiếng Việt 1925** (mã VIET1925) và **King James Version 1769** (mã KJV1769).
 
-## Bản đi kèm
+Thêm, kiểm tra hoặc xoá bản dịch ở ⚙ **Cài đặt → Kinh Thánh**.
 
-| Mã | Tên | Ngôn ngữ |
-|---|---|---|
-| VIET1925 | Kinh Thánh Tiếng Việt 1925 | Tiếng Việt |
-| KJV1769 | King James Version (1769) | Tiếng Anh |
+## Thêm một bản dịch {#nap-ban-dich}
 
-Hai bản này được đối chiếu lại toàn bộ trước khi đóng gói, mỗi bản 31.102 câu. Khi một bản cập nhật của ứng dụng mang dữ liệu đi kèm mới hơn, lần khởi động đầu tiên sẽ thay bản cũ trên máy. Bản dịch bạn tự nạp, ghi chú và câu tô màu không bị đụng tới.
+Bạn cần tệp XML của bản dịch đó và quyền sử dụng nó trong hội thánh.
 
-## Nạp bản dịch
+1. Bấm **Nạp bản dịch…**, chọn tệp, điền mã, tên và ngôn ngữ.
+2. Xem báo cáo. Koinonia so tệp với bản chuẩn cùng ngôn ngữ và chỉ ra câu thiếu, câu trùng, câu nằm nhầm địa chỉ. Tệp lấy từ trên mạng khá hay bị lỗi cuối cùng này, nên đọc kỹ trước khi đồng ý nạp.
+3. Nạp xong, mở lại tab Kinh Thánh. Chưa thấy bản mới thì tắt Koinonia rồi mở lại.
 
-Bấm **Nạp bản dịch…** và đi qua ba bước.
+Với tiếng Việt và tiếng Anh, ứng dụng có bản chuẩn để so. Ngôn ngữ khác thì nó chỉ xem tệp có đủ sách, chương, câu hay không, trừ khi bạn chỉ cho nó một bản đã cài để so cùng.
 
-**1. Chọn file.** File XML có cấu trúc `<bible><testament><book number><chapter number><verse number>`, mỗi file một bản dịch. Tên sách lấy từ một bản đã cài cùng ngôn ngữ, hoặc từ file JSON riêng. Điền **Mã bản dịch**, **Tên bản dịch**, ngôn ngữ và mô tả.
+Nạp lại với cùng một mã là thay bản cũ.
 
-**2. Kiểm tra và xác nhận.** Trước khi ghi, Koinonia đối chiếu file với bản chuẩn tích hợp cùng ngôn ngữ (VIE1925 cho tiếng Việt, KJV cho tiếng Anh). Ngôn ngữ khác thì chỉ kiểm cấu trúc, hoặc bạn chọn một bản đã cài để so. Báo cáo chỉ ra:
+Gói làm sẵn cho các tiếng khác được liệt kê ở trang [Kinh Thánh theo ngôn ngữ](/products/bibles).
 
-- câu thiếu và câu trùng,
-- chương, sách lệch cấu trúc,
-- **câu bị dời chỗ**: văn bản của một câu nằm nhầm ở địa chỉ khác, lỗi thường gặp trong các file XML lưu hành.
-
-Có cảnh báo thì phải tích xác nhận mới nạp được. Tốt nhất là sửa file theo báo cáo rồi nạp lại.
-
-**3. Xong.** Bản dịch có ngay trong tab Kinh Thánh. Cửa sổ Điều khiển đang mở thì đóng rồi mở lại để thấy bản mới.
-
-Nạp lại cùng mã sẽ ghi đè bản cũ.
+::: details Tệp XML cần có dạng nào?
+`<bible><testament><book number><chapter number><verse number>`, mỗi tệp một bản dịch. Tên sách lấy từ bản đã cài cùng ngôn ngữ, hoặc từ một tệp JSON riêng.
+:::
 
 ## Số câu như sách in
 
-Một số bản in tiếng Việt 1925 đánh số câu khác bản King James ở vài chương. Nếu hội thánh đọc theo sách in, vào **Số câu của bản 1925 → Chuyển sang bản giấy** và chọn tệp bản giấy. Tô màu, ghi chú và câu trong Sổ tay tự dời theo; địa chỉ bạn gõ tay thì không đổi. Khi dùng bản giấy, bản 1925 không so sánh song song với bản dịch khác được. Chuyển về lúc nào cũng được.
+Bản 1925 in giấy đánh số câu khác với bản King James ở vài chương. Trong Koinonia, bản 1925 mặc định theo số của King James để so được với bản tiếng Anh.
 
-## Kiểm bản đã cài
+Hội thánh đọc theo sách in thì vào **Số câu của bản 1925 → Chuyển sang bản giấy** và chọn tệp bản giấy. Tệp này không đi kèm ứng dụng. Ghi chú, màu tô và câu trong Sổ tay tự dời theo số mới, còn địa chỉ bạn tự gõ tay thì phải sửa lấy.
 
-**Kiểm bản đã cài** chạy cùng bộ kiểm tra trên một bản đang có trong máy, so với bản chuẩn hoặc một bản khác cùng ngôn ngữ.
+Khi đang dùng bản giấy, bạn không đọc song song bản 1925 với bản khác được, và cũng không đặt nó làm bản dịch riêng cho một màn chiếu. Chuyển về lúc nào cũng được.
+
+## Kiểm tra bản đã cài {#kiem-ban-đa-cai}
+
+Nghi ngờ một bản bị sai câu thì bấm **Kiểm bản đã cài**. Ứng dụng làm lại đúng phép so sánh ở trên.
 
 ## Xoá bản dịch
 
-Xoá cần gõ lại mã bản dịch để xác nhận. Xoá là vĩnh viễn, gồm cả dữ liệu tìm kiếm của bản đó. Slide đã sinh từ bản dịch đó vẫn giữ nguyên chữ.
+Ứng dụng bắt gõ lại mã bản dịch trước khi xoá, vì xoá rồi không lấy lại được. Slide đã làm từ bản đó vẫn giữ nguyên chữ.
+
+## Khi cập nhật Koinonia {#ban-đi-kem}
+
+Bản cập nhật có thể mang theo dữ liệu Kinh Thánh đã sửa lỗi. Lần mở đầu tiên, hai bản có sẵn được thay mới. Ghi chú, màu tô và bản dịch bạn tự thêm được giữ nguyên.

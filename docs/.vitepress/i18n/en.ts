@@ -42,8 +42,8 @@ export const en: Messages = {
 
   sidebar: {
     start: 'Getting started',
-    gettingStarted: 'Install & first steps',
-    appMap: 'App map',
+    gettingStarted: 'Install & get started',
+    appMap: 'Interface overview',
 
     bible: 'Bible & lesson prep',
     reader: 'Reading the Bible',
@@ -53,7 +53,7 @@ export const en: Messages = {
     bibleData: 'Bible translations',
 
     slidesGroup: 'Building slides',
-    projects: 'Projects',
+    projects: 'Sessions',
     studio: 'Studio',
     content: 'Adding content',
     songs: 'Songs',
@@ -239,20 +239,128 @@ export const en: Messages = {
   },
 
   community: {
+    title: 'Songs churches share with one another',
+    lead: 'Churches that use Koinonia add their songs here. Open one to read it, copy the words or download it. No account needed.',
+    toSongs: 'Find a song',
+    toGive: 'Lend a hand',
+    newest: 'Recently shared songs',
+    free: ['Could the first song be yours?', 'This screen is free', 'Saved for a song from your church'],
+
+    songsTitle: 'The song list',
+    guideLink: 'How to import and share songs',
     loading: 'Loading songs…',
     error: 'The songs could not be loaded. Check your Internet connection and try again.',
     retry: 'Reload',
-    empty: 'No songs have been made public yet.',
-    noMatch: 'No matching songs.',
+    empty: 'No songs have been shared yet.',
+    emptyLink: 'See how to share the first one',
+    noMatch: 'No matching songs. Try fewer words; accents are optional.',
     search: 'Search by title, author or lyrics',
+    more: 'Show more',
+
+    sharedBy: (church) => `Shared by ${church}`,
     loadingSong: 'Loading lyrics…',
     songError: 'This song could not be loaded.',
-    more: 'Show more',
+    chords: 'Chords',
     copy: 'Copy lyrics',
     copied: 'Copied',
     download: 'Download for Koinonia',
     fileName: 'song',
-    sections: { verse: 'Verse', chorus: 'Chorus', preChorus: 'Pre-chorus', bridge: 'Bridge', intro: 'Intro', ending: 'Ending', tag: 'Tag' }
+    fileNote: (version, since) => `Version ${version} cannot import song files yet. Until version ${since}, copy the lyrics and paste them into Bulk import.`,
+    fileNoteLink: 'See how to import',
+    notYet: (version, since) => `Available from Koinonia ${since}. Version ${version}, the current download, does not have this yet.`,
+    report: 'Something wrong with this song, or shared without permission? Write to us',
+    sections: { verse: 'Verse', chorus: 'Chorus', preChorus: 'Pre-chorus', bridge: 'Bridge', intro: 'Intro', ending: 'Ending', tag: 'Tag' },
+
+    give: {
+      title: 'What could you bring to Koinonia?',
+      text: 'Koinonia is free. Songs, real stories from your services and people who know a language well are what make it better.',
+      slides: { song: 'A song from your church', songNote: 'Sung by another church', feedback: '“Last Sunday I pressed Next and…”' },
+      items: {
+        song: {
+          who: 'Your church has songs worth sharing',
+          text: 'Share a song from your Collection in Koinonia and other churches will find it on this page. Only share songs your church has permission to share.',
+          link: 'See how to share a song'
+        },
+        feedback: {
+          who: 'You run the computer on Sunday and got stuck',
+          text: 'Tell us what you were trying to do and what the screen showed. One real situation helps us fix the right thing.',
+          link: 'Send feedback or report a problem'
+        },
+        interface: {
+          who: 'Your church speaks another language',
+          text: 'Koinonia exports a template for translating its interface, no coding needed. Import your translation and it works right away. This covers buttons and instructions only, never the Bible text.',
+          link: 'See how to translate the interface'
+        },
+        website: {
+          who: 'You speak Korean, Spanish or Chinese',
+          text: 'The greetings in these three languages on our home page need a native reader. If a line sounds unnatural, tell us. You are also welcome to translate this website into your own language.',
+          link: 'Write to us'
+        }
+      }
+    },
+
+    guide: {
+      back: 'Community',
+      title: 'Import songs, share songs',
+      lead: 'You can bring a song into Koinonia from anywhere, as long as you can copy the words. If your church has songs to share, see the second part.',
+      take: {
+        title: 'Bring a song into Koinonia',
+        text: 'Copy the lyrics from a website, a Word document, a message or this Community page, or type them yourself. There are three ways to bring them in.',
+        ways: {
+          bulk: {
+            title: 'Bulk import',
+            text: 'Works today with the version you can download. Paste the lyrics and Koinonia splits them into slides.',
+            stepsHtml: [
+              'Copy the lyrics from wherever you have them.',
+              'In Koinonia, open a session, click <b>+ Add content</b>, then choose <b>Bulk import</b> and the <b>Song</b> type.',
+              'Paste the lyrics with a blank line between sections. Koinonia recognises labels such as <b>Verse 1:</b> or <b>[Chorus]</b> at the start of a section. A section with no label counts as a verse.',
+              'If a section repeats, fill in the <b>Singing order</b>, for example V1 C V2 C.',
+              'Click <b>Preview…</b> to adjust first, or <b>Create Slides</b> to get your slides right away.'
+            ]
+          },
+          file: {
+            title: 'Import a file',
+            text: 'Keeps the chords. Takes files downloaded from the Community page, and ChordPro, OpenLyrics or .txt files from elsewhere.',
+            stepsHtml: [
+              'Copy the song file to the computer that has Koinonia.',
+              'Open the <b>Session library</b> in the top bar, choose <b>Collection</b> and click <b>Import files…</b>'
+            ]
+          },
+          app: {
+            title: 'Take a song another church shared',
+            text: 'Right inside Koinonia, with chords, translations and arrangement intact. It goes into your Collection.',
+            stepsHtml: [
+              'Open the <b>Session library</b> in the top bar and choose <b>Shared songs</b>. If it is not there, switch to <b>Full</b> mode in Settings, General.',
+              'Find the song and click <b>Copy to library</b>.'
+            ]
+          }
+        },
+        exampleText: 'The lyrics you paste',
+        exampleSlides: 'The slides Koinonia makes',
+        more: 'Read more about Bulk import'
+      },
+      share: {
+        title: 'Share songs from your church',
+        text: 'Each church registers and is approved once. After that you can share songs whenever you like. Anyone on the Internet can view and take a shared song.',
+        stepsHtml: [
+          'Open the <b>Session library</b>, choose <b>Collection</b> and click <b>Make public…</b> on your song. This needs <b>Full</b> mode, set in Settings, General.',
+          'The first time, sign in with Google, register the name of your church and wait for approval.',
+          'Fill in the author and source, look over what people will see, tick the box confirming that your church has the right to share the song, and make it public.'
+        ],
+        know: {
+          rights: { q: 'Which songs can we share?', a: 'Songs your church wrote, songs the author has allowed you to share, and songs whose copyright has expired.' },
+          seen: { q: 'What do other people see?', a: 'The lyrics, chords, author, source, and the name and place of your church. Never your email, notes, tags or slide settings.' },
+          remove: { q: 'What if we change our mind?', a: 'Click “Remove from public” on that song whenever you like. Copies other people have already taken stay on their computers.' },
+          report: { q: 'Is something wrong with a song?', a: 'If it names the wrong author, was shared without permission or is inappropriate, write to us from the Support page with the song title. In the app, click Report on that song.' }
+        }
+      },
+      end: {
+        title: 'Still stuck after following the steps?',
+        text: 'Tell us which step you stopped at. A screenshot makes the problem much easier to find.',
+        support: 'Write to us',
+        songs: 'Back to the song list'
+      }
+    }
   },
 
   products: {

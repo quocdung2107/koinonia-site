@@ -1,63 +1,67 @@
 ---
 title: Frequently asked questions
-description: Quick answers about price, operating systems, Bible translations, your data and presenting.
-sourceHash: "2119057041"
+description: Cost, operating systems, Internet, Bible translations, your data, phones and sharing songs.
+sourceHash: "f3d4722d21"
 ---
 
 # Frequently asked questions
 
 ## Does Koinonia cost anything?
 
-No. The app is free for individuals, churches and non-profit use, with no ads and no paid plan.
+No. Churches and individuals use it for free. There are no ads and no paid plan.
 
 ## Which operating systems does it run on?
 
-Windows 10/11 64-bit (Microsoft Store or `.msi` file), Linux (AppImage, `.deb`) and macOS. The macOS version may come out later than the Windows one. See [Download](/download).
+Windows 10 and 11 (64-bit), macOS and Linux. The macOS version sometimes comes out a few days after the Windows one. See [Download](/download).
 
 ## Do I need the Internet?
 
-No. Reading, searching, building slides and presenting all work offline. You need the Internet only to copy shared songs, to sync two computers on different networks, and the first time you time lyrics to music. Phone control needs the phone and the computer to be on the same Wi-Fi network, but that network does not need Internet access.
+Not for reading the Bible, making slides or presenting. You need it to get shared songs, to sync two computers in different places, and the first time you use timed lyrics.
+
+Phones have to be on the same Wi-Fi as the computer, but that Wi-Fi doesn't need Internet access.
 
 ## Which Bibles are included?
 
-The Vietnamese Bible 1925 (VIET1925) and the King James Version 1769 (KJV1769). Other translations are imported from an XML file in **Settings → Bible**; the app checks the structure and verse order before importing. See [Bible translations](/guide/bible-data).
+The Vietnamese Bible of 1925 and the King James Version of 1769. You can add others from an XML file. See [Bible translations](/guide/bible-data).
 
-## What kind of computer do I need?
+## Will it run on a slow computer? {#what-kind-of-computer-do-i-need}
 
-An ordinary office computer handles reading and static slides well. Animated backgrounds and animations use the GPU; the app lowers background quality by itself on a slow computer, and you can choose **Saver** or turn them off in **Session settings → Default settings → Animated backgrounds**. On a very weak computer, open ⋯ in the Show control window and choose **Turn animations off**.
+An ordinary office computer is fine for lyrics and Scripture. Animated backgrounds and animations ask for more. If yours is slow, choose **Saver** or **Off** for [animated backgrounds](/guide/backgrounds#hieu-nang).
 
 ## How many screens can I use at once?
 
-There is no hard limit. Each Output is a window assigned to one physical screen (a projector, a TV, a monitor for the band). One of them is the Main output; the others follow their Screen Flow or run independently. See [Outputs & Screen Flow](/guide/outputs).
+The app sets no limit; it depends on how many screens your computer can connect. One is the Main output, and the others follow it or run on their own. See [Outputs](/guide/outputs).
 
 ## Do phones need an app?
 
-No. Scan the QR code in the app, enter the PIN, and the control page opens in the browser. The operator approves each device and limits what it can do by role. See [Phones](/guide/remote).
+No. Scan the QR code and it opens in the browser. See [Phones](/guide/remote).
 
 ## Can it open PowerPoint files?
 
-Yes. **Add content → PowerPoint** reads a `.pptx` file into editable Koinonia slides. Text, images, shapes, transitions and most animations are kept; video, audio, SmartArt and charts cannot be imported yet. Each slide gets an Exact / Approximate / Skipped report so you know what to look over.
+Yes, `.pptx` files. Text, pictures, shapes and most animations are kept. Video, sound, SmartArt and charts are not. See [Adding content](/guide/content#powerpoint).
 
 ## Where is my data? Will an update delete it?
 
-Notes, study notebooks, the song Collection, Saved slides, designs and the translations you imported are in the app's data folder; each session is its own `.kproj` file. Installing a new version does not touch any of this. To move to another computer or share with someone, export the session to a `.kon` file.
+It's on your computer. Updating doesn't remove your sessions, songs, notes or saved slides. To take a session to another computer, export it as a `.kon` file.
 
-## How do I send a finished song to another church?
+## How do I send a song to another church? {#how-do-i-send-a-finished-song-to-another-church}
 
-If they only need the words and chords, export the song from the **Collection**, or [make it public](/community) if your church may share it. To send the slides too, export the Groups as a `.kgroup` package (with images, video, run scripts and music if you like), or the whole session as `.kon`.
+For the lyrics and chords, export the song from the **Collection** and send the file, or [share it](/guide/songs#bai-hat-chia-se) if your church has the right to.
+
+For the finished slides, export a [group package](/guide/groups#goi-nhom-kgroup).
 
 ## Can two computers in our church share songs?
 
-Yes. In the **Collection**, click **Pair computers…**. One computer shows a 6-digit code and the other enters it. See [Songs](/guide/songs#dung-chung-giua-cac-may).
+Yes. [Pair them](/guide/songs#dung-chung-giua-cac-may) with a six-digit code and songs pass between them by themselves.
 
 ## Do I need an account?
 
-No. A Google account is used only when a church wants to publish its own songs.
+Only if your church wants to share its own songs. You don't need one to get songs from other churches.
 
 ## Why can't I find a button that the guide mentions?
 
-You may be in **Basic** mode. Switch to **Full** in **Settings → General**.
+Your computer is probably in **Basic** mode. Switch to **Full** in **Settings → General**.
 
 ## Where do I report a bug or suggest something?
 
-The author's email and phone number are in **Settings → About** in the app. When you report a bug, please include the version (shown on the same tab), your operating system and the steps that led to it.
+On the [Support](/support) page. When you report a bug, please include the version number from **Settings → About**.

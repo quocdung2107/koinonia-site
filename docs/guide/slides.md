@@ -1,47 +1,52 @@
 ---
 title: Lớp & Định dạng
-description: Làm việc với lớp chữ, ảnh, video, hình trên canvas; định dạng chữ, tô viền, vị trí và thư viện hình.
+description: Thêm chữ, ảnh, video, hình vào slide, chỉnh cách hiện và xử lý slide bị tràn chữ.
 ---
 
 # Lớp & Định dạng
 
-Mỗi slide gồm một nền và các lớp xếp chồng. Có bốn loại lớp: **chữ**, **ảnh**, **video**, **hình**. Lớp sinh từ bố cục mang một vai trò (tiêu đề, nội dung…) và nhận chữ theo vai trò đó; lớp bạn tự thêm là lớp tự do.
+Một slide gồm tấm nền và các lớp đặt chồng lên nhau. Lớp có thể là **chữ**, **ảnh**, **video** hoặc **hình**.
+
+Slide sinh ra từ bài hát hay câu Kinh Thánh đã có sẵn vài lớp, mỗi lớp giữ một phần như tiêu đề hay nội dung. Lớp bạn tự thêm thì không bị bố cục dời đi.
 
 ## Tab Lớp
 
-Danh sách lớp theo thứ tự chồng, lớp trên cùng ở đầu. **Thêm lớp** tạo lớp chữ, ảnh, video hoặc mở **Thư viện hình**. Mỗi dòng có nút ẩn/hiện và khoá; lớp khoá không kéo nhầm được trên canvas. Nhấp đúp tên để đổi tên. Chọn trong danh sách và trên canvas là một: bấm, Ctrl, Shift như mọi nơi khác trong ứng dụng.
+Lớp nằm trên cùng của slide đứng đầu danh sách. Bấm **Thêm lớp** để thêm chữ, ảnh, video hoặc mở **Thư viện hình**.
+
+Ở mỗi dòng bạn ẩn hoặc khoá lớp được. Khoá rồi thì có lỡ tay cũng không kéo lệch được nó. Nhấp đúp vào tên để đổi, slide nhiều lớp mà đặt tên thì dễ tìm hơn hẳn.
 
 ## Tab Định dạng
 
-Các mục luôn theo cùng một thứ tự; mục nào không áp dụng cho loại lớp đang chọn thì ẩn đi.
+Chọn một lớp, tab này hiện đúng những mục lớp đó dùng được.
 
-**Lớp.** Tên lớp, loại lớp, vai trò (nếu sinh từ bố cục).
+- **Nội dung:** chữ của lớp. Với ảnh và video thì chọn tệp và cách đặt: **Vừa khung**, **Lấp đầy, cắt bớt** hoặc **Kéo giãn**. Video có thêm tự phát, lặp lại, tắt tiếng và âm lượng.
+- **Chữ:** phông, cỡ, màu, căn lề, giãn dòng, đổ bóng, viền.
+- **Tô và viền:** màu nền, viền và bo góc của khối.
+- **Vị trí và kích thước:** gõ số vào khi cần thật chính xác, hoặc xoay, lật.
 
-**Nội dung.** Chữ của lớp chữ. Với ảnh và video: chọn file, cách đặt (vừa khung, phủ kín, kéo giãn), điểm tiêu cự, thu phóng; video thêm tự phát, lặp, tắt tiếng, âm lượng. Lúc chiếu, cửa sổ Điều khiển có thanh tua cho video.
+Muốn tô màu riêng vài chữ trong câu, bấm đúp vào lớp chữ, bôi đoạn đó rồi dùng **Định dạng đoạn đang bôi**.
 
-**Chữ.** Phông, kiểu chữ theo chủ đề, cỡ, đậm, nghiêng, gạch chân, màu, căn ngang, căn dọc, giãn dòng, hiệu ứng chữ (đổ bóng, viền, nền khung) và độ đậm hiệu ứng. **Tự thu nhỏ chữ cho vừa khung** giữ chữ trong khung khi nội dung dài. Muốn tô riêng một đoạn, bôi đoạn đó khi đang sửa chữ rồi dùng **Định dạng đoạn đang bôi**.
+Bật **Tự thu nhỏ chữ cho vừa khung** nếu chữ có lúc dài lúc ngắn.
 
-**Tô và viền.** Màu nền của lớp, màu và độ dày viền, bo góc. Lớp hình có thêm tô gradient.
-
-**Vị trí và kích thước.** Toạ độ, rộng, cao, giữ tỉ lệ, góc xoay, lật ngang, lật dọc. Mọi ô số gõ tay được.
-
-Chọn nhiều lớp thì các mục chung hiện trong một bảng. Ô hiện **Nhiều giá trị** là các lớp đang khác nhau; sửa ô đó áp cho tất cả.
+Chọn nhiều lớp thì bạn sửa chung một lần. Ô ghi **Nhiều giá trị** nghĩa là các lớp đang khác nhau. Sửa ô đó thì tất cả nhận cùng một giá trị.
 
 ## Thư viện hình
 
-166 hình dựng sẵn chia theo nhóm: mũi tên, ngôi sao, khung lời thoại, lưu đồ, ngoặc, cung tròn… Tìm bằng tên hoặc tên nhóm, gõ không dấu cũng được. Bấm một hình để chèn; bấm liên tiếp thì hình sau chèn lệch nhẹ để không chồng khít. Hình chèn vào là lớp hình đổi màu, viền, gradient, xoay và gắn hoạt cảnh được. Muốn có chữ trong hình, đặt một lớp chữ lên trên.
+Có 166 hình: mũi tên, ngôi sao, khung lời thoại, sơ đồ khối và nhiều kiểu khác. Gõ tên để tìm, không dấu cũng được. Bấm vào hình là nó nằm trên slide, sau đó đổi màu, viền, xoay tuỳ ý. Muốn có chữ bên trong, đặt thêm một lớp chữ lên trên.
 
-## Slide và nhóm slide
+## Vài việc hay làm với slide {#slide-va-nhom-slide}
 
 | Việc | Cách làm |
 |---|---|
-| Nhân bản slide | Lệnh **Nhân bản slide** ở thanh lệnh cây slide |
-| Tách một slide dài thành hai | **Tách slide thành 2** |
-| Gộp hai slide | Chọn đúng 2 slide, **Gộp 2 slide** |
-| Nhân bản lớp | **Nhân bản** trên thanh phía trên canvas; bản sao là lớp tự do, sửa không ảnh hưởng lớp gốc |
-| Nhóm lớp | **Nhóm** để di chuyển nhiều lớp như một khối, **Bỏ nhóm** để tách |
-| Ẩn slide khỏi danh sách phát | Ẩn slide trong cây; slide ẩn bị bỏ qua khi bấm Tiếp/Trước |
+| Slide dài quá, muốn chia đôi | Chọn slide, ⋯ → **Tách slide thành 2** |
+| Hai slide ngắn, muốn gộp | Chọn đúng hai slide, ⋯ → **Gộp 2 slide** |
+| Bỏ qua một slide mà không xoá | Chọn slide, bấm nút ẩn. Lúc chiếu, bấm Tiếp sẽ đi qua nó |
+| Dời nhiều lớp cùng lúc | Chọn các lớp, bấm **Nhóm** phía trên slide |
 
-## Tràn chữ
+## Chữ bị tràn {#tran-chu}
 
-Slide sinh từ nội dung được đo lúc sinh: chữ co tối đa tới 80% rồi chia sang slide mới nếu vẫn dài. Slide còn tràn có huy hiệu trong cây. Mặc định Koinonia không đo lại liên tục khi bạn sửa tay để giữ thao tác mượt; bấm **Kiểm tra toàn bộ** để đo lại cả Phiên, hoặc bật **Kiểm tra tràn chữ khi thiết kế** trong **Cài đặt Phiên → Cài đặt mặc định**.
+Khi sinh slide, Koinonia tự thu chữ lại, nhỏ nhất còn 80% cỡ gốc. Vẫn không vừa thì nó chia sang slide mới.
+
+Nhưng nếu sau đó bạn sửa tay thì ứng dụng không đo lại liên tục, để máy khỏi chậm. Vì vậy trước buổi nhóm nên bấm **Kiểm tra toàn bộ** ở danh sách slide. Slide nào còn tràn sẽ có dấu cảnh báo.
+
+Nếu máy khoẻ và bạn muốn thấy cảnh báo ngay lúc sửa, bật **Kiểm tra tràn chữ khi thiết kế** ở **Cài đặt Phiên → Cài đặt mặc định**.

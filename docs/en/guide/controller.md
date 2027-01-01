@@ -1,48 +1,49 @@
 ---
 title: Show control
-description: "The operator's window: now playing, next, sources, Clear buttons, secondary outputs, recording and Sync."
-sourceHash: "ded83619e0"
+description: Where the operator changes slides, blanks the screen, turns on overlays, messages the stage and records video during a service.
+sourceHash: "82ad072ea4"
 ---
 
 # Show control
 
-Show control is the operator's window during a service. It shows the slide on screen and the one after it before the congregation sees it, with everything you need to click in one place.
+During the service, the person at the computer does almost everything in this window. The slide on screen and the next one are side by side in the middle, so you know what will appear before you press **Next**.
 
-Open it with the **Present** button in the title bar. You can close and reopen it without turning the screens off.
+Open it with **Present** in the title bar. If you close it by accident, the projector keeps going. Click **Present** again to get it back.
 
-![Show control while a song is on screen](/images/3.4/en/02-dieu-khien.webp)
+![Show control while presenting a song](/images/3.4/en/02-dieu-khien.webp)
 
 ## Starting and ending
 
-1. Choose an output in the top row. If no projector is assigned yet, click **Prepare** (the pencil icon, Ctrl+E) to show the display picker; **Identify** puts a number on each display so you know which is which.
+1. Turn on **Prepare** (Ctrl+E) and choose the projector for the Main output. If you don't know which screen is which, click **Identify** and each one shows its number for three seconds.
 2. Click **Start show**.
-3. After the service, click **End show…** and click again to confirm.
+3. After the service, click **End show…**, then click again to confirm.
 
-## Layout
+The session remembers the projector you chose, so next time you only click Start show.
 
-| Area | Contents |
+## The window {#layout}
+
+The top row has a card for each output. On the left is the **Sources** column with scripts, overlays, audio, timers and stage messages. The slide grid is in the middle; click a slide and it goes on screen right away. The bottom row has **Blank** and the **Clear** buttons.
+
+A dimmed slide is hidden, and Next passes over it. A slide that appears in steps shows its step number, such as `2/5`.
+
+If the preacher goes back to a verse that isn't in the program, open the **Group Tree**. It has every slide in the session, including those left out of the show.
+
+## Blank and Clear {#blank-clear-and-restore}
+
+**Blank** turns the screen black. Press it again and the picture returns. It's the button to remember, for prayer or when the wrong slide goes up.
+
+The **Clear** buttons turn things off one kind at a time:
+
+| Button | Turns off |
 |---|---|
-| Top row | One card for each output, **Group Tree**, **Live notes**, **Prepare**, **Sync**, the ⋯ menu |
-| Left column, **Sources** | Scripts, overlays, audio, timers, stage message |
-| Middle | **Previous**, **Now Playing**, **Next** and the slide grid |
-| Bottom row | **Blank**, the **Clear** buttons, **Restore** |
+| **Slide** | The picture on every screen that is presenting |
+| **Overlays** | All overlays |
+| **Audio** | Music and running scripts |
+| **All** (Esc) | All three, and the timers |
 
-Click a slide in the grid to show it at once. Hidden slides are dimmed and skipped by Previous and Next. A slide with several animation steps shows `n/N`.
+Cleared something by mistake? **Restore** (Ctrl+Z) brings the picture and overlays back.
 
-**Group Tree** lists every slide by Group, including slides that are not in the running order. Use it when you have to leave the plan, for example when the pastor goes back to an earlier verse.
-
-## Blank, Clear and Restore
-
-| Button | What it does |
-|---|---|
-| **Blank** | Black screen; click again to bring the picture back |
-| Clear: **Slide** | Blanks every live output |
-| Clear: **Overlays** | Turns off every overlay |
-| Clear: **Audio** | Stops music and scripts |
-| Clear: **All** | Does all three and stops the timers. Esc key |
-| **Restore** | Brings back the picture and overlays from before Clear. Ctrl+Z |
-
-## Shortcuts {#phim-tat}
+## Keyboard shortcuts {#phim-tat}
 
 | Key | What it does |
 |---|---|
@@ -52,49 +53,52 @@ Click a slide in the grid to show it at once. Hidden slides are dimmed and skipp
 | Esc | Clear all |
 | Ctrl+Z | Restore |
 | Space | Start or stop the timer |
-| 1 to 9 | Turn an overlay on or off |
-| Home / End | Start, end of the section |
-| Ctrl+Home / Ctrl+End | Start, end of the list |
+| 1 to 9 | Overlays on or off |
+| Home, End | First, last slide of the section |
+| Ctrl+Home, Ctrl+End | First, last slide of the list |
 | Ctrl+E | Prepare on or off |
-| F1 | Shortcut list |
+| F1 | List of shortcuts |
 
-Presentation clickers send Page Up and Page Down, so they work right away.
+Presentation clickers work straight away, because most of them send Page Up and Page Down.
 
-## Prepare mode
+## The Prepare button {#prepare-mode}
 
-While presenting, the buttons for adding and editing are hidden so that nobody clicks them by mistake. Click **Prepare** (Ctrl+E) to show them: add overlays, add audio, assign displays, divide the list into sections.
+While you present, the buttons for adding and editing are hidden so you don't hit them by accident. **Prepare** brings them out: add overlays and audio, choose projectors, choose a Bible translation for each screen. Click it again to hide them.
 
-## Sections
+### Dividing the slide grid {#sections}
 
-Sections divide the slide grid into named parts that are easy to find, without changing the running order. In Prepare mode, open **Sections → Create from groups**; songs can be split by verse and chorus.
+With a hundred slides in a service, sections make the grid easier to read. With **Prepare** on, open **Sections** and click **Create from groups**. Songs can be divided further into verses and choruses. The order of the show doesn't change.
 
-## Secondary outputs
+## Controlling another screen {#secondary-outputs}
 
-Choose a secondary output's card to control it separately. **Follow Main screen** brings it back in step with Main. An output set to **Independent** always runs by itself. See [Outputs](/guide/outputs).
+Click that output's card in the top row and choose a slide for it. To have it run with the Main output again, click **Follow Main screen**. An output set to **Independent** always runs by itself. See [Outputs](/guide/outputs).
 
-## Stage message
+## Messaging the stage {#loi-nhan-san-khau}
 
-Type in **Stage message** and send it, for example "5 minutes left". It appears on the [Stage screen](/guide/remote#ban-nhac-va-san-khau) of phones and tablets, not on the congregation's screens.
+Type in **Stage message**, for example "5 minutes left", and send it. The speaker reads it on the [Stage screen](/guide/remote#ban-nhac-va-san-khau) of a phone or tablet. The congregation doesn't see it.
 
-## Recording a screen to video {#ghi-video-man-chieu}
+## Recording the screen to video {#ghi-video-man-chieu}
 
-Open ⋯ **More options → Record video…**.
+Koinonia can record what is on the projection screen as an MP4 file, with sound from your mixer if you connect it to the computer. Start the show before you start recording; it's easier on the computer.
 
-1. Choose the **Screen to record**.
-2. Choose **Sound from the mixer**: the audio input connected to your sound desk. Speak into a microphone and watch the **Sound level** bar.
-3. Turn on **Also record sound from Koinonia** if music and videos play from the app.
-4. Choose the quality and folder, then click **Start recording video**.
+1. Open ⋯ → **Record video…** and choose the **Screen to record**.
+2. Under **Sound from the mixer**, choose the input your mixer is plugged into. Speak into a microphone. The **Sound level** bar should move and stay out of the red.
+3. If the computer's sound also goes through the mixer, leave **Also record sound from Koinonia (music, videos)** off, or the music will be in the video twice. Turn it on only when the computer plays straight to the speakers.
+4. Choose the quality and click **Start recording video**.
+5. At the end, click **Stop and save**, then click again.
 
-1080p needs about 2.8 GB per hour; the dialog shows how long the disk will last. The MP4 file goes to the **Videos/Koinonia** folder unless you change it. If the sound comes before the camera picture, increase **Delay mixer sound**.
+The dialog shows how many GB an hour takes and how many hours your disk has room for. 1080p usually needs about 2.8 GB an hour. Videos are saved in **Videos/Koinonia** unless you change the folder.
 
-Afterwards, **Copy the time of each slide** gives you timestamps for the video description.
+If you hear words before the lips move in a camera picture, raise **Delay mixer sound**.
 
-## Sync while presenting
+**Copy the time of each slide** gives you a list of times to paste into a YouTube description.
 
-While you are presenting, Studio is a draft and editing slides does not disturb the screens. **Sync** shows a dot when there are changes that have not been sent. Click it to update: the slide on screen is replaced in place, keeping its current step and the Blank state.
+## Editing slides during the show {#sync-while-presenting}
 
-## Handy extras
+Someone can keep editing in Studio and the screen won't change. A dot on **Sync** means there are changes waiting. Click it and the slide on screen is replaced where it is, at the same step.
 
-- Pin keeps the window on top; the button next to it moves the window to the right half of the screen.
-- Drag the edge of the **Sources** column to change its width.
-- ⋯ **→ Turn animations off** if the projector stutters.
+## Placing the window {#handy-extras}
+
+If you have only one monitor, the pin icon keeps Show control on top of everything else, and the button next to it puts the window on the right half of the screen. Drag the edge of the **Sources** column to widen it.
+
+If the projector picture stutters, try ⋯ → **Turn animations off**.

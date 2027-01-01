@@ -9,7 +9,7 @@ description: Koinonia Bible xử lý dữ liệu của bạn như thế nào.
 
 ## Tóm tắt
 
-Koinonia Bible là ứng dụng chạy trên máy của bạn. Ứng dụng không gửi số liệu sử dụng, không có quảng cáo và không theo dõi bạn. Mọi thứ bạn tạo ra được lưu trên chính máy tính đó, trừ phần bạn chủ động gửi sang máy khác hoặc công khai.
+Koinonia Bible là ứng dụng chạy trên máy của bạn. Ứng dụng không gửi số liệu sử dụng, không có quảng cáo và không theo dõi bạn. Mọi thứ bạn tạo ra được lưu trên chính máy tính đó, trừ phần bạn chủ động gửi sang máy khác hoặc chia sẻ lên Internet.
 
 ## Dữ liệu lưu trên máy
 
@@ -54,13 +54,13 @@ Nếu bạn bật **Đồng bộ qua Internet**, hai máy tìm nhau nhờ máy c
 
 ## Tài khoản và bài hát chia sẻ
 
-Bạn chỉ cần tài khoản khi hội thánh muốn công khai bài hát. Xem và lấy bài công khai không cần tài khoản.
+Bạn chỉ cần tài khoản khi hội thánh muốn chia sẻ bài hát lên trang Cộng đồng. Xem và lấy bài đã chia sẻ không cần tài khoản.
 
 Nếu bạn đăng nhập bằng Google, máy chủ của Koinonia trên Supabase nhận email, tên và ảnh đại diện trong tài khoản Google đó. Phiên đăng nhập được mã hoá và lưu trên máy bằng cơ chế bảo mật của hệ điều hành. Email không hiện cho người khác.
 
 Quy định về nội dung được đăng nằm ở [Điều khoản sử dụng](/terms#quy-dinh-noi-dung).
 
-Khi bạn bấm **Công khai** ở một bài, lời, hợp âm, tác giả, nguồn và tên, tỉnh thành của hội thánh được đưa lên Internet để ai cũng xem được. Ghi chú, thẻ và cách trình chiếu không được gửi. Bạn gỡ bài xuống được bất cứ lúc nào, nhưng bản người khác đã lấy về vẫn còn ở máy họ. Muốn xoá tài khoản và mọi bài đã công khai, liên hệ qua trang [Hỗ trợ](/support).
+Khi bạn bấm **Công khai** ở một bài, lời, hợp âm, tác giả, nguồn và tên, tỉnh thành của hội thánh được đưa lên Internet để ai cũng xem được. Ghi chú, thẻ và cách trình chiếu không được gửi. Bạn gỡ bài xuống được bất cứ lúc nào, nhưng bản người khác đã lấy về vẫn còn ở máy họ. Muốn xoá tài khoản và mọi bài đã chia sẻ, liên hệ qua trang [Hỗ trợ](/support).
 
 Khi bạn báo một bài, lý do và cách liên lạc bạn điền được gửi cho người vận hành.
 

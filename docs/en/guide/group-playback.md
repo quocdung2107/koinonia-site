@@ -1,92 +1,83 @@
 ---
 title: Group run scripts
-description: Run a Group of slides by steps or in time with music, with lyrics that change color as they are sung, instrumentals, loops, links on slides and script control while presenting.
-sourceHash: "8226a009a1"
+description: Let a whole song follow its music, color the lyrics as they are sung, make an instrumental and start songs from a list.
+sourceHash: "a23703189b"
 ---
 
 # Group run scripts
 
-A script turns a Group into an item that runs by itself. A song with a repeating chorus, an instrumental with slides changing on the beat, a loop of announcements before the service: you set it all up once in the script, and while presenting the operator only has to click **Run**.
+A run script turns a Group of slides into something that runs by itself. You set it up once, and on the day you just start it. It suits songs with recorded music and announcements that loop before the service.
 
-Scripts are available in **Full** mode (**Settings → General**).
+This needs **Full** mode, which you turn on in **Settings → General**.
 
-The script belongs to the Group and does not replace the automation of individual slides. While a script is running, the slides' own automatic navigation is ignored so that the two do not compete.
+![Lyrics colored in time with the music on the projection screen](/images/3.4/en/01-loi-theo-nhac.webp)
 
-## Creating a script
+## Make a song follow its music {#creating-a-script}
 
-Select a Group in the slide tree and click **Create run script…**.
+1. In Studio, select the song's Group and choose ⋯ → **Create run script…**.
+2. Click the slides in the left column in the order they are sung. If the chorus is sung three times, click it three times. If the slides are already in the right order, click **Add all in order**.
+3. Under **Clock**, choose music and then the music file.
+4. Click **Listen**. Each time the next slide should appear, press **M**. The app records the time and moves to the next step, so you're finished when the song ends.
+5. Play it again. Where a slide is off, select that step, use **Listen from 1.5 s before this cue** and mark it again.
 
-**Steps.** The left column shows the group's slides. Click a slide to add a step right after the selected one; a slide can appear as many times as you need, which suits choruses. **Add all in order** builds the list quickly. Each step has a **Build step** (which animation step of the slide to stop at) and **Hold** (seconds; leave it empty to wait for the operator to press Next). Steps can be duplicated, moved up and down, and deleted; Shift + click selects a range.
+If the lyrics are already [timed to the music](#loi-theo-nhac), you can skip the marking. **Set slide cues from lyrics** does step 4 for you.
 
-**Loops.** Select a range of steps and create a loop. Set the number of **Passes**, or **Repeat until Exit loop**. For leaving the loop, choose **at end of current pass** or **immediately**. Loops cannot overlap.
+## Without music {#music-as-the-clock}
 
-**Start.** **When Run / a link is clicked**, or **Automatically when entering the group**.
+Choose the clock that runs by steps. In each step, **Hold** is the number of seconds the slide stays. Leave it empty and the slide waits for the operator to press Next.
 
-**At the end.** **Stay on the last slide**, **Restart from the top**, **Go to next group**, **Return to the calling slide (list)**, or **Go to group…** to pick a particular one.
+To repeat part of it, such as looping announcements, select those steps and create a loop. Set how many times it runs, or choose **Repeat until Exit loop**.
 
-## Music as the clock
+**At the end** decides what happens when the script finishes: stay on the last slide, start over, go to the next Group, or return to the slide that started it.
 
-The clock has two modes:
+## Lyrics that change color {#loi-theo-nhac}
 
-- **Steps**: each step holds for N seconds or waits for Next.
-- **Music**: choose a music file and give each step a time cue in the song. Slides change exactly with the music.
+On the projector and on phones, the words change color as they are sung. Choose the music for the Group first, then open the **Timed lyrics** tab in the run script dialog.
 
-To mark cues quickly, click **Listen** (or press Space), and each time a slide should change press **M** or click **Mark cue**; the cue is recorded for the selected step and the next step is selected. Use **Listen from 1.5 s before this cue** to check each one, and **Sort by music cue** to put them in order. You can also set the volume and the fade-out time on stop.
+If you have a lyrics file with times, click **Import LRC file…**. If not, Koinonia can listen and work out the times:
 
-The audio is fully decoded and scheduled in advance, so slides follow the music accurately even when the computer is busy. **This machine's lead (ms)** sends slides slightly ahead of the cue to make up for the time the projector takes to show the picture; the value is saved on the computer, not in the session.
+1. Click **Time lyrics from the music…** and paste the words.
+2. Choose **Fast** or **Thorough**. Thorough takes three to four times as long and gives more exact times.
+3. Click **Time lyrics** and wait. The first time, the computer downloads about 330 MB and needs the Internet. After that it doesn't, because the listening happens on your own computer.
 
-## Timed lyrics {#loi-theo-nhac}
+Then play the song through once. A line marked **Doesn't match** usually means the recording has different words. Correct them and click **Re-time this line**. If one syllable changes color too early or too late, use **Adjust syllable timing**. If everything is off by the same amount, use **Shift the whole song**.
 
-The words on the slide change color as they are sung, on the projection screen and on phones.
+The listening was trained on Vietnamese. For songs in English or other languages, use an LRC file.
 
-![Song lyrics changing color with the music on the projection screen](/images/3.4/en/01-loi-theo-nhac.webp)
-
-Choose the Group's music first, then open the **Timed lyrics** tab in the script dialog. There are two ways to get the timing:
-
-- **Import LRC file…** if you already have the lyrics with time stamps.
-- **Time lyrics from the music…**: paste the lyrics, choose **Fast** or **Thorough** and click **Time lyrics**. Koinonia separates the vocals and listens to each syllable on your own computer. The first time needs the Internet to download about 330 MB, once only.
-
-Then listen and correct:
-
-- A line marked **Doesn't match** differs from the recording. Fix the words, then **Re-time this line**.
-- **Adjust syllable timing** when one syllable changes color too early or too late.
-- **Shift the whole song** when every line is off by the same amount.
-- **Set slide cues from lyrics** so the slides change at the right moment too.
-
-There are three layouts: **Two alternating lines**, **Whole section** and **Scrolling lines**. Color the text **Syllable by syllable** or by **Whole line**, and choose the **Sung text colour**. While presenting, the **Timed lyrics** button in Show control turns the coloring on and off.
-
-The listening model was trained on Vietnamese. For songs in other languages, importing an LRC file gives better results.
+The words can be shown as **Two alternating lines**, **Whole section** or **Scrolling lines**. You can color them **Syllable by syllable** or **Whole line**, and choose the **Sung text colour**. Show control has a button to turn the coloring off during the show.
 
 ### Instrumentals
 
-Click **Make instrumental** to remove the vocals and keep the backing for the congregation to sing along to; it takes a few minutes. Then choose **Instrumental** or **Original** under **Music played by the script**. Do this only with recordings your church may use.
+**Make instrumental** removes the voice and leaves the music for the congregation to sing with. It takes a few minutes. Afterwards, choose **Instrumental** or **Original** under **Music played by the script**.
 
-## Links on slides
+Only do this with recordings your church has the right to use.
 
-A text layer can have a **Link while presenting**: choose **Run group** and the target Group, and whether to **Return to this slide** afterwards or carry on. The typical use is a "Song list" slide where each title points to that song's Group. Click a title, the song's script runs through its choruses, then you are back at the list.
+## Click a title and the song starts {#links-on-slides}
 
-Who can click links is set under Script in Show control:
+You can make a "Song list" slide where clicking a title runs that song and then comes back to the list.
 
-- **Click on Output**: click right on the Main output, as in PowerPoint.
-- **Controller only**: only Show control can run links; clicking on the screen acts as Next, as usual.
+Select the text layer with the title, find **Link while presenting**, choose **Run group** and pick the song's Group. For what happens afterwards, choose **Return to this slide**.
 
-## Control while presenting
+At first, you can click right on the projection screen, as in PowerPoint. If you're worried about accidental clicks, change it to **Controller only** in the Scripts section of Show control.
 
-**Script** in the Sources column of Show control shows the current step `Step n/N`, the loop pass and the music timeline.
+## During the show {#control-while-presenting}
+
+Scripts are in the Sources column of Show control. Click a name to run it. While it runs you can see the current step and the time bar of the music.
 
 | Button | What it does |
 |---|---|
-| **Run** / **Pick a group with a script…** | Starts the script |
-| **Pause** / **Resume** | Pauses both the music and the slides |
-| **Exit loop** / **Exit now** | Leaves the loop the way you set, or at once |
-| **Back / Forward N s**, or click the bar | Seeks the music and the slides follow; the ← → keys seek 5 seconds |
-| **Follow music again** | Brings the slides back to the position of the music |
-| **Stop script** | Ends it |
+| **Pause**, **Resume** | Stops the music and the slides together, then carries on |
+| The time bar | Click to jump; the slides follow. The ← → keys jump 5 seconds |
+| **Exit loop** | Leaves the part that is repeating |
+| **Follow music again** | Puts the slide back where the music is, if someone pressed something |
+| **Stop script** | Stops it completely |
 
-Links on the live slide are also listed here so you can click them from Show control. The **Drift** line shows the actual delay between a music cue and the moment the slide is sent, so you can adjust the lead. **End show…** closes every output and stops the script.
+While a script runs, automation set on individual slides has no effect.
 
-Phones can watch a running script but cannot control it yet.
+If your projector shows the picture a little late, adjust **This machine's lead (ms)** in the run script dialog. The number is saved on this computer.
+
+Phones can watch a running script but can't control it yet.
 
 ## Moving to another computer
 
-Scripts are saved in the session and travel with `.kon`. To send a single song, export the Group as a `.kgroup` package and choose to embed the music file.
+Run scripts travel in the session's `.kon` file. To send one song only, export a [group package](/guide/groups#goi-nhom-kgroup) and tick the box that embeds the music.

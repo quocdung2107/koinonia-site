@@ -1,68 +1,65 @@
 ---
 title: Animated backgrounds
-description: Moving background scenes drawn by the GPU, Lottie animations, seasonal presets, step-by-step changes and JSON preset packs.
-sourceHash: "8618d87b0d"
+description: Put a moving background such as stars, candlelight or snow behind your slides, and keep it running smoothly.
+sourceHash: "0f2222c1be"
 ---
 
 # Animated backgrounds
 
-An animated background is a scene in continuous motion behind the text: a starfield, an aurora, candlelight, water, falling snow. It is drawn by the GPU in real time and is not a video, so it is light, never visibly loops and flows without a break between slides that share the same scene.
+Animated backgrounds are quiet moving scenes behind the text: stars, candlelight, water, snow. They are not videos, so there is no loop to notice, and they keep running without a jump when you change slides.
 
-## Opening the Animated background dialog
+## Adding one to a slide {#opening-the-animated-background-dialog}
 
-In Studio's **Slide** tab, the **Background** section has a **Customize animated background…** button. The dialog has two tabs:
+In Studio, select a slide, open the **Slide** tab on the right, find **Background** and click **Customize animated background…**.
 
-- **Scenes**: the scenes in use (up to three on top of each other, drawn from top to bottom) and the settings of the selected one.
-- **Presets**: built-in presets and the ones you saved.
+The quickest way is the **Presets** tab. Click one: Christmas, Easter, Pentecost, Spring, Autumn, Worship night, Prayer, Calm sea and others. The preview uses your own slide, so you can see at once whether the text is readable. If it gets lost in the background, the dialog says so and you can click **Add 40% dark overlay**.
 
-The preview uses the slide you are editing. If the text is hard to read on the background, the dialog shows the contrast ratio and suggests **Add 40% dark overlay**. **Apply to N selected slides** sets the same background on several slides.
+With several slides selected, use the **Apply to … selected slides** button to do them all.
 
-## Available scenes
+## Mixing your own {#available-scenes}
 
-| Category | Scenes |
+The **Scenes** tab lets you stack up to three scenes and set the color, speed and density of each. If you like a scene but want it a little different, click **Shuffle** a few times.
+
+| Kind | Scenes |
 |---|---|
-| Light | Light rays, Rays from background, Candlelight |
-| Space | Starfield, Nebula, Galaxy, Aurora |
-| Water | Water ripple, Water reflection, Raindrops on glass |
-| Weather and nature | Fog, Falling particles (snow, leaves, petals, rain, fireflies, light dust, confetti, bokeh, your own image), Wind sway |
-| Abstract | Moving gradient, Pin warp |
-| Animation | Lottie animation |
+| Light | Light rays, light rays from the background picture, candlelight |
+| Space | Starry sky, nebula, galaxy, aurora |
+| Water | Rippling water, reflections on water, raindrops on glass |
+| Nature | Fog, falling particles (snow, leaves, petals, rain, fireflies, confetti and more), wind sway |
+| Abstract | Moving gradient, pin warp |
+| Animation | Your own Lottie file |
 
-Each scene has its own settings (color, density, speed, brightness, angle and so on) and a blend mode. **Shuffle** creates another variation of the same scene.
+**Wind sway** and **Pin warp** move the background picture itself, like leaves in a light wind. Double-click the picture to place a pin. A fixed pin holds that spot still; a swaying pin moves the part of the picture around it.
 
-**Wind sway** and **Pin warp** make a background image move: double-click the image to add pins. Fixed pins hold part of the image still; swaying or bobbing pins pull the area around them.
+## Your own presets {#built-in-presets}
 
-**Lottie animation** accepts `.lottie` and `.lottie.json` files.
+When you've made something you like, click **Save as preset** and use it again next week.
 
-## Built-in presets
+### Sending presets to someone {#preset-packs}
 
-Christmas, Easter, Pentecost, Spring, Autumn, Worship night, Prayer, Galaxy, Aurora, Rain, Calm sea, Bokeh. When you have a scene you like, use **Save as preset**.
+**Export pack…** writes your presets to a small file, and the other person clicks **Import pack…**. Pictures and Lottie files from your computer are not in the pack, so send those separately. Presets belong to the computer and don't travel with a session.
 
-## Changing the background by step
+## Changing the background when you press Next {#changing-the-background-by-step}
 
-An animated background can change its settings when the operator presses Next. Choose a Build step in the dialog and adjust the settings; when that step is reached, the scene moves smoothly to the new values over the time you set. For example, the sky can brighten as the last Bible verse appears.
+The background can change with each press of Next, for example a sky that brightens as the last verse appears. In the animated background dialog, choose the step, then set the scene and how long the change takes. When you reach that step during the show, the background moves to the new setting.
 
-## Animated backgrounds in themes and layers
+## In themes and layers {#animated-backgrounds-in-themes-and-layers}
 
-A theme can carry an animated background too: slides with that theme get the scene automatically. An image layer can hold a scene of its own (**Layer scene**), which plays inside that layer's frame while presenting.
+Put an animated background in a [theme](/guide/design#chu-de) and every slide using that theme has it. A picture layer can also hold a scene of its own, which runs only inside that layer.
 
-## Preset packs
+## When the computer struggles {#hieu-nang}
 
-**Export pack…** saves presets to a JSON file (up to 1 MB) to send to others; **Import pack…** loads one you received. A pack contains settings only; Lottie animations and images referenced by a path on your computer are not included. Presets and packs are stored on the computer, not in the session file.
+Go to **Session settings → Default settings → Animated backgrounds** and look at **Quality on this computer**.
 
-## Performance
-
-**Session settings → Default settings → Animated backgrounds → Quality on this computer**:
-
-| Level | When to use it |
+| Level | Use it when |
 |---|---|
-| Auto | The default; lowers quality by itself when the computer is slow and raises it again when there is room |
-| High | A computer with a good graphics card |
-| Saver | Office computers and older machines |
-| Off | Shows a still frame only |
+| Auto | Start here. It lowers the quality when the computer is slow and raises it again later |
+| High | The computer has a good graphics card |
+| Saver | It's an office computer or an older one |
+| Off | You want a still background |
 
-**Show performance meter on Output** helps you test the real projector before the service; remember to turn it off when you present.
+To see what your computer can really handle, turn on **Show performance meter on Output** while you rehearse, and turn it off before the service.
 
-On phones, animated backgrounds show a still frame by default to save battery; viewers can turn on the animated background if they want.
+Phones show a still background to save battery. Anyone who wants the movement can turn on **Animated background** on their phone.
 
-Images and Lottie files in a scene are referenced by their path on the computer, so when you take a session to another computer, copy those files too.
+If a session uses your own picture or Lottie file in an animated background, copy that file along when you move to another computer.

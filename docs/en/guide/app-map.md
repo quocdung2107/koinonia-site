@@ -1,72 +1,61 @@
 ---
 title: Interface overview
-description: The tabs, windows and core ideas of Koinonia Bible 3.4.0.
-sourceHash: "969eb4c02b"
+description: The windows in Koinonia Bible 3.4.0, what the common words mean and where your data is kept.
+sourceHash: "4454b9323c"
 ---
 
 # Interface overview
 
-![Studio: the slide tree on the left, the canvas in the middle, the editing panel on the right](/images/3.4/en/03-soan.webp)
+![Studio: the slide list on the left, the slide being edited in the middle, the editing panel on the right](/images/3.4/en/03-soan.webp)
 
 ## The title bar
 
-| Part | What it does |
-|---|---|
-| **Bible · Studio · Design · Session library** | Switch areas; Ctrl+1 to Ctrl+4 |
-| Session name | Shows which session is open. Click it to open one of your five latest sessions or to close this one |
-| **Present** | Opens Show control. While you are presenting it reads **Live** |
-| ⚙ | **Settings** for this computer |
+The four tabs on the left are **Bible**, **Studio**, **Design** and **Session library**. On the right are three things you'll use often:
 
-Closing the main window quits the app: Koinonia finishes saving every change, then closes the outputs and Show control.
+- The **session name** tells you which service you are working on. Click it to open one of your five most recent sessions, or to **Close session**.
+- **Present** opens the Show control window. While you are presenting, the button reads **Live**. F5 opens the window too.
+- **⚙** opens **Settings** for this computer.
+
+Closing the main window quits Koinonia. It saves first, but the projection screens go off with it, so don't close it during a service.
 
 ## Windows while presenting
 
-| Window | Who uses it | Opened with |
-|---|---|---|
-| **Show control** | The operator | The **Present** button |
-| **Output** | The congregation | **Start show** in Show control |
-| **Phone** | Pastor, band, viewers | The QR code in the **Remote Control** panel |
+The **Show control window** belongs to the operator. It has the slide on screen, the next slide and every button you need.
 
-Outputs have no title bar, so the congregation sees only the content.
+An **Output** is what the congregation sees. Each projector or TV has one, with no buttons on it.
 
-## Terms
+**Phones** open a web page on the church's Wi-Fi. Scan the QR code in the **Remote Control** panel to get there. See [Phones](/guide/remote).
 
-**Session.** One whole service: slides, Groups, outputs, Screen Flow, overlays and phone roles. The app always has a session open. Export it as a `.kon` file to send it to someone.
+## Words you'll meet {#terms}
 
-**Slide.** One page on screen, made of a background and **layers** (text, images, video, shapes). Slides generated from content remember their source, so you can regenerate them after editing it.
+A **session** is one whole service: its slides, outputs, overlays and settings. One session is always open. To send it to someone, export it as a `.kon` file.
 
-**Group.** A named set of slides, such as "Opening songs" or "Sermon". Groups are for arranging, locking, saving, packaging and attaching run scripts.
+A **Group** is a named stack of slides, such as "Opening songs" or "Sermon". You can move, hide or save the whole stack at once.
 
-**Flat list.** The true order that Next and Previous follow on the Main output. Hidden slides, and slides locked to another output, are not in it.
+A **layer** is one thing on a slide: a block of text, a picture, a video or a shape.
 
-**Output.** One picture going to one display. Exactly one is the **Main** output; the others are secondary.
+The **Flat list** is the real order when you press Next. Hidden slides, and slides kept for another screen, are not in it.
 
-**Screen Flow.** Rules for secondary outputs: when Main is on slide X, a secondary output mirrors it, holds, goes blank or shows a different slide.
+The **Main output** leads, and each session has exactly one. The other outputs are secondary and normally follow it.
 
-**Overlay.** Content that sits on top of the slides and does not change with them: logo, ticker, clock, speaker name, camera.
+**Screen Flow** tells a secondary output what to show when the Main output reaches a given slide.
 
-**Layout, theme, design set.** A layout decides positions and text sizes; a theme decides colors, fonts and background. A design set combines one layout for each kind of page with one theme.
+An **overlay** sits on top of the slides and stays there as they change. Logos, scrolling text, countdowns, speaker names and camera pictures are overlays.
 
-**Live copy.** While you are presenting, the screens read a copy of the slides. Studio is then a draft; changes reach the screens only when you click **Sync**.
+A **layout** decides where the text goes and how big it is. A **theme** decides colors, fonts and background. A **design set** pairs the two for covers, lyrics, Bible verses and ending pages.
+
+**Sync** sends your changes to the screen. While you are presenting, edits in Studio stay out of sight until you press it.
 
 ## Where your data is
 
-| Data | Stored in | If you delete a session |
-|---|---|---|
-| Bibles, notes, highlights, notebooks | The app's data folder | Not affected |
-| Song Collection, Saved slides, Music Library, Templates, design sets | The app's data folder | Not affected |
-| Slides, Groups, outputs, Screen Flow, overlays, roles, sections | The session | Deleted |
-| Per-computer settings (animated background quality, music lead, appearance) | This computer | Do not travel with the session |
+Notes, highlights, notebooks, the song Collection, Saved slides, the Music Library, Templates and your own designs belong to the computer. Deleting a session doesn't touch them.
 
-## A typical workflow
+Slides, Groups, outputs, Screen Flow, overlays, phone roles and sections belong to the session. Delete the session and they are gone.
 
-```
-Bible ── select verses, take notes ──► Study notebook
-                                            │ Create slides
-                                            ▼
-Session library ── songs, Templates ──►  Studio  ◄── Design
-                                            │
-                          Show control ─────┼───── Phones
-                                            ▼
-                                         Outputs
-```
+A few settings stay with the computer and don't travel with a session: animated background quality, the music lead time, and the light or dark appearance.
+
+## A typical week {#a-typical-workflow}
+
+The preacher picks Bible verses, writes the sermon in a notebook and generates slides from it. Whoever prepares the slides adds songs from the Collection, chooses a design set and puts the Groups in order. On Sunday the operator opens Show control and presses Next.
+
+If all three are you, the order is the same. The [Service checklist](/guide/service-checklist) has each step, ready to print.

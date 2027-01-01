@@ -1,27 +1,31 @@
 ---
 title: Notes & Topics
-description: Notes on verses, tags, and the Topics page that gathers notes and notebooks on the same subject.
-sourceHash: "187416f616"
+description: Write notes on Bible verses, group them by topic and find them again when you prepare a lesson.
+sourceHash: "9544f15faf"
 ---
 
 # Notes & Topics
 
-Notes are your personal notebook, attached to individual Bible verses. They belong to you and not to any session, so closing or deleting a session does not affect them.
+While you read the Bible in Koinonia, you can write notes on any verse. They are your own and stay on this computer, whichever sessions you delete.
 
-## Adding a note
+## Writing a note {#adding-a-note}
 
-Select verses in the reading pane and open the **Notes** tab. Each selected verse has its own editor. Type your note, add tags if you need them and click **Save**. The save status appears next to the button; if saving fails, your text stays in the editor so you can try again.
+1. In the Bible tab, click the verse to select it.
+2. Open the **Notes** tab on the right and type in the box for that verse.
+3. Click **Save**.
 
-A verse can have several notes. Each note is a card with **Edit** and **Delete** buttons; deleting always asks for confirmation. Verses with notes are marked in the reading pane.
+Verses with notes are marked in the reading pane. A verse can have several notes, and each has its own **Edit** and **Delete** buttons.
 
 ## Tags
 
-Type a tag name in the *Add a tag...* box to create one, or click a suggested tag below it to reuse an existing one. Tags are not case-sensitive, and a note can have several. If you rename a tag to the name of another tag, the two are merged.
+Type a name in the tag box, such as "faith" or "March sermons", or click one of the suggestions. A note can have more than one tag. Capital and small letters count as the same tag.
 
-Notes and study notebooks share the same set of tags.
+The [Study notebook](/guide/notebook) uses the same tags.
 
-## The Topics page
+## Seeing notes by topic {#the-topics-page}
 
-Each tag is a **Topic**. The **Topics** tab lists the topics found in the chapter you are reading; **Open full Topics page** shows every topic, and inside each one the notes and notebooks tagged with it. Here you can rename a topic, change its color, or look through **Untagged notes** to add tags.
+Each tag has its own page under **Topics**, with every note and notebook that carries it. You read and write through the week, and when it's time to prepare the lesson you open the topic and the verses are there.
 
-A good way to use it: take notes freely during the week and tag them, then open the Topics page when you prepare the lesson to gather the verses you have been reflecting on and bring them into a study notebook.
+The **Topics** tab shows the topics in the chapter you're reading. Click **Open full Topics page** to see all of them, rename them or change their color. If you give a topic the name of another one, the two are merged.
+
+Notes without a tag are under **Untagged notes**.

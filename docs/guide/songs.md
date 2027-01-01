@@ -1,27 +1,31 @@
 ---
 title: Bài hát
-description: Bộ sưu tập bài hát, trang hợp âm, dùng chung bài giữa các máy và Bài hát chia sẻ.
+description: Nhập bài hát vào Bộ sưu tập, đưa lên slide, in trang hợp âm, dùng chung giữa hai máy và chia sẻ cho hội thánh khác.
 ---
 
 # Bài hát
 
-Lời bài hát nằm trong **Bộ sưu tập** ở tab **Thư viện Phiên**, tách khỏi từng buổi nhóm. Nhập một lần, tuần nào cũng lấy ra dùng.
+Bài hát của hội thánh nằm trong **Bộ sưu tập**, ở tab **Thư viện Phiên**. Bạn nhập một lần, tuần nào hát lại thì lấy ra, khỏi gõ.
 
-![Bộ sưu tập: danh sách bài bên trái, lời và thứ tự hát bên phải](/images/3.4/vi/08-bo-suu-tap.webp)
+![Bộ sưu tập: danh sách bài hát với tác giả, giọng và các nút ở mỗi dòng](/images/3.4/vi/08-bo-suu-tap.webp)
 
 ## Thêm bài
 
-- **Bài mới**: gõ hoặc dán lời. Ghi nhãn đoạn trong ngoặc vuông như `[Điệp khúc]`.
-- **Nhập tệp…**: đọc ChordPro, OpenLyrics và tệp bài hát Koinonia, chọn nhiều tệp một lúc được.
-- Từ [Nhập hàng loạt](/guide/content#nhap-hang-loat): dán lời để tạo slide rồi lưu bài vào Bộ sưu tập.
+**Gõ hoặc dán lời.** Bấm **Bài mới**, dán lời vào. Đầu mỗi đoạn ghi `Phiên khúc 1:` hay `Điệp khúc:` để Koinonia biết đoạn nào là đoạn nào. Có hợp âm thì viết trong ngoặc vuông ngay trước chữ, như `[G]Chúa là [D]nguồn`.
 
-Mỗi bài giữ tác giả, giọng, hợp âm, **Thứ tự hát** và các bản dịch lời. Tìm theo tên hoặc theo một câu trong bài, gõ không dấu cũng được.
+**Nhập tệp.** Bấm **Nhập tệp…** nếu bạn đã có bài ở dạng ChordPro, OpenLyrics, tệp chữ `.txt` hoặc tệp bài hát Koinonia. Chọn nhiều tệp một lúc được.
 
-Xoá bài là chuyển vào **Thùng rác** trong 30 ngày, trong thời gian đó bấm **Khôi phục** để lấy lại.
+**Lưu từ bài vừa làm slide.** Dán lời ở [Nhập hàng loạt](/guide/content#nhap-hang-loat), rồi bấm **Lưu vào Bộ sưu tập**.
+
+Mỗi bài giữ được tác giả, giọng, hợp âm, thứ tự hát và lời dịch sang tiếng khác. Lúc tìm, bạn gõ tên bài hoặc một câu còn nhớ, không dấu cũng ra.
+
+Bài đã xoá nằm trong **Thùng rác** 30 ngày. Trong thời gian đó bấm **Khôi phục** là có lại.
 
 ## Đưa bài vào Phiên
 
-Mở **+ Thêm nội dung → Nhập hàng loạt → Bài hát**, tìm bài trong Bộ sưu tập, chỉnh thứ tự hát rồi bấm **Tạo Slide**. Sửa lời sau đó thì dùng **Sửa lời & sinh lại** trên Nhóm.
+Ở tab Soạn, mở **+ Thêm nội dung → Nhập hàng loạt**, chọn kiểu **Bài hát** rồi tìm bài. Xem lại thứ tự hát, bấm **Tạo Slide**.
+
+Sau này cần sửa lời thì chọn Nhóm của bài trên danh sách slide và dùng **Sửa lời & sinh lại**. Koinonia thay slide cũ ngay tại chỗ.
 
 ## Trang hợp âm
 
@@ -29,30 +33,36 @@ Bấm **Trang hợp âm** ở một bài để xem lời kèm hợp âm.
 
 ![Trang hợp âm với ô dịch giọng và capo](/images/3.4/vi/07-hop-am.webp)
 
-**Dịch giọng** và **Capo** đổi hợp âm ngay trên trang. Xuất ra HTML để in, hoặc ChordPro để dùng ở phần mềm khác. Ban nhạc xem trang này trên điện thoại, tự cuộn theo đoạn đang hát; xem [Điện thoại](/guide/remote#ban-nhac-va-san-khau).
+Đổi **Dịch giọng** hoặc **Capo**, hợp âm trên trang đổi theo. Muốn in thì bấm **Xuất trang hợp âm (HTML)** rồi in từ trình duyệt. Ban nhạc không cần giấy cũng được, vì [điện thoại](/guide/remote#ban-nhac-va-san-khau) mở được trang này và tự chạy tới đoạn đang hát.
 
-## Dùng chung giữa các máy {#dung-chung-giua-cac-may}
+## Dùng chung giữa hai máy {#dung-chung-giua-cac-may}
 
-Hai máy đã ghép thì bài thêm, sửa, xoá ở máy này tự sang máy kia. Phần này có ở chế độ **Đầy đủ**.
+Nếu nhà thờ có một máy và người chuẩn bị slide có một máy ở nhà, hãy ghép hai máy lại. Bài thêm hay sửa ở máy này sẽ tự sang máy kia. Phần này cần chế độ **Đầy đủ**.
 
-1. Nối hai máy vào cùng mạng Wi-Fi hoặc mạng dây.
-2. Ở máy thứ nhất: **Bộ sưu tập → Ghép máy… → Hiện mã ở máy này**.
-3. Ở máy thứ hai: mở cùng hộp đó, chọn **Nhập mã của máy kia**, gõ mã 6 số rồi bấm **Ghép**.
+1. Cho hai máy vào cùng một mạng Wi-Fi.
+2. Ở máy thứ nhất, mở **Bộ sưu tập**, bấm **Ghép máy…** rồi **Hiện mã ở máy này**.
+3. Ở máy thứ hai, cũng mở **Ghép máy…**, bấm **Nhập mã của máy kia**, gõ sáu số rồi bấm **Ghép**.
 
-Windows hỏi về tường lửa thì cho phép ở mạng riêng. Nếu cùng một bài bị sửa ở cả hai máy, Koinonia giữ cả hai bản và để bạn chọn.
+Windows có hỏi về tường lửa thì cho phép ở mạng riêng. Hai máy phải chạy cùng một phiên bản Koinonia.
 
-**Hai máy không chung mạng.** Ghép và đồng bộ một lần trong cùng mạng, rồi bật **Đồng bộ qua Internet khi hai máy không chung mạng** ở cả hai máy. Hai máy nối thẳng với nhau nên đều phải đang mở Koinonia. Một số mạng chặn kiểu nối này; khi đó dùng **Lưu Gói bài hát…**, chuyển tệp sang máy kia rồi **Nhập Gói bài hát…**. Nhập lại không sinh bài trùng.
+Nếu cùng một bài mà cả hai máy đều sửa trước khi kịp trao đổi, Koinonia giữ cả hai bản và hỏi bạn chọn bản nào.
 
-Máy đã ghép cũng nhận được cả Phiên bạn gửi sang.
+**Hai máy ở hai nơi khác nhau.** Lần đầu vẫn phải ghép và đồng bộ trong cùng một mạng. Sau đó bật **Đồng bộ qua Internet khi hai máy không chung mạng** ở cả hai máy. Hai máy nói chuyện thẳng với nhau, nên phải cùng mở Koinonia một lúc.
+
+Có những mạng không cho nối kiểu này. Khi đó bấm **Lưu Gói bài hát…**, gửi tệp qua Zalo hoặc USB, rồi ở máy kia bấm **Nhập Gói bài hát…**. Nhập lại nhiều lần cũng không bị trùng bài.
+
+Hai máy đã ghép còn gửi được cả [Phiên](/guide/projects#xuat-va-nhap-kon) cho nhau.
 
 ## Bài hát chia sẻ
 
-Mục **Bài hát chia sẻ** có các bài hội thánh khác đã công khai. Xem và **Lấy về** không cần tài khoản, chỉ cần Internet. Danh sách này cũng có ở trang [Cộng đồng](/community).
+Đây là những bài các hội thánh khác đã chia sẻ. Tìm bài bạn cần rồi bấm **Lấy về**, bài vào Bộ sưu tập của bạn và bạn sửa tuỳ ý. Cần có Internet, không cần tài khoản. Mục này chỉ hiện ở chế độ **Đầy đủ**. Danh sách bài cũng có trên trang [Cộng đồng](/community).
 
-Để công khai bài của hội thánh:
+Muốn chia sẻ bài của hội thánh mình:
 
-1. Bấm **Công khai…** ở bài trong Bộ sưu tập.
-2. Lần đầu, đăng nhập bằng Google và đăng ký tên hội thánh, tỉnh thành. Hội thánh được duyệt một lần.
-3. Điền tác giả và nguồn, xem trước phần mọi người sẽ thấy, xác nhận hội thánh có quyền chia sẻ, rồi bấm **Công khai**.
+1. Ở bài đó trong Bộ sưu tập, bấm **Công khai…**.
+2. Lần đầu, đăng nhập bằng Google và đăng ký tên hội thánh, tỉnh thành. Hội thánh được duyệt một lần, từ đó tự chia sẻ.
+3. Điền tác giả và nguồn, xem lại phần mọi người sẽ thấy, đánh dấu xác nhận hội thánh có quyền chia sẻ bài này, rồi bấm **Công khai**.
 
-Ghi chú, thẻ và cách trình chiếu không được gửi đi. Sửa bài sau đó thì bấm **Cập nhật bản công khai…**; muốn thôi thì bấm **Gỡ công khai**. Gặp bài sai tác giả hoặc không phù hợp, bấm **Báo**. Xem [quy định khi chia sẻ bài hát](/terms#quy-dinh-noi-dung).
+Ghi chú, thẻ và cách trình chiếu của bạn không bị gửi đi. Sửa bài xong thì bấm **Cập nhật bản công khai…** để người khác cũng có bản mới. Không muốn chia sẻ nữa thì bấm **Gỡ công khai**, nhưng bản người khác đã lấy về vẫn còn ở máy họ.
+
+Thấy bài ghi sai tác giả hoặc không phù hợp, bấm **Báo**. Bài nào được chia sẻ, bài nào không, xem ở [quy định khi chia sẻ bài hát](/terms#quy-dinh-noi-dung).

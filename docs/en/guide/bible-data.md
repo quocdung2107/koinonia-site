@@ -1,50 +1,49 @@
 ---
 title: Bible translations
-description: Bundled translations, importing from XML, checking for missing, duplicated and misplaced verses, and deleting a translation.
-sourceHash: "1f2020e5fb"
+description: The two translations included, how to add another and how to use the verse numbers of a printed Bible.
+sourceHash: "b0ca83420f"
 ---
 
 # Bible translations
 
-Manage translations in ⚙ **Settings → Bible**.
+Koinonia comes with two translations that work without the Internet: the **Vietnamese Bible of 1925** (code VIET1925) and the **King James Version of 1769** (code KJV1769).
 
-## Bundled translations
+Add, check or delete translations in ⚙ **Settings → Bible**.
 
-| Code | Name | Language |
-|---|---|---|
-| VIET1925 | Kinh Thánh Tiếng Việt 1925 (Vietnamese Bible 1925) | Vietnamese |
-| KJV1769 | King James Version (1769) | English |
+## Adding a translation {#importing-a-translation}
 
-Both were fully re-checked before packaging, with 31,102 verses each. When an app update carries newer bundled data, the first launch replaces the older copy on your computer. Translations you imported, notes and highlighted verses are not touched.
+You need the translation as an XML file, and the right to use it in your church.
 
-Ready-made packs in more languages are listed under [Bibles by language](/products/bibles).
+1. Click **Import translation…**, choose the file and fill in the code, name and language.
+2. Read the report. Koinonia compares the file with a reference text in the same language and points out missing verses, repeated verses and verses under the wrong number. That last fault is fairly common in files from the Internet, so read the report before you agree to import.
+3. Go back to the Bible tab. If the new translation isn't there, close Koinonia and open it again.
 
-## Importing a translation
+The app has reference texts for Vietnamese and English. For other languages it only checks that the books, chapters and verses are all there, unless you give it an installed translation to compare with.
 
-Click **Import translation…** and go through three steps.
+Importing again with the same code replaces the earlier copy.
 
-**1. Choose file.** The XML file has the structure `<bible><testament><book number><chapter number><verse number>`, with one translation per file. Book names come from an installed translation in the same language, or from a separate JSON file. Fill in the **Translation code**, **Translation name**, language and description.
+Ready-made packs for other languages are listed on the [Bibles by language](/products/bibles) page.
 
-**2. Check and confirm.** Before writing anything, Koinonia compares the file with its built-in reference in the same language (VIE1925 for Vietnamese, KJV for English). For other languages only the structure is checked, or you can choose an installed translation to compare with. The report points out:
+::: details What the XML file must look like
+`<bible><testament><book number><chapter number><verse number>`, one translation per file. Book names come from an installed translation in the same language or from a separate JSON file.
+:::
 
-- missing and duplicated verses,
-- chapters and books whose structure does not match,
-- **misplaced verses**: the text of one verse sitting at another verse's address, a common fault in XML files that circulate online.
+## Verse numbers as in print {#so-cau-nhu-sach-in}
 
-If there are warnings, you must tick a confirmation before you can import. The best approach is to fix the file using the report and import it again.
+Printed copies of the 1925 Vietnamese Bible number the verses differently from the King James Version in a few chapters. In Koinonia, the 1925 Bible normally follows the King James numbers so the two can be compared.
 
-**3. Done.** The translation is available in the Bible tab right away. If Show control is open, close and reopen it to see the new one there.
+If your church reads from the printed book, go to **Verse numbers of the 1925 Bible**, switch to the printed edition and choose its file. That file doesn't come with the app. Notes, highlights and verses in notebooks move to the new numbers by themselves, but references you typed by hand are yours to correct.
 
-Importing again with the same code overwrites the earlier copy.
-
-## Verse numbers of the printed 1925 Bible
-
-Some printed copies of the Vietnamese 1925 Bible number verses differently from the King James Version in a few chapters. If your church reads from a printed copy, the Bible settings can switch VIET1925 to the printed numbering using the paper edition file. Highlights, notes and notebook verses move with it; references you typed by hand do not. While the printed numbering is on, VIET1925 cannot be compared side by side with other translations. You can switch back at any time.
+While the printed edition is on, you can't read the 1925 Bible side by side with another translation or give it to a single output as its own translation. You can switch back at any time.
 
 ## Checking an installed translation
 
-**Check an installed translation** runs the same checks on a translation already on your computer, against the reference or another translation in the same language.
+If you suspect a translation has wrong verses, click **Check an installed translation**. The app runs the same comparison again.
 
 ## Deleting a translation
 
-To delete a translation you type its code to confirm. Deletion is permanent and includes that translation's search data. Slides already generated from it keep their text.
+You have to type the translation's code before it is deleted, because it can't be brought back. Slides made from it keep their text.
+
+## When Koinonia is updated {#bundled-translations}
+
+An update may bring corrected Bible text. The first time you open the new version, the two included translations are replaced. Your notes, highlights and the translations you added are kept.

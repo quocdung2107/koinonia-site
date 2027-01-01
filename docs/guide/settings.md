@@ -1,82 +1,80 @@
 ---
 title: Cài đặt
-description: Cài đặt của máy, Cài đặt Phiên, chế độ Cơ bản và Đầy đủ, ngôn ngữ, Kết nối (API) và phím tắt.
+description: Đổi ngôn ngữ, bật chế độ Đầy đủ, thêm gói ngôn ngữ, nối thiết bị khác để chuyển slide và bảng phím tắt.
 ---
 
 # Cài đặt
 
-Có hai chỗ:
-
-- ⚙ trên thanh tiêu đề mở **Cài đặt** của máy này, dùng chung cho mọi Phiên.
-- **Cài đặt Phiên** ở tab Soạn chỉ áp cho Phiên đang mở.
+Nút ⚙ ở thanh trên cùng mở cài đặt của máy này. Nút **Cài đặt Phiên** ở tab Soạn chỉ đổi Phiên đang mở.
 
 ## Cài đặt của máy
 
-| Mục | Nội dung |
-|---|---|
-| **Chung** | Ngôn ngữ, gói ngôn ngữ, giao diện sáng hoặc tối, chế độ **Cơ bản** hoặc **Đầy đủ** |
-| **Kinh Thánh** | Nạp, kiểm tra, xoá bản dịch, xem [Bản dịch Kinh Thánh](/guide/bible-data) |
-| **Tài khoản** | Đăng nhập Google và hội thánh, chỉ cần khi [công khai bài hát](/guide/songs#bai-hat-chia-se) |
-| **Kết nối (API)** | Cho thiết bị, phần mềm khác chuyển slide (chế độ Đầy đủ) |
-| **Giới thiệu** | Phiên bản, liên hệ, giấy phép phông chữ, **Xuất báo cáo lỗi…** |
+- **Chung:** ngôn ngữ, giao diện sáng hoặc tối, chế độ **Cơ bản** hay **Đầy đủ**.
+- **Kinh Thánh:** thêm, kiểm tra và xoá [bản dịch](/guide/bible-data).
+- **Tài khoản:** chỉ cần khi hội thánh muốn [chia sẻ bài hát](/guide/songs#bai-hat-chia-se).
+- **Kết nối (API):** cho thiết bị khác chuyển slide, xem [bên dưới](#ket-noi-api).
+- **Giới thiệu:** số phiên bản, cách liên hệ và nút **Xuất báo cáo lỗi…**.
+
+Hướng dẫn nói tới một nút mà bạn tìm không ra thì gần như chắc là máy đang ở chế độ **Cơ bản**. Đổi sang **Đầy đủ** ở mục **Chung**.
 
 ## Cài đặt Phiên
 
-**Màn hình chiếu** và **Luồng màn hình**: xem [Màn hình chiếu & Luồng màn hình](/guide/outputs).
+**Màn hình chiếu** và **Luồng màn hình** có [trang riêng](/guide/outputs). Còn lại nằm ở **Cài đặt mặc định**:
 
-**Cài đặt mặc định:**
-
-| Mục | Ý nghĩa |
+| Mục | Đổi gì |
 |---|---|
-| **Khuôn Phiên** | Áp thiết lập của một Khuôn vào Phiên đang mở |
-| **Chủ đề mặc định** | Chủ đề cho slide mới sinh |
-| **Bố cục mặc định theo loại trang** | Bộ thiết kế và bố cục cho từng loại nội dung |
-| **Chuyển slide của Phiên** | Chuyển cảnh cho mọi slide chưa tự chọn; mặc định là **Chuyển ngay** |
-| **Đồng hồ của Phiên** | Đồng hồ dùng ở cửa sổ Điều khiển, lớp phủ và hành động tự động |
-| **Kiểm tra tràn chữ** | Theo máy. Tắt (mặc định): chỉ đo lúc sinh slide và khi bấm Kiểm tra toàn bộ |
-| **Nền động** | Theo máy. Chất lượng (Tự động, Cao, Tiết kiệm, Tắt) và bảng đo hiệu năng |
+| **Khuôn Phiên** | Lấy thiết lập của một Khuôn cho Phiên đang mở |
+| **Chủ đề mặc định** | Chủ đề của slide tạo từ nay về sau |
+| **Bố cục mặc định theo loại trang** | Bộ thiết kế cho bài hát, Kinh Thánh, bài giảng, văn bản |
+| **Chuyển slide của Phiên** | Cách slide này sang slide kia. Ban đầu là **Chuyển ngay** |
+| **Đồng hồ của Phiên** | Đồng hồ đếm ngược dùng khi chiếu |
+| **Kiểm tra tràn chữ** | Có báo tràn chữ ngay lúc sửa hay không. Lưu theo máy |
+| **Nền động** | [Chất lượng nền động](/guide/backgrounds#hieu-nang). Lưu theo máy |
 
 ## Ngôn ngữ và gói ngôn ngữ
 
-Giao diện có sẵn tiếng Việt và tiếng Anh. Thêm ngôn ngữ khác bằng gói ngôn ngữ:
+Koinonia có sẵn tiếng Việt và tiếng Anh. Muốn giao diện bằng tiếng khác, bạn tự làm một gói ngôn ngữ:
 
-1. **Xuất mẫu dịch (EN)** để lấy file JSON tiếng Anh.
-2. Điền mã, tên ngôn ngữ trong phần `manifest`, dịch phần giá trị, giữ nguyên khoá.
-3. **+ Nhập Language Pack…** và chọn file đã dịch.
+1. Ở **Cài đặt → Chung**, bấm **Xuất mẫu dịch (EN)**. Bạn có một tệp JSON chứa mọi dòng chữ của ứng dụng bằng tiếng Anh.
+2. Điền mã và tên ngôn ngữ ở phần `manifest`, rồi dịch phần chữ bên phải dấu hai chấm. Phần bên trái giữ nguyên. Đưa tệp này cho một công cụ AI dịch cũng được, sau đó nhờ người biết tiếng đó đọc lại.
+3. Bấm **+ Nhập Language Pack…** và chọn tệp đã dịch.
 
-Gói ngôn ngữ áp cho cả trang trên điện thoại. Ngôn ngữ viết từ phải sang trái tự đổi chiều giao diện.
+Trang trên điện thoại cũng dùng gói này. Với những tiếng viết từ phải sang trái, giao diện tự đổi chiều.
+
+Gói ngôn ngữ chỉ dịch nút bấm và lời hướng dẫn trong ứng dụng. Kinh Thánh vẫn lấy từ [bản dịch](/guide/bible-data) bạn cài.
 
 ## Kết nối (API) {#ket-noi-api}
 
-Phần này để một thiết bị hoặc phần mềm khác, ví dụ bàn phím điều khiển hay kịch bản riêng, chuyển slide trên Màn hình chính. Mặc định tắt.
+Phần này dành cho người biết chút kỹ thuật, muốn chuyển slide từ một bàn phím điều khiển hay phần mềm khác. Nó chỉ có ở chế độ **Đầy đủ** và ban đầu đang tắt.
 
 1. Bấm **Bật kết nối**.
 2. Thiết bị nằm ở máy khác thì bật thêm **Cho máy khác trong mạng điều khiển**.
-3. Chép **Địa chỉ** và **Khoá** sang thiết bị. Mọi yêu cầu cần tiêu đề `Authorization: Bearer <khoá>`.
+3. Chép **Địa chỉ** và **Khoá** sang thiết bị đó.
+
+Mỗi yêu cầu gửi kèm tiêu đề `Authorization: Bearer <khoá>`:
 
 | Yêu cầu | Tác dụng |
 |---|---|
-| `GET /api/v1/state` | Trạng thái: đang chiếu hay không, slide hiện tại, slide kế |
+| `GET /api/v1/state` | Đang chiếu hay không, slide hiện tại, slide kế |
 | `GET /api/v1/slides` | Danh sách slide của Màn hình chính |
 | `POST /api/v1/next`, `/prev` | Tiếp, Trước |
-| `POST /api/v1/blank` với `{"on": true}` | Ẩn hình; `false` để hiện lại |
+| `POST /api/v1/blank` với `{"on": true}` | Ẩn hình. `false` để hiện lại |
 | `POST /api/v1/goto` với `{"index": 5}` | Tới slide thứ 5 |
 
-Kết nối này không bắt đầu, kết thúc chiếu và không sửa nội dung. Ai có khoá đều chuyển được slide, nên đừng đưa khoá lên chỗ công khai.
+Mỗi giây nhận tối đa 20 lệnh. Qua đường này không bắt đầu hay kết thúc chiếu được, cũng không sửa được slide.
+
+Ai có khoá đều chuyển được slide, và lệnh đi trong mạng không được mã hoá. Chỉ bật cho máy khác khi đang ở mạng riêng của hội thánh.
 
 ## Phím tắt
 
-Bấm **?** ở tab Soạn, hoặc F1 trong cửa sổ Điều khiển, để xem bảng đầy đủ.
+Bấm **?** ở tab Soạn để xem đầy đủ. Cửa sổ Điều khiển có [bảng phím riêng](/guide/controller#phim-tat).
 
-| Phím | Ở đâu | Tác dụng |
-|---|---|---|
-| Ctrl+1 tới Ctrl+4 | Cửa sổ chính | Chuyển tab |
-| Ctrl+Z / Ctrl+Shift+Z | Soạn | Hoàn tác / Làm lại |
-| Ctrl+Enter | Soạn | Chiếu slide đang chọn |
-| Ctrl+X, C, V | Cây slide, canvas | Cắt, chép, dán slide, Nhóm hoặc lớp |
-| Ctrl + cuộn, Ctrl + 0 | Canvas | Thu phóng, vừa khung |
-| V / H / giữ Space | Canvas | Công cụ Chọn / Tay / Tay tạm thời |
-| Shift khi kéo | Canvas | Giữ tỉ lệ khi đổi cỡ, xoay theo bước 15° |
-| Alt khi kéo | Canvas | Tắt đường gióng |
-
-Phím của cửa sổ Điều khiển nằm ở [trang riêng](/guide/controller#phim-tat).
+| Phím | Tác dụng |
+|---|---|
+| Ctrl+1 tới Ctrl+4 | Chuyển giữa bốn tab chính |
+| F5 | Mở hoặc đóng cửa sổ Điều khiển |
+| Ctrl+Enter | Chiếu slide đang chọn |
+| Ctrl+Z, Ctrl+Shift+Z | Hoàn tác, làm lại |
+| Ctrl+X, Ctrl+C, Ctrl+V | Cắt, chép, dán slide, Nhóm hoặc lớp |
+| Ctrl+con lăn, Ctrl+0 | Phóng to thu nhỏ, về vừa khung |
+| V, H | Công cụ Chọn, công cụ Tay |

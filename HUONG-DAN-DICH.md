@@ -5,7 +5,7 @@ Tiếng Việt là bản gốc, nằm thẳng trong `docs/` và giữ nguyên m�
 | Thứ cần dịch | Nằm ở |
 |---|---|
 | Nội dung từng trang | `docs/<ngôn ngữ>/**/*.md` |
-| Menu, thanh bên, trang chủ, nút, trang Sản phẩm | `docs/.vitepress/i18n/<ngôn ngữ>.ts` |
+| Menu, thanh bên, trang chủ, nút, trang Sản phẩm, trang Cộng đồng | `docs/.vitepress/i18n/<ngôn ngữ>.ts` |
 | Danh sách ngôn ngữ | `docs/.vitepress/i18n/index.ts` |
 | Câu Kinh Thánh và lời chào trên các màn hình ở trang chủ | `docs/.vitepress/data/home.ts` |
 | Video hướng dẫn của từng ngôn ngữ | `docs/.vitepress/data/videos.json`, xem `tools/videos/README.md` |

@@ -1,71 +1,60 @@
 ---
 title: Tổng quan giao diện
-description: Các tab, cửa sổ và khái niệm cốt lõi của Koinonia Bible 3.4.0.
+description: Koinonia Bible 3.4.0 có những cửa sổ nào, các từ hay gặp nghĩa là gì và dữ liệu nằm ở đâu.
 ---
 
 # Tổng quan giao diện
 
-![Tab Soạn: cây slide bên trái, canvas ở giữa, bảng chỉnh sửa bên phải](/images/3.4/vi/03-soan.webp)
+![Tab Soạn: danh sách slide bên trái, slide đang sửa ở giữa, bảng chỉnh sửa bên phải](/images/3.4/vi/03-soan.webp)
 
-## Thanh tiêu đề
+## Thanh trên cùng {#thanh-tieu-đe}
 
-| Phần | Tác dụng |
-|---|---|
-| **Kinh Thánh · Soạn · Thiết kế · Thư viện Phiên** | Chuyển khu vực, phím Ctrl+1 tới Ctrl+4 |
-| Tên Phiên | Cho biết Phiên đang mở. Bấm để mở năm Phiên gần nhất hoặc **Đóng Phiên** |
-| **Trình chiếu** | Mở cửa sổ Điều khiển. Khi đang chiếu, nút đổi thành **Đang chiếu** |
-| ⚙ | **Cài đặt** của máy |
+Bên trái là bốn tab **Kinh Thánh**, **Soạn**, **Thiết kế** và **Thư viện Phiên**. Bên phải có ba thứ bạn sẽ dùng thường:
 
-Đóng cửa sổ chính là thoát hẳn ứng dụng: Koinonia lưu xong mọi thay đổi, rồi tắt các màn hình chiếu và cửa sổ Điều khiển.
+- **Tên Phiên** cho biết bạn đang làm trên buổi nhóm nào. Bấm vào để mở nhanh một trong năm Phiên gần nhất, hoặc **Đóng Phiên**.
+- **Trình chiếu** mở cửa sổ Điều khiển. Đang chiếu thì nút đổi thành **Đang chiếu**. Phím F5 cũng mở được cửa sổ này.
+- **⚙** mở **Cài đặt** của máy.
+
+Đóng cửa sổ chính là thoát hẳn Koinonia. Ứng dụng lưu xong rồi mới đóng, và các màn chiếu cũng tắt theo, nên đừng đóng nó giữa buổi nhóm.
 
 ## Các cửa sổ khi trình chiếu
 
-| Cửa sổ | Ai dùng | Mở bằng |
-|---|---|---|
-| **Điều khiển trình chiếu** | Người vận hành | Nút **Trình chiếu** |
-| **Màn hình chiếu** | Hội chúng | Nút **Bắt đầu chiếu** trong cửa sổ Điều khiển |
-| **Điện thoại** | Mục sư, ban hát, người xem | Quét mã QR trong bảng **Điều khiển từ xa** |
+**Cửa sổ Điều khiển** là của người ngồi máy. Trên đó có slide đang chiếu, slide kế và mọi nút cần bấm.
 
-Màn hình chiếu không có thanh tiêu đề để hội chúng chỉ thấy nội dung.
+**Màn hình chiếu** là thứ hội chúng nhìn thấy. Mỗi máy chiếu hoặc TV có một cửa sổ như vậy, không có nút nào.
 
-## Thuật ngữ
+**Điện thoại** mở một trang web trong mạng Wi-Fi của hội thánh. Quét mã QR ở bảng **Điều khiển từ xa** là vào. Xem [Điện thoại](/guide/remote).
 
-**Phiên.** Trọn một buổi nhóm: slide, Nhóm, màn hình chiếu, Luồng, lớp phủ, vai trò điện thoại. Ứng dụng luôn có một Phiên đang mở. Xuất ra file `.kon` để gửi đi.
+## Những từ hay gặp {#thuat-ngu}
 
-**Slide.** Một trang hiện lên màn chiếu, gồm nền và các **lớp** (chữ, ảnh, video, hình). Slide sinh từ nội dung nhớ nguồn của nó nên sinh lại được khi bạn sửa nội dung.
+**Phiên** là trọn một buổi nhóm: slide, màn hình chiếu, lớp phủ và mọi thiết lập đi kèm. Lúc nào cũng có một Phiên đang mở. Muốn gửi cho người khác thì xuất ra tệp `.kon`.
 
-**Nhóm.** Một tập slide có tên, ví dụ "Thánh ca mở đầu" hay "Bài giảng". Nhóm dùng để sắp xếp, khoá, lưu lại, đóng gói và gắn kịch bản chạy.
+**Nhóm** là một xấp slide có tên, ví dụ "Thánh ca mở đầu" hay "Bài giảng". Bạn dời, ẩn, lưu lại cả xấp một lần.
 
-**Danh sách phẳng.** Thứ tự thật mà nút Tiếp/Trước đi qua trên Màn hình chính. Slide ẩn hoặc slide khoá cho màn khác không nằm trong đó.
+**Lớp** là từng món trên một slide: một khối chữ, một tấm ảnh, một video, một hình vẽ.
 
-**Màn hình chiếu.** Một đầu ra hình ảnh. Có đúng một **Màn hình chính**; các màn khác là màn phụ.
+**Danh sách phẳng** là thứ tự thật khi bấm Tiếp. Slide đang ẩn hoặc slide dành riêng cho màn khác không nằm trong đó.
 
-**Luồng màn hình.** Quy tắc cho màn phụ: khi Màn hình chính ở slide X thì màn phụ sao chiếu, giữ nguyên, ẩn hình hay hiện một slide khác.
+**Màn hình chính** là màn dẫn đầu, mỗi Phiên có đúng một. Các màn còn lại là màn phụ và thường chạy theo nó.
 
-**Lớp phủ.** Nội dung nằm đè lên slide và không đổi khi chuyển slide: logo, chữ chạy, đồng hồ, tên diễn giả, camera.
+**Luồng màn hình** là lời dặn cho màn phụ: khi màn chính tới slide này thì màn phụ hiện gì.
 
-**Bố cục, Chủ đề, Bộ thiết kế.** Bố cục quyết định vị trí và cỡ chữ; chủ đề quyết định màu, phông và nền. Bộ thiết kế gom bố cục cho từng loại trang cùng một chủ đề.
+**Lớp phủ** nằm đè lên slide và đứng yên khi bạn chuyển slide. Logo, chữ chạy, đồng hồ đếm ngược, tên người giảng và hình camera đều là lớp phủ.
 
-**Bản đang chiếu.** Khi đang trình chiếu, màn hình đọc một bản chụp của slide. Tab Soạn lúc đó là bản nháp; thay đổi chỉ lên màn khi bạn bấm **Đồng bộ**.
+**Bố cục** quyết định chữ nằm ở đâu, to bao nhiêu. **Chủ đề** quyết định màu, phông và nền. **Bộ thiết kế** ghép hai thứ đó lại cho bìa, lời hát, câu Kinh Thánh và trang kết.
+
+**Đồng bộ** là nút đưa thay đổi lên màn chiếu. Khi đang chiếu, bạn sửa slide ở tab Soạn thì hội chúng chưa thấy gì, tới lúc bấm nút này mới đổi.
 
 ## Dữ liệu nằm ở đâu
 
-| Dữ liệu | Nơi lưu | Khi xoá Phiên |
-|---|---|---|
-| Kinh Thánh, ghi chú, tô màu, Sổ tay | Thư mục dữ liệu ứng dụng | Không ảnh hưởng |
-| Bộ sưu tập bài hát, Slide đã lưu, Thư viện Nhạc, Khuôn, bộ thiết kế | Thư mục dữ liệu ứng dụng | Không ảnh hưởng |
-| Slide, Nhóm, màn hình chiếu, Luồng, lớp phủ, vai trò, phân đoạn | Phiên | Mất khi xoá Phiên |
-| Cài đặt theo máy (chất lượng nền động, bù trễ nhạc, giao diện) | Máy đang dùng | Không đi theo Phiên |
+Ghi chú, câu đã tô màu, Sổ tay, Bộ sưu tập bài hát, Slide đã lưu, Thư viện Nhạc, Khuôn và thiết kế của bạn nằm chung trên máy. Xoá một Phiên không đụng tới chúng.
 
-## Dòng công việc điển hình
+Slide, Nhóm, màn hình chiếu, Luồng, lớp phủ, vai trò điện thoại và phân đoạn thì nằm trong Phiên. Xoá Phiên là mất.
 
-```
-Kinh Thánh ── chọn câu, ghi chú ──► Sổ tay bài học
-                                        │ Tạo slide
-                                        ▼
-Thư viện Phiên ── bài hát, Khuôn ──►  Soạn  ◄── Thiết kế
-                                        │
-                        Điều khiển ─────┼───── Điện thoại
-                                        ▼
-                                 Màn hình chiếu
-```
+Vài thiết lập chỉ thuộc về máy đang dùng và không theo Phiên sang máy khác, như chất lượng nền động, độ bù trễ nhạc và giao diện sáng tối.
+
+## Một tuần thường đi thế nào {#dong-cong-viec-đien-hinh}
+
+Người giảng chọn câu Kinh Thánh, viết bài trong Sổ tay rồi sinh slide. Người chuẩn bị slide thêm bài hát từ Bộ sưu tập, chọn bộ thiết kế và sắp các Nhóm theo chương trình. Tới Chúa Nhật, người ngồi máy mở cửa sổ Điều khiển và bấm.
+
+Một mình bạn làm cả ba việc cũng theo thứ tự đó. [Checklist buổi nhóm](/guide/service-checklist) ghi lại từng bước để in ra.

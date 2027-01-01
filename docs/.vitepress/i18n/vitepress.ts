@@ -47,7 +47,7 @@ function themeConfig(key: string, base: string): DefaultTheme.Config {
         ]
       },
       item(t.nav.guide, '/guide/getting-started'),
-      item(t.nav.community, '/community'),
+      { ...item(t.nav.community, '/community'), activeMatch: `^${prefixed('/community', key)}` },
       item(t.nav.faq, '/faq'),
       item(t.nav.support, '/support'),
       { text: 'GitHub', link: repo }

@@ -3,6 +3,8 @@ import { useData } from 'vitepress'
 import { watch, onMounted } from 'vue'
 import './style.css'
 import './products.css'
+import './components/home/home.css'
+import './components/community/community.css'
 
 import { parsePage } from '../i18n'
 import Layout from './Layout.vue'
@@ -10,7 +12,8 @@ import Layout from './Layout.vue'
 import Screenshots from './components/Screenshots.vue'
 import DownloadCard from './components/DownloadCard.vue'
 import WhyKoinonia from './components/WhyKoinonia.vue'
-import CommunitySongs from './components/CommunitySongs.vue'
+import CommunityPage from './components/community/CommunityPage.vue'
+import CommunityGuide from './components/community/CommunityGuide.vue'
 import HomeExperience from './components/HomeExperience.vue'
 import ProductJourney from './components/products/ProductJourney.vue'
 import ProductPage from './components/products/ProductPage.vue'
@@ -43,7 +46,8 @@ export default {
     app.component('Screenshots', Screenshots)
     app.component('DownloadCard', DownloadCard)
     app.component('WhyKoinonia', WhyKoinonia)
-    app.component('CommunitySongs', CommunitySongs)
+    app.component('CommunityPage', CommunityPage)
+    app.component('CommunityGuide', CommunityGuide)
     app.component('HomeExperience', HomeExperience)
     app.component('ProductJourney', ProductJourney)
     app.component('ProductPage', ProductPage)

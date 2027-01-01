@@ -1,91 +1,82 @@
 ---
 title: Kịch bản chạy theo Nhóm
-description: Chạy một Nhóm slide theo bước hoặc theo nhạc, lời tô theo tiếng hát, nhạc không lời, vùng lặp, liên kết trên slide và điều khiển kịch bản khi trình chiếu.
+description: Để cả bài hát tự sang slide theo nhạc, chữ đổi màu theo tiếng hát, tạo nhạc không lời và liên kết từ danh sách bài.
 ---
 
 # Kịch bản chạy theo Nhóm
 
-Kịch bản biến một Nhóm thành một tiết mục tự chạy. Bài hát có điệp khúc lặp lại, phần nhạc dạo có slide đổi theo nhịp, chuỗi thông báo chạy vòng trước giờ nhóm: tất cả đặt một lần trong kịch bản, lúc chiếu người vận hành chỉ cần bấm **Chạy**.
+Kịch bản biến một Nhóm slide thành một phần tự chạy. Bạn đặt một lần, tới giờ chỉ bấm **Chạy**. Hợp nhất với bài hát có nhạc thu sẵn và chuỗi thông báo chiếu vòng trước giờ nhóm.
 
-Phần này có ở chế độ **Đầy đủ** (**Cài đặt → Chung**).
-
-Kịch bản là của Nhóm, không thay cho tự động từng slide. Khi kịch bản đang chạy, hành động tự động kiểu điều hướng của từng slide được bỏ qua để hai bên không giành nhau.
-
-## Tạo kịch bản
-
-Chọn Nhóm trong cây slide, bấm **Tạo kịch bản chạy…**.
-
-**Bước.** Cột trái là các slide của nhóm. Bấm một slide để thêm bước ngay sau bước đang chọn; một slide xuất hiện bao nhiêu lần cũng được, phù hợp cho điệp khúc. **Thêm tất cả theo thứ tự** tạo nhanh danh sách. Mỗi bước có **Bước Build** (dừng ở bước hoạt cảnh nào của slide) và **Giữ** (số giây; để trống nghĩa là chờ người vận hành bấm Tiếp). Bước nhân bản, đưa lên, xuống, xoá được; Shift + bấm chọn một dải bước.
-
-**Vùng lặp.** Chọn một dải bước, **Tạo vùng lặp**. Đặt **Số lượt**, hoặc **Lặp tới khi bấm Thoát vòng**. Khi thoát, chọn **hết lượt đang chạy** hay **ngay lập tức**. Các vùng lặp không được chồng lên nhau.
-
-**Bắt đầu.** **Khi bấm Chạy / bấm liên kết**, hoặc **Tự chạy khi vào nhóm**.
-
-**Khi hết.** **Dừng ở slide cuối**, **Chạy lại từ đầu**, **Sang nhóm kế**, **Về slide đã gọi (danh sách)**, hoặc **Sang nhóm** cụ thể.
-
-## Nhạc làm đồng hồ
-
-Mục **Đồng hồ** có hai chế độ:
-
-- **Theo bước**: mỗi bước giữ N giây hoặc chờ Tiếp.
-- **Theo nhạc**: chọn một file nhạc, mỗi bước gắn một mốc thời gian trong bài. Slide đổi đúng theo nhạc.
-
-Đánh mốc nhanh: bấm **Nghe** (hoặc Space), mỗi khi tới chỗ cần đổi slide thì bấm **M** hoặc **Đánh mốc**; mốc được ghi cho bước đang chọn và tự sang bước kế. **Nghe từ trước mốc này 1,5 giây** để kiểm lại từng mốc, **Xếp theo mốc nhạc** để sắp lại. Đặt âm lượng và thời gian nhỏ dần khi dừng.
-
-Âm thanh được giải mã trọn và lên lịch trước, nên slide bám nhạc chính xác ngay cả khi máy bận. **Bù trễ máy này (ms)** đẩy slide sớm hơn mốc một chút để bù thời gian máy chiếu hiện hình; giá trị lưu theo máy, không theo Phiên.
-
-## Lời theo nhạc {#loi-theo-nhac}
-
-Chữ trên slide đổi màu theo tiếng hát, trên cả màn chiếu lẫn điện thoại.
+Phần này có ở chế độ **Đầy đủ**, bật ở **Cài đặt → Chung**.
 
 ![Lời bài hát tô màu theo nhạc trên màn chiếu](/images/3.4/vi/01-loi-theo-nhac.webp)
 
-Chọn nhạc cho Nhóm trước, rồi mở tab **Lời theo nhạc** trong hộp kịch bản. Có hai cách lấy mốc:
+## Cho một bài hát chạy theo nhạc {#tao-kich-ban}
 
-- **Nhập tệp LRC…** nếu bài đã có sẵn tệp lời kèm mốc giờ.
-- **Căn lời từ bản nhạc…**: dán lời, chọn **Nhanh** hoặc **Kỹ**, bấm **Căn lời**. Koinonia tách giọng hát và nghe từng tiếng ngay trên máy. Lần đầu cần Internet để tải khoảng 330 MB, chỉ một lần.
+1. Ở tab Soạn, chọn Nhóm của bài, mở ⋯ → **Tạo kịch bản chạy…**.
+2. Bấm vào các slide ở cột trái theo đúng thứ tự hát. Điệp khúc hát ba lần thì bấm ba lần. Nếu thứ tự slide đã đúng sẵn, bấm **Thêm tất cả theo thứ tự**.
+3. Ở mục **Đồng hồ**, chọn **Theo nhạc** rồi chọn tệp nhạc.
+4. Bấm **Nghe**. Mỗi khi tới câu cần sang slide, bấm phím **M**. Ứng dụng ghi mốc và tự sang bước kế, nên nghe hết bài là xong.
+5. Nghe lại. Chỗ nào chưa khớp thì chọn bước đó, dùng **Nghe từ trước mốc này 1,5 giây** rồi đánh lại.
 
-Xong phần căn, nghe lại và sửa:
+Nếu lời đã được [căn theo nhạc](#loi-theo-nhac) thì khỏi đánh mốc bằng tay. **Đặt mốc slide theo lời** làm giúp bước 4.
 
-- Dòng ghi **Nghe không khớp** là chỗ lời khác bản thu. Sửa chữ, rồi **Căn lại dòng này**.
-- **Chỉnh mốc từng tiếng** khi một tiếng đổi màu sớm hoặc muộn.
-- **Dời cả bài** khi mọi dòng cùng lệch.
-- **Đặt mốc slide theo lời** để slide tự sang đúng lúc.
+## Không có nhạc {#nhac-lam-đong-ho}
 
-**Cách hiện** có ba kiểu: **Hai dòng nối tiếp**, **Cả đoạn**, **Dòng cuộn**. Chọn tô **Từng tiếng** hay **Cả dòng**, và **Màu chữ đã hát**. Lúc chiếu, nút **Lời theo nhạc** ở cửa sổ Điều khiển bật, tắt phần tô màu.
+Chọn đồng hồ **Theo bước**. Ở mỗi bước, ô **Giữ** là số giây slide nằm trên màn. Để trống thì nó đợi người vận hành bấm Tiếp.
 
-Mô hình nghe được huấn luyện cho tiếng Việt. Bài tiếng khác nên nhập tệp LRC.
+Muốn một khúc lặp lại, ví dụ thông báo chạy vòng, chọn các bước đó rồi bấm **Tạo vùng lặp**. Đặt số lượt, hoặc chọn **Lặp tới khi bấm Thoát vòng**.
+
+Hết kịch bản thì sao cũng do bạn chọn ở **Khi hết**: dừng ở slide cuối, chạy lại, sang Nhóm kế, hoặc quay về slide đã gọi nó.
+
+## Chữ đổi màu theo tiếng hát {#loi-theo-nhac}
+
+Trên màn chiếu và trên điện thoại, chữ đổi màu đúng lúc câu đó được hát. Chọn nhạc cho Nhóm trước, rồi mở tab **Lời theo nhạc** trong hộp kịch bản.
+
+Có sẵn tệp lời kèm giờ thì bấm **Nhập tệp LRC…**. Chưa có thì để Koinonia nghe và căn giúp:
+
+1. Bấm **Căn lời từ bản nhạc…** và dán lời.
+2. Chọn **Nhanh** hoặc **Kỹ**. Kỹ lâu gấp ba, bốn lần, đổi lại mốc chính xác hơn.
+3. Bấm **Căn lời** rồi đợi. Lần đầu máy tải khoảng 330 MB, cần Internet. Những lần sau không cần, vì việc nghe làm ngay trên máy bạn.
+
+Xong thì nghe lại một lượt. Dòng nào ghi **Nghe không khớp** thường là vì lời khác với bản thu. Sửa chữ rồi bấm **Căn lại dòng này**. Một tiếng đổi màu sớm hay muộn thì dùng **Chỉnh mốc từng tiếng**. Cả bài lệch một khoảng thì **Dời cả bài**.
+
+Phần nghe này được luyện cho tiếng Việt. Bài tiếng khác nên dùng tệp LRC.
+
+Lời hiện theo một trong ba kiểu: **Hai dòng nối tiếp**, **Cả đoạn** hoặc **Dòng cuộn**. Bạn chọn được tô **Từng tiếng** hay **Cả dòng**, và **Màu chữ đã hát**. Lúc chiếu có thể tắt phần tô màu ở cửa sổ Điều khiển.
 
 ### Nhạc không lời
 
-Bấm **Tạo nhạc không lời** để bỏ giọng hát, giữ nhạc nền cho hội chúng hát theo; việc này mất vài phút. Chọn **Không lời** hoặc **Bản gốc** ở **Nhạc phát khi chạy kịch bản**. Chỉ làm với bản thu hội thánh có quyền sử dụng.
+Bấm **Tạo nhạc không lời** để bỏ giọng ca, còn lại nhạc cho hội chúng hát. Việc này mất vài phút. Sau đó chọn **Không lời** hoặc **Bản gốc** ở **Nhạc phát khi chạy kịch bản**.
 
-## Liên kết trên slide
+Chỉ làm với bản thu mà hội thánh có quyền dùng.
 
-Một lớp chữ có thể mang **Liên kết khi chiếu**: chọn **Chạy nhóm** và Nhóm đích, chọn sau khi chạy xong thì **Về slide này** hay đi tiếp. Cách dùng điển hình là slide "Danh sách bài hát": mỗi dòng tên bài trỏ tới Nhóm của bài đó. Bấm tên bài, kịch bản của bài chạy qua các vòng điệp khúc, xong quay về danh sách.
+## Bấm tên bài là bài chạy {#lien-ket-tren-slide}
 
-Ai được bấm liên kết đặt ở mục Kịch bản trên cửa sổ Điều khiển:
+Bạn có thể làm một slide "Danh sách bài hát", bấm vào tên bài nào thì bài đó chạy, xong quay về danh sách.
 
-- **Bấm trên Màn hình chiếu**: bấm ngay trên Màn hình chính như trong PowerPoint.
-- **Chỉ cửa sổ Điều khiển**: chỉ cửa sổ Điều khiển chạy được liên kết; bấm trên màn chiếu là Tiếp như thường.
+Chọn lớp chữ có tên bài, tìm **Liên kết khi chiếu**, chọn **Chạy nhóm** rồi chọn Nhóm của bài. Phần chạy xong đặt là **Về slide này**.
 
-## Điều khiển khi trình chiếu
+Mặc định bạn có thể bấm ngay trên màn chiếu như với PowerPoint. Ngại có người chạm nhầm thì ở mục Kịch bản của cửa sổ Điều khiển, đổi sang **Chỉ Điều khiển**.
 
-Mục **Kịch bản** ở cột Nguồn của cửa sổ Điều khiển hiện bước hiện tại `Bước n/N`, lượt lặp, thanh thời gian của nhạc.
+## Lúc đang chiếu {#đieu-khien-khi-trinh-chieu}
 
-| Nút | Tác dụng |
+Các kịch bản nằm ở cột Nguồn của cửa sổ Điều khiển. Bấm tên để chạy. Khi đang chạy, bạn thấy đang ở bước mấy, cùng thanh thời gian của bản nhạc.
+
+| Nút | Để làm gì |
 |---|---|
-| **Chạy** / **Chọn nhóm có kịch bản…** | Bắt đầu kịch bản |
-| **Tạm dừng** / **Tiếp tục** | Dừng tạm cả nhạc và slide |
-| **Thoát vòng** / **Thoát ngay** | Ra khỏi vùng lặp theo cách đã đặt, hoặc ngay |
-| **Lùi / Tới N giây**, bấm vào thanh | Tua nhạc, slide đi theo; phím ← → tua 5 giây |
-| **Bám lại nhạc** | Đưa slide khớp lại vị trí nhạc |
-| **Dừng kịch bản** | Kết thúc |
+| **Tạm dừng**, **Tiếp tục** | Dừng cả nhạc lẫn slide, rồi chạy tiếp |
+| Bấm vào thanh thời gian | Tua, slide đi theo. Phím ← → tua 5 giây |
+| **Thoát vòng** | Ra khỏi khúc đang lặp |
+| **Bám lại nhạc** | Slide lỡ bị bấm lệch thì đưa về đúng chỗ nhạc |
+| **Dừng kịch bản** | Dừng hẳn |
 
-Liên kết trên slide đang chiếu cũng liệt kê ở đây để bấm từ cửa sổ Điều khiển. Dòng **Lệch** cho biết độ trễ thực tế giữa mốc nhạc và lúc slide được đẩy đi, để bạn chỉnh bù trễ. **Kết thúc chiếu…** tắt mọi màn hình và dừng kịch bản.
+Trong lúc kịch bản chạy, phần tự chuyển slide đặt riêng ở từng slide tạm không có tác dụng.
 
-Điện thoại xem được kịch bản đang chạy nhưng chưa điều khiển được kịch bản.
+Máy chiếu hiện hình chậm hơn tiếng thì chỉnh **Bù trễ máy này (ms)** trong hộp kịch bản. Số này lưu theo máy.
+
+Trên điện thoại xem được kịch bản đang chạy nhưng chưa điều khiển được nó.
 
 ## Mang sang máy khác
 
-Kịch bản lưu trong Phiên và đi theo `.kon`. Muốn gửi riêng một bài, xuất Nhóm ra gói `.kgroup` và chọn nhúng file nhạc.
+Kịch bản đi theo tệp `.kon` của Phiên. Chỉ gửi một bài thì xuất [gói nhóm](/guide/groups#goi-nhom-kgroup) và đánh dấu nhúng nhạc.

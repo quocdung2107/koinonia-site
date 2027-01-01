@@ -1,68 +1,55 @@
 ---
 title: Study notebook
-description: Write a lesson in blocks, type short Bible references and generate slides from the session's design.
-sourceHash: "64588b1780"
+description: Write a sermon next to the Bible, type references instead of copying verses, and make slides from what you wrote.
+sourceHash: "7675deb9e0"
 ---
 
 # Study notebook
 
-The study notebook is where you write a sermon or lesson right beside the Bible. You write in blocks of content; Koinonia turns the text into a set of slides using the session's layouts and theme, puts them in a Group, and regenerates them in the same place when you edit the text.
+The notebook is for whoever prepares the sermon. You write next to the Bible, and Koinonia makes the slides from your text. When you change the sermon, you generate the slides again instead of copying the changes by hand.
 
-Open it with the **Study notebook** tab in the right column of the Bible tab. **+ Create** makes a new notebook; click an existing notebook to open it. **Hide Bible** gives the notebook the full width of the window.
+Open the **Bible** tab, choose **Study notebook** in the right column and click **+ Create**. If you need more room, click **Hide Bible**.
 
-## Three modes
+There are three modes at the top: **Compose** for writing, **Read back** for reading it through like a sheet of paper, and **Create Slides** for checking and making the slides.
 
-| Mode | Use it to |
-|---|---|
-| **Compose** | Write, add, delete and arrange blocks, format text |
-| **Read back** | Read the lesson like a printed page, with no editing buttons |
-| **Create slides** | Preview the slides, adjust page breaks, generate slides |
+## Writing {#how-a-notebook-is-organised}
 
-## How a notebook is organised
+Click **Add text block** to write. To bring in a whole Bible passage, select the verses in the reading pane and add them as a Scripture block.
 
-**Topics.** Tags for the whole notebook, shared with Notes.
+At the top of the notebook you choose a **Key verse** for the opening slide. The **Scripture** line lists every reference in the sermon; click **Refresh** when you've finished writing and it is worked out again.
 
-**Title slide.** Choose the **Key verse** from the Bible verses in the notebook. The **Bible** line lists every reference in the lesson; click **Update** once the content is final to recalculate it.
+## What to type {#typing-in-a-text-block}
 
-**Lesson content.** There are two kinds of block: **+ Add selected verses** brings the verses you have selected in as a Bible block; **+ Add text block** adds a block for your own writing. Consecutive verses from the same chapter are grouped into one collapsible block that moves and is deleted as a whole chapter.
-
-## Typing in a text block
-
-Koinonia works out the role of each line from the way you type it, so there is no style to choose:
+The first line of each block is its heading. Every new line is a new point, and during the show each press of Next brings up one more.
 
 | You type | It becomes |
 |---|---|
-| The first line of the block | Heading |
-| `# text` | A heading on any line |
-| `## `, `### `, `#### ` at the start | Smaller headings |
-| `- ` at the start | A bullet |
-| `>`, `!`, `~` at the start | A quote, emphasis, a small note |
-| `// text` | A private note, shown only in Compose and Read back, never on slides |
-| A whole line inside double quotes `"..."` or `“...”` | A quotation, set in the theme's quote style |
-| `[PSA 23:1]` or `[PSA 23:1-3]` on a line of its own | Bible verses, looked up automatically and shown with the full reference |
-| A reference inside a sentence: `As [JHN 3:16] says` | The reference is replaced with the full book name |
-| Any other line | Body text |
+| `# Three promises` | A heading |
+| `## `, `### `, `#### ` | A smaller heading |
+| `- ` | A bullet |
+| `>` | A quote. A line entirely in quotation marks is a quote too |
+| `!` | Emphasis |
+| `~` | A small note |
+| `// tell the story about Grandpa` | A reminder for you, never shown on slides |
+| `[PSA 23:1-3]` on its own line | The words of Psalm 23:1-3 with the reference |
+| `As [JHN 3:16] says` | "As John 3:16 says" |
 
-Type `[` for book name suggestions, or `[?` and a few words to find a verse by its text. The book code is the short code shown in the Select a book dialog: the KJV uses English codes, and the 1925 Vietnamese Bible uses Vietnamese ones (`TTH` is Psalms, `GIA` is John). To name a translation, put its code before a dot: `[KJV1769.PSA 23:1]`. Long verses continue over several slides, labelled 8:9a, 8:9b. A verse range must stay within one chapter. A reference that cannot be found is flagged as you write.
+Type `[` for a list of books. Type `[?` and a few words to find a verse by its text. To use a particular translation, put its code first, as in `[KJV1769.JHN 3:16]`. If a reference is wrong, the app tells you on that line.
 
-The same line markers work in [Live notes](/guide/live-notes#ky-hieu-dau-dong), and every live notes session is saved as a notebook.
-
-Each line break makes a new line, and each line of body text is one press of Next when you present.
-
-Text formatting has two phases. While you type, the editor is plain text. Click outside or press Esc to move to the formatting phase: select some text, then use **Bold**, **Italic**, **Underline**, a preset color, **Choose another color** or **Clear formatting**. Double-click to go back to typing.
+For bold or colored words, click outside the block (or press Esc), select the words and choose a style. Double-click the block to go on typing.
 
 ## Creating slides
 
-**Create slides** mode shows each slide frame exactly as it will look on screen, using the theme and layouts of the open session. To change colors, fonts, background or arrangement, go to [Design](/guide/design), not the notebook.
+In **Create Slides** you see each slide as it will look on the screen. Colors, font and background come from the session's [Design](/guide/design).
 
-Lines are placed in frames by height, and no line is ever cut in half. Click a line in a frame to select it, then use **Pull up to previous frame** or **Push down to next frame** to force a break; the lines after it rearrange themselves. **Reset manual breaks** removes every forced break. If a single line still overflows its frame, the app tells you how many lines overflow; shorten them in Compose.
+If a slide breaks in the wrong place, click the line and choose **Pull up to previous frame** or **Push down to next frame**. **Reset manual breaks** removes all your changes.
 
-Options: **Repeat title when overflowing**, **Add an outline slide** (a list of the headings), **Add an ending slide**.
+It's worth turning on **Repeat title when overflowing**, so people always see which point they are on. You can also add a contents slide and an ending slide.
 
-Click **Generate N slides**. The slides go into a Group named after the notebook. Manual breaks are saved with the notebook for the next time.
+Then click the button to generate the slides. They go into a Group named after the notebook.
 
-## Editing and regenerating
+## When the sermon changes at the last minute {#editing-and-regenerating}
 
-After editing the notebook, return to **Create slides** and choose **Regenerate into group "..."** to replace the slides of the old Group in the same position in the session, or **Create a new group** to keep the old version. In Studio, the **Regenerate from notebook** command on the Group also brings you here.
+Edit the notebook, go back to **Create Slides** and choose to regenerate into the Group with the sermon's name. The old slides are replaced in the same place in the session. To keep the old version as well, generate a new group.
 
-If you edited some slides by hand since the last time, the app asks whether to keep or overwrite them. It also tells you how many manual breaks no longer match because the content changed.
+If you had changed some slides by hand, the app asks whether to keep them or replace them.

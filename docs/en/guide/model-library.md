@@ -1,32 +1,34 @@
 ---
 title: Saved slides
-description: Keep Groups of slides for other sessions, find them by content and add them to the open session.
-sourceHash: "afb8997425"
+description: Keep Groups of slides you've made and use them again another week.
+sourceHash: "ed82903ef6"
 ---
 
 # Saved slides
 
-**Saved slides** in the [Session library](/guide/projects#thu-vien-phien) keeps Groups of slides to use again: a set of announcements, the Lord's Supper, a song you decorated by hand. Deleting a session does not affect them.
-
-| To keep | Save it in |
-|---|---|
-| The words and chords of a song | The [Collection](/guide/songs) |
-| Finished slides, with their pictures and animations | **Saved slides** |
-| A Group with a script that runs to music | The **Music Library** |
-| The outputs, overlays and theme of a whole service | A [Session Template](/guide/projects#khuon-phien-tho-phuong) |
+The announcements that hardly change, the slides for Communion, a song you spent an evening decorating: save them once and take them out when you need them. They are in **Saved slides** in the [Session library](/guide/projects#thu-vien-phien), and they stay there even if you delete the session they came from.
 
 ## Saving
 
-In **Studio**, open **File → Save to Saved slides**. Choose where to save (**Saved slides** or **Music Library**), tick the Groups and save.
+In **Studio**, open **File → Save to Saved slides**, tick the Groups to keep and save. If a Group has a run script with music, save it to the **Music Library** so it's easier to find.
 
-Koinonia recognises duplicate content: lyrics, Bible verses, headings and slide order. If it finds a match, choose **Use existing** or **Save as new anyway**.
+If you have already saved the same content, Koinonia tells you and lets you choose **Use existing** or **Save as new anyway**.
 
 ## Using them again
 
-**File → Apply Model** opens a search by name or by the text on the slides. Choose one or more items and click **Apply**. The Groups and slides are added at the end of the open session and nothing is overwritten.
+Open **File → Apply Model**, search by name or by words on the slides, choose what you want and click **Apply**. The slides are added at the end of the open session. Nothing already there is changed.
 
-While taking [Live notes](/guide/live-notes), type `//` to bring in saved slides without leaving the input line.
+During [Live notes](/guide/live-notes), type `//` to find saved slides without leaving the input line.
 
-## Managing them
+## Tidying up {#managing-them}
 
-In **Session library → Saved slides**, rename items, filter them by type or delete them. Deleting one does not affect sessions that already used it.
+In **Session library → Saved slides** you can rename, filter by type and delete. Deleting here doesn't remove slides from sessions that used them.
+
+## Where should I save it?
+
+| To keep | Save it in |
+|---|---|
+| A song's lyrics and chords | The [Collection](/guide/songs) |
+| Finished slides, with their pictures and animations | Saved slides |
+| A Group that runs with music | The Music Library |
+| The outputs, theme and layouts of a whole service | A [Session Template](/guide/projects#khuon-phien-tho-phuong) |

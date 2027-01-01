@@ -1,67 +1,56 @@
 ---
 title: Groups & Group Locks
-description: Organise a service with Groups, five independent locks that keep things in place, locking a Group to an Output and .kgroup packages.
-sourceHash: "42866987a6"
+description: Gather slides into the parts of a service, lock them so nothing shifts, and send a single Group to another computer.
+sourceHash: "448248f60c"
 ---
 
 # Groups & Group Locks
 
-A Group is a named set of slides in Studio's slide tree: "Opening songs", "Scripture reading", "Sermon", "Announcements". Groups are the unit you arrange, lock, save for later, attach a run script to and package for another computer. Slides that belong to no group are under **Not in any group**.
+A Group holds slides that belong together: "Opening songs", "Scripture reading", "Sermon", "Announcements". Every song, Bible passage or PowerPoint file you add becomes a Group by itself, so most of the time you only drag Groups into the order of the service.
 
-Groups are how you organise; the **playlist** is the actual presenting order. The two usually match but do not have to. **Show Flat list (true order)** always gives you the exact answer.
+## Commands you'll use {#actions}
 
-## Actions
+Select a Group in Studio's left column. The buttons above the list and the ⋯ menu change to match it.
 
-Select a Group and the command bar above the tree shows the commands for it.
-
-| Task | Command |
+| To | Do this |
 |---|---|
-| Create, rename, duplicate, merge | **Create new group**, **Rename**, **Duplicate group**, **Merge with another group** |
-| Cut, copy, paste | Select the Group in the tree, Ctrl+X or Ctrl+C, then **Paste here** in the new place. Cutting and pasting moves it |
-| Add or remove slides | Drag slides into the group, **Add to another group**, **Remove from this group** |
-| Hide the whole group from the playlist | **Hide/show whole group** |
-| Bring a group's scattered slides back together | **Regroup** |
-| Remove the group, keep the slides | **Ungroup (keep slides)** |
-| Delete the group and its slides | **Delete group (with slides)** |
-| Quickly select slides in the group | **Select all**, **Select even**, **Select odd** (for example, to use two colors for responsive reading) |
-| Regenerate from the source | **Edit lyrics & regenerate**, **Edit & regenerate**, **Regenerate from notebook** |
-| Run script | **Create run script…** / **Edit run script…**, see [Group run scripts](/guide/group-playback) |
-| Package | **Export group package (.kgroup)…** |
+| Move a Group | Drag it, or press Ctrl+X and then **Paste here** |
+| Make a Group from existing slides | Select the slides, **Create new group** |
+| Leave this part out today | **Hide/show whole group** |
+| Change the words of a song | **Edit lyrics & regenerate** |
+| Update a sermon written in a notebook | **Regenerate from notebook** |
+| Keep the Group for another week | **File → Save to Saved slides** |
+| Remove the Group but keep its slides | **Ungroup (keep slides)** |
+| Delete everything | **Delete group (with slides)** |
 
-## Five independent locks
+Be careful with the last one: Undo can't bring back a Group deleted with its slides.
 
-Select a Group and open ⋯ **→ Lock group…** (**Full** mode). The five locks add up, and none of them turns on another:
+**Select even** and **Select odd** help with responsive readings, when you want one color for the leader and another for the congregation.
 
-| Lock | Prevents |
+If some of a Group's slides have ended up elsewhere, **Regroup** brings them back. To be sure which slide comes first in the show, use **Show Flat list (true order)**.
+
+## Group Locks {#five-independent-locks}
+
+When several people work on one session, locks keep the finished parts from moving. Select a Group, open ⋯ **→ Lock group…** (**Full** mode) and turn on the ones you need:
+
+| Lock | Makes sure that |
 |---|---|
-| **Order** | Changing the relative order of the slides in the group |
-| **Group (contiguous block)** | Other slides from getting in between the group's slides |
-| **Membership** | Adding, removing or deleting the group's slides |
-| **Canvas (aspect ratio)** | Adding slides whose aspect ratio differs from those already in the group |
-| **Output** | Ties the whole group to one particular Output (see below) |
+| **Order** | The Group's slides stay in order |
+| **Group (contiguous block)** | No other slide gets in between |
+| **Membership** | Nobody adds, removes or deletes its slides |
+| **Canvas (aspect ratio)** | Only slides of the same shape are accepted, such as 16:9 |
+| **Output** | The whole Group appears on one screen only |
 
-An action that breaks a lock is stopped with a **Blocked by Group Lock** dialog that names the lock. Click **Unlock and continue** to remove just that lock and go ahead; afterwards you can click **Lock again**.
+If you try something a lock forbids, a **Blocked by Group Lock** box tells you which lock it is. Click **Unlock and continue** if you really need to, and **Lock again** when you're done.
 
-There are two helpers. If you turn on **Group (contiguous block)** while the slides are scattered, the app offers **Collect & Lock**. If you turn on **Output**, it offers **Enable all 3** (with the contiguous block and aspect ratio locks) or **Only enable Output Lock**. When the actual order has already drifted from the locks, a warning appears with a **Fix order to match the group** button.
+## Keeping a Group for one screen {#locking-a-group-to-an-output}
 
-Turning locks on and off can be undone with Ctrl+Z.
+Say your hall has a second output called "Bilingual". Lock the Group with the translated lyrics to it. From then on, pressing Next on the Main output skips those slides. You'll find them only when you control the "Bilingual" output, under **Locked for this Output**.
 
-## Locking a Group to an Output
+To have that screen show the right translation by itself each time the Main output changes, add [Screen Flow](/guide/outputs#luong-man-hinh).
 
-When you lock a Group to the "Bilingual" Output:
+## Sending one Group: .kgroup files {#goi-nhom-kgroup}
 
-- those slides leave the Main output's playlist, so pressing Next on the Main output does not pass through them;
-- they appear only under **Locked for this Output** when you are controlling the "Bilingual" Output.
+To send a single finished song, you don't need the whole session. Select the Group and choose ⋯ → **Export group package (.kgroup)…**. The file holds its slides, pictures, video and run script. Tick **Embed music files in the package** to include the music.
 
-```
-The Main output goes through:    1 → 2 → 4 → 6 → 7
-"Bilingual" sees:           [locked: 3, 5] + [normal slides]
-```
-
-Use this for bilingual subtitles or content meant only for the band's screen. The lock answers *which screen does this slide belong to*; [Screen Flow](/guide/outputs#luong-man-hinh) answers *what does a secondary output do when the Main output is on slide X*. Setups with several screens usually use both.
-
-## `.kgroup` packages {#goi-nhom-kgroup}
-
-**Export group package (.kgroup)…** packs one or more Groups with their slides, images, video, run scripts, the Outputs they use and the related Screen Flow. The **Embed music files in the package** option makes a larger file, but the receiving computer does not have to locate the music again; without it, put the mp3 file next to the package and the app finds it.
-
-On the receiving computer, go to **Add content → Group package**, look over the list of groups and the state of the music, map each Output in the package to one in your session (or **Create new Output**, or skip it), then click **Import**. The groups and slides are added at the end of the open session with new identifiers, and links between groups are reconnected correctly. If you are presenting, click **Sync** to send them to the screens.
+The other person opens **+ Add content → Group package** and chooses the file. The app asks which of their outputs the Group should use; then they click **Import**. The Group is added at the end of the open session. This needs **Full** mode.

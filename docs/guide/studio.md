@@ -1,71 +1,68 @@
 ---
 title: Soạn
-description: Tab Soạn của Koinonia 3.4.0, cây slide, canvas thu phóng, cột chỉnh sửa bốn tab và các thao tác chính.
+description: Làm slide, sắp thứ tự buổi nhóm và sửa chữ, ảnh, nền trong tab Soạn của Koinonia 3.4.0.
 ---
 
 # Soạn
 
-Tab **Soạn** là nơi làm và sắp xếp slide. Ứng dụng mở vào đây mỗi lần khởi động.
+Tab **Soạn** là nơi bạn làm slide và sắp chúng theo chương trình buổi nhóm. Mở Koinonia lên là vào thẳng đây.
 
-![Tab Soạn: cây slide, canvas và cột chỉnh sửa](/images/3.4/vi/03-soan.webp)
+![Tab Soạn: danh sách slide bên trái, slide đang sửa ở giữa, bảng chỉnh sửa bên phải](/images/3.4/vi/03-soan.webp)
 
 ## Thanh công cụ
 
-| Vùng | Nút |
-|---|---|
-| Trái | Ẩn, hiện cây slide · menu **Tệp** (**Lưu vào mục Slide đã lưu**, **Áp dụng Mẫu**) · **Hoàn tác** (Ctrl+Z) · **Làm lại** (Ctrl+Shift+Z) |
-| Giữa | **+ Thêm nội dung**: Kinh Thánh, Nhập hàng loạt, PowerPoint, Gói nhóm |
-| Phải | **Điều khiển từ xa** (có số thiết bị chờ duyệt) · **Đồng bộ** khi đang chiếu · **?** (phím tắt, năm bước đầu tiên) · **Cài đặt Phiên** |
+Nút to nhất ở giữa, **+ Thêm nội dung**, đưa câu Kinh Thánh, bài hát, bài giảng hoặc tệp PowerPoint vào Phiên. Trang [Thêm nội dung](/guide/content) nói kỹ về nút này.
 
-## Cột trái: cây slide
+Bên trái có nút ẩn hiện danh sách slide, menu **Tệp** để lưu và lấy lại slide cũ, rồi **Hoàn tác** (Ctrl+Z) và **Làm lại** (Ctrl+Shift+Z).
 
-Cây hiện các Nhóm và slide bên trong, mục **Chưa vào nhóm nào** ở cuối. Hàng nút phía trên cây tác động lên thứ bạn đang chọn: thêm vào nhóm, dời lên xuống, ẩn hiện, xoá; các lệnh khác nằm trong ⋯. Chi tiết ở [Nhóm & Khoá Nhóm](/guide/groups).
+Bên phải là **Điều khiển từ xa** cho điện thoại, **?** để xem phím tắt, và **Cài đặt Phiên**. Lúc đang chiếu có thêm nút **Đồng bộ**.
 
-Hai lệnh tạo slide nhanh ở cuối cột: **Slide có bố cục** và **Slide trống**.
+## Cột trái: danh sách slide {#cot-trai-cay-slide}
 
-Bấm để chọn một mục, Ctrl để thêm bớt, Shift để chọn một khoảng. Kéo một mục đang trong vùng chọn là kéo cả khối. Cắt, chép, dán slide hoặc cả Nhóm bằng Ctrl+X, Ctrl+C, Ctrl+V; cắt rồi dán là dời tới chỗ mới.
+Slide xếp theo từng Nhóm. Slide chưa thuộc Nhóm nào nằm ở cuối, dưới dòng **Chưa vào nhóm nào**. Kéo để đổi chỗ.
 
-**Xem Danh sách phẳng (thứ tự thật)** hiện đúng thứ tự Tiếp, Trước sẽ đi qua. **Kiểm tra toàn bộ** đo lại mọi slide và đánh dấu slide còn tràn chữ.
+Hàng nút phía trên tác động lên slide hoặc Nhóm đang chọn: nhân bản, dời lên, dời xuống, ẩn hiện, xoá. Các lệnh còn lại nằm trong ⋯. Muốn chọn nhiều thì giữ Ctrl để chọn từng cái, giữ Shift để chọn cả khoảng.
 
-## Canvas
+Ctrl+X, Ctrl+C, Ctrl+V dùng được cho slide và cả Nhóm. Cắt rồi dán là dời sang chỗ mới.
 
-Canvas hiện slide đang chọn đúng tỉ lệ khung. Bấm một lớp để chọn, kéo để di chuyển (đường gióng hiện khi gần mép hoặc tâm; giữ Alt để tắt), bấm đúp lớp chữ để sửa chữ tại chỗ.
+Hai nút cuối cột tạo slide mới: **Slide có bố cục** cho bạn sẵn ô chữ, **Slide trống** để tự bày từ đầu.
 
-| Thao tác | Cách làm |
-|---|---|
-| Thu phóng | Ctrl + cuộn, chụm touchpad, hoặc Ctrl + `=` / `−`; từ 10% tới 400% |
-| Vừa khung | Ctrl + 0, hoặc nhấp đúp vùng nền ngoài slide |
-| Dời khung | Cuộn (dọc), Shift + cuộn (ngang), công cụ **Tay** (H), giữ Space, hoặc chuột giữa |
-| Về công cụ chọn | **Chọn** (V) |
-| Vùng ngoài khung | **Ngoài khung** hiện mờ các lớp nằm ngoài slide, để đặt lớp chờ bay vào. Tắt để xem đúng như màn chiếu |
+Ba biểu tượng nhỏ phía trên danh sách cũng đáng nhớ:
 
-Lớp được chọn có tám tay nắm đổi cỡ và một tay nắm xoay; Shift giữ tỉ lệ khi đổi cỡ, xoay theo bước 15° khi xoay. Mỗi lần kéo là một bước Hoàn tác.
+- **Xem Danh sách phẳng (thứ tự thật)** cho thấy đúng thứ tự khi bấm Tiếp lúc chiếu.
+- **Kiểm tra toàn bộ** tìm những slide bị tràn chữ.
+- **Xem chi tiết** hiện hình thu nhỏ của từng slide.
 
-Thanh phía trên canvas tác động lên các lớp đang chọn: **Căn** (căn và phân bố đều), **Thứ tự** (đưa lên, đưa xuống), **Nhóm / Bỏ nhóm**, **Nhân bản**, **Xoá**, **Bỏ chọn**.
+## Ở giữa: slide đang sửa {#canvas}
+
+Bấm vào một khối chữ hoặc ảnh để chọn, kéo để dời. Bấm đúp vào chữ để sửa ngay tại chỗ. Khi bạn kéo gần mép hoặc tâm slide, đường gióng hiện ra để căn cho thẳng. Không muốn nó hút vào thì giữ Alt.
+
+Khung đang chọn có tám điểm để đổi cỡ và một điểm để xoay. Giữ Shift thì đổi cỡ vẫn đúng tỉ lệ, còn xoay thì đi từng nấc 15°.
+
+Xem gần hoặc xa bằng Ctrl và con lăn chuột, hoặc chụm hai ngón trên touchpad. Ctrl+0 đưa slide về vừa khung. Muốn dời khung nhìn, giữ phím Space rồi kéo.
+
+Phía trên slide có các nút cho lớp đang chọn: **Căn**, **Thứ tự**, **Nhóm**, **Nhân bản**, **Xoá**. Tắt ô **Ngoài khung** ở thanh dưới thì bạn thấy slide đúng như trên màn chiếu, không còn phần thò ra ngoài.
 
 ## Cột phải: bốn tab
 
-| Tab | Nội dung |
-|---|---|
-| **Slide** | Tên, ghi chú, khung; bố cục và chủ đề của slide; nền (màu, ảnh, video, nền động); chuyển cảnh; tự động |
-| **Lớp** | Danh sách lớp: thêm chữ, ảnh, video, hình; ẩn/hiện; khoá; đổi tên (nhấp đúp); chọn như ở canvas |
-| **Định dạng** | Nội dung, chữ, tô và viền, vị trí và kích thước của lớp đang chọn |
-| **Hoạt cảnh** | Hoạt cảnh Vào/Ra, hiệu ứng của lớp, thứ tự chạy các bước (chế độ Đầy đủ) |
+**Slide** sửa cả trang: tên, ghi chú, bố cục, chủ đề, nền, chuyển cảnh. Chữ trong ô **Ghi chú** hiện trên [màn Sân khấu](/guide/remote#ban-nhac-va-san-khau) cho người giảng, hội chúng không thấy.
 
-Tab Định dạng chỉ dùng được khi có lớp được chọn. Chọn nhiều lớp thì sửa chung trong một bảng; ô hiện **Nhiều giá trị** nghĩa là các lớp đang khác nhau, sửa ô đó là áp cho tất cả.
+**Lớp** liệt kê mọi thứ trên slide và là chỗ thêm chữ, ảnh, video, hình.
 
-Xem chi tiết: [Lớp & Định dạng](/guide/slides), [Hoạt cảnh & Chuyển cảnh](/guide/animation), [Nền động](/guide/backgrounds).
+**Định dạng** sửa phông, cỡ, màu, viền, vị trí của lớp đang chọn. Chưa chọn lớp nào thì tab này mờ đi. Xem [Lớp & Định dạng](/guide/slides).
 
-## Bản nháp và Đồng bộ
+**Hoạt cảnh** cho chữ và hình xuất hiện từng bước (chế độ Đầy đủ). Xem [Hoạt cảnh & Chuyển cảnh](/guide/animation).
 
-Khi đang chiếu, màn hình đọc **bản đang chiếu**, còn tab Soạn là bản nháp: bạn sửa thoải mái mà hội chúng không thấy gì thay đổi. Nút **Đồng bộ** hiện chấm báo khi có thay đổi chưa đưa lên; bấm để đưa bản nháp lên mọi màn hình. Cửa sổ Điều khiển có cùng nút đó.
+## Sửa slide khi đang chiếu {#ban-nhap-va-đong-bo}
 
-Ở tab Soạn không phím nào đẩy slide lên màn chiếu, trừ **Ctrl+Enter** (chiếu slide đang chọn).
+Cứ sửa thoải mái, hội chúng không thấy gì cả. Trong lúc chiếu, tab Soạn chỉ là bản nháp. Khi có chỗ vừa sửa mà màn chiếu chưa có, nút **Đồng bộ** hiện một dấu chấm. Bấm nút đó, màn chiếu mới đổi theo.
 
-## Chép lớp và định dạng
+Ở tab Soạn chỉ có **Ctrl+Enter** đưa slide đang chọn lên màn chiếu. Các phím khác không làm màn chiếu nhảy.
 
-- **Ctrl+C, Ctrl+V** với lớp: dán được sang slide khác. Đang chọn nhiều slide thì dán vào tất cả.
-- **Sao chép định dạng** chép kiểu của lớp, hoặc của cả slide khi chưa chọn lớp; **Dán định dạng** áp vào thứ đang chọn.
-- Phím mũi tên dịch lớp 1 px, giữ Shift để dịch 10 px.
+## Chép kiểu từ slide này sang slide khác {#chep-lop-va-đinh-dang}
 
-Danh sách đầy đủ nằm ở nút **?** trên thanh công cụ.
+Đã chỉnh đẹp một slide và muốn các slide khác giống vậy: chọn slide đó, bấm Ctrl+Shift+C, chọn những slide cần đổi rồi bấm Ctrl+Shift+V. Cách này cũng dùng được cho một khối chữ.
+
+Muốn chép nguyên một khối chữ hay tấm ảnh thì dùng Ctrl+C, Ctrl+V. Đang chọn nhiều slide mà dán thì slide nào cũng có.
+
+Phím mũi tên dịch lớp đang chọn 1 px, giữ thêm Shift là 10 px. Danh sách phím đầy đủ ở nút **?**.

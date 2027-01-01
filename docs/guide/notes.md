@@ -1,26 +1,30 @@
 ---
 title: Ghi chú & Chủ đề
-description: Ghi chú theo câu, nhãn và trang Chủ đề để gom ghi chú, Sổ tay cùng đề tài.
+description: Viết ghi chú cho từng câu Kinh Thánh, gắn chủ đề và tìm lại khi soạn bài.
 ---
 
 # Ghi chú & Chủ đề
 
-Ghi chú là sổ tay cá nhân gắn vào từng câu Kinh Thánh. Ghi chú thuộc về bạn, không thuộc Phiên nào, nên đóng hay xoá Phiên không ảnh hưởng tới chúng.
+Khi đọc Kinh Thánh trong Koinonia, bạn viết được ghi chú cho từng câu. Ghi chú là của riêng bạn trên máy này, xoá Phiên nào cũng không mất.
 
-## Thêm ghi chú
+## Viết ghi chú {#them-ghi-chu}
 
-Chọn câu trong khung đọc, mở tab **Ghi chú**. Mỗi câu đang chọn có ô soạn riêng. Gõ nội dung, gắn nhãn nếu cần, bấm **Lưu**. Trạng thái lưu hiện ngay cạnh nút; nếu lưu thất bại, nội dung vẫn còn trong ô để bạn thử lại.
+1. Ở tab Kinh Thánh, bấm chọn câu.
+2. Mở tab **Ghi chú** bên phải, gõ vào ô của câu đó.
+3. Bấm **Lưu**.
 
-Một câu có thể có nhiều ghi chú. Mỗi ghi chú là một thẻ có nút **Sửa** và **Xóa**; xoá luôn hỏi xác nhận. Câu có ghi chú được đánh dấu trong khung đọc.
+Câu nào có ghi chú sẽ có dấu trong khung đọc. Một câu viết được nhiều ghi chú, mỗi cái có nút **Sửa** và **Xóa** riêng.
 
-## Nhãn
+## Gắn nhãn {#nhan}
 
-Gõ tên nhãn vào ô *Thêm nhãn...* để tạo mới, hoặc bấm nhãn gợi ý bên dưới để dùng nhãn có sẵn. Nhãn không phân biệt hoa thường, một ghi chú gắn được nhiều nhãn. Đổi tên một nhãn trùng tên nhãn khác thì hai nhãn gộp làm một.
+Gõ tên vào ô *Thêm nhãn...*, ví dụ "đức tin" hay "bài giảng tháng 3", hoặc bấm một nhãn gợi ý. Một ghi chú gắn nhiều nhãn cũng được. Viết hoa hay viết thường đều là một nhãn.
 
-Ghi chú và Sổ tay bài học dùng chung một kho nhãn.
+[Sổ tay bài học](/guide/notebook) dùng chung các nhãn này.
 
-## Trang Chủ đề
+## Xem theo chủ đề {#trang-chu-đe}
 
-Mỗi nhãn là một **Chủ đề**. Tab **Chủ đề** liệt kê chủ đề có trong chương đang đọc; **Mở trang Chủ đề đầy đủ** hiện mọi chủ đề, và trong từng chủ đề là các ghi chú cùng Sổ tay gắn với nó. Tại đây bạn đổi tên, đổi màu chủ đề, hoặc xem nhanh **Ghi chú không chủ đề** để gắn nhãn bổ sung.
+Mỗi nhãn có một trang **Chủ đề**, gom mọi ghi chú và Sổ tay đã gắn nhãn đó. Suốt tuần bạn đọc và ghi, tới lúc soạn bài thì mở chủ đề ra là thấy lại các câu đã để ý.
 
-Cách dùng hiệu quả: ghi chú tự do trong tuần và gắn chủ đề, đến lúc soạn bài thì mở trang Chủ đề để gom lại các câu đã suy gẫm, đưa vào Sổ tay.
+Tab **Chủ đề** cho thấy những chủ đề có trong chương đang đọc. Bấm **Mở trang Chủ đề đầy đủ** để xem tất cả, đổi tên hoặc đổi màu. Đổi tên một chủ đề trùng với chủ đề khác thì hai cái nhập làm một.
+
+Ghi chú nào chưa gắn nhãn nằm ở **Ghi chú không chủ đề**.

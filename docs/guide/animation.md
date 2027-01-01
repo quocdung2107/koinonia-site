@@ -1,61 +1,65 @@
 ---
 title: Hoạt cảnh & Chuyển cảnh
-description: Hoạt cảnh Vào/Ra theo bước, hiệu ứng lớp, thứ tự chạy, chuyển cảnh slide và hành động tự động.
+description: Cho chữ hiện từng dòng, thêm hiệu ứng, chọn cách slide chuyển qua nhau và để slide tự chạy.
 ---
 
 # Hoạt cảnh & Chuyển cảnh
 
-Koinonia chia chuyển động thành ba tầng, mỗi tầng một chỗ chỉnh:
+Trang này dành cho bài giảng muốn hiện từng ý, hoặc slide thông báo tự chạy trước giờ nhóm. Nếu bạn chỉ chiếu lời hát và Kinh Thánh thì có thể bỏ qua.
 
-| Tầng | Câu hỏi | Chỉnh ở |
-|---|---|---|
-| Hoạt cảnh lớp | Lớp này xuất hiện, biến mất và chuyển động thế nào? | Tab **Hoạt cảnh** |
-| Chuyển cảnh | Slide này thay slide trước ra sao? | Tab **Slide → Chuyển cảnh slide** |
-| Tự động | Không ai bấm thì điều gì xảy ra? | Tab **Slide → Tự động** |
+Chuyển cảnh giữa các slide có ở mọi chế độ. Hoạt cảnh từng lớp và phần tự động cần chế độ **Đầy đủ**.
 
-Mọi hoạt cảnh chạy trên màn hình chiếu và điện thoại, kể cả khi Windows đang tắt hiệu ứng chuyển động. Có thể tắt cho một màn (**Cài đặt Phiên → Màn hình chiếu**) hoặc cho tất cả (⋯ **→ Tắt hoạt cảnh** trong cửa sổ Điều khiển). Phần soạn hoạt cảnh có ở chế độ **Đầy đủ**.
+## Cho từng dòng hiện ra khi bấm Tiếp {#hoat-canh-cua-lop}
 
-## Hoạt cảnh của lớp
+1. Ở tab Soạn, chọn lớp chữ hoặc hình.
+2. Mở tab **Hoạt cảnh**, ở phần **Khi xuất hiện** chọn một kiểu, ví dụ mờ dần.
+3. Xem **Thứ tự chạy** ở dưới. Dòng nào đặt **Bước** sẽ chờ bạn bấm Tiếp mới hiện.
+4. Bấm **Xem trước**.
 
-Chọn một hay nhiều lớp, mở tab **Hoạt cảnh**.
+Phần **Khi biến mất** làm điều ngược lại. Hướng, thời gian và độ trễ chỉnh ngay bên cạnh. Muốn chữ bay vào từ ngoài slide, bấm **Từ ngoài khung**.
 
-**Vào và Ra.** Kiểu, hướng, thời lượng, độ trễ. **Khoảng trượt** quyết định lớp bay từ bao xa; nút **Từ ngoài khung** tính sẵn khoảng để lớp bay vào từ ngoài mép slide. Trên canvas, bóng mờ nét đứt cho thấy vị trí bắt đầu Vào và kết thúc Ra.
+## Hiệu ứng của lớp
 
-**Hiệu ứng của lớp.** Thêm nhiều hiệu ứng cho cùng một lớp, mỗi hiệu ứng chạy cùng lúc Vào, sau khi Vào xong, hoặc theo một bước trong thứ tự chạy:
+Ngoài lúc xuất hiện và biến mất, lớp còn có thể chuyển động trong khi đang nằm trên màn. Ở **Hiệu ứng của lớp**, bấm thêm và chọn:
 
-| Hiệu ứng | Ví dụ |
-|---|---|
-| **Nhấn mạnh** | Nhịp, Phóng to/thu nhỏ, Xoay, Lắc lư, Trong suốt, Đổi màu, Nháy đậm |
-| **Đường đi** | Thẳng, cung, vòng; hoặc vẽ đường bằng chuột ngay trên canvas |
-| **Dao động** | Trôi, lắc, quỹ đạo liên tục khi lớp đang hiện |
-| **Hạt rơi** | Tuyết, lá, cánh hoa… rơi từ một lớp hình |
+- Nhóm **Một lần** gồm Nhấn mạnh và Đường đi, dùng khi muốn hội chúng để ý vào một chỗ. Đường đi có thể tự vẽ bằng chuột trên slide.
+- Nhóm **Lặp** gồm Nhịp thở, Bập bềnh, Lắc, Trôi, Ken Burns, Hạt rơi và vài kiểu nữa, chạy mãi cho tới khi rời slide.
 
-Hiệu ứng có thời lượng, số lần lặp (hoặc lặp tới khi rời slide) và tự đảo chiều. Mẫu đã chỉnh lưu được để dùng lại.
+Mỗi hiệu ứng có chỗ chọn lúc bắt đầu: **Cùng lúc xuất hiện**, **Sau khi xuất hiện**, **Khi bấm Tiếp**, hoặc nối với dòng trước nó.
 
 ## Thứ tự chạy
 
-Danh sách **Thứ tự chạy** liệt kê các dòng Hiện, Ẩn và hiệu ứng của mọi lớp trên slide. Mỗi dòng có kiểu kích hoạt:
+Danh sách này cho thấy mọi thứ xảy ra trên slide, từ trên xuống. Mỗi dòng có một trong ba kiểu:
 
-- **Bước**: chờ người vận hành bấm Tiếp.
-- **Đồng thời**: chạy cùng dòng trước.
-- **Theo sau**: chạy khi dòng trước xong.
+- **Bước** chờ người vận hành bấm Tiếp.
+- **Đồng thời** chạy cùng dòng ngay trên nó.
+- **Theo sau** đợi dòng trên xong rồi chạy.
 
-Đưa dòng lên, xuống để đổi thứ tự, chèn **+ Chờ** để thêm khoảng nghỉ. **Xem trước** chạy thử ngay ở tab Soạn. Dòng của lớp đang chọn được tô sáng.
+Đổi thứ tự bằng cách đưa dòng lên hoặc xuống. Cần một khoảng nghỉ thì thêm **+ Chờ**.
 
-Khi chiếu, mỗi Màn hình chiếu nhớ bước đang dở của từng slide. Rời slide giữa chừng rồi quay lại thì chạy tiếp từ bước đó; cửa sổ Điều khiển hiện dấu `n/N` và nút **Chạy lại từ đầu**.
+Lúc chiếu, nếu bạn rời slide giữa chừng rồi quay lại, slide chạy tiếp từ bước đang dở. Cửa sổ Điều khiển hiện số bước như `2/5` và có nút **Chạy lại từ đầu**.
 
-## Chuyển cảnh slide
+## Chuyển từ slide này sang slide kia {#chuyen-canh-slide}
 
-Sáu kiểu: **Cắt thẳng**, **Mờ chéo**, **Qua màu**, **Trượt**, **Quét**, **Phóng to**, kèm hướng, thời lượng và màu (với Qua màu). **Lớp cũ vẫn chạy hoạt cảnh ra riêng** cho phép hoạt cảnh Ra của từng lớp chạy cùng lúc với chuyển cảnh.
+Phiên mới dùng **Chuyển ngay**, tức là đổi slide tức thì. Đổi cho cả Phiên ở **Cài đặt Phiên → Cài đặt mặc định → Chuyển slide của Phiên**.
 
-Chuyển cảnh mặc định của cả Phiên đặt ở **Cài đặt Phiên → Cài đặt mặc định → Chuyển slide của Phiên**; Phiên mới dùng **Chuyển ngay**; slide không tự chọn sẽ theo mặc định đó. **Áp cho N slide đang chọn** đặt cùng lúc cho nhiều slide.
+Một slide muốn khác thì chọn ở tab **Slide → Chuyển cảnh slide**: **Cắt thẳng**, **Mờ chéo**, **Qua màu**, **Trượt**, **Quét** hoặc **Phóng to**. Với lời hát, mờ chéo ngắn thường dễ chịu nhất cho người đang hát.
 
-## Tự động
+## Để slide tự chạy {#tu-đong}
 
-Mục **Tự động** gồm các hành động dạng *điều kiện → hành động*. Điều kiện là **Sau N giây**, **Khi đồng hồ hết** hoặc **Khi video hết**. Hành động là **Tiếp**, **Tới slide…**, **Về đầu**, **Dừng tự động**, **Đồng hồ bắt đầu** hoặc **Âm thanh** (phát, dừng ngay, giảm dần rồi dừng một clip, kèm âm lượng và thời gian fade).
+Hợp với slide thông báo chiếu vòng trước giờ nhóm. Ở tab **Slide → Tự động**, bạn đặt điều kiện và việc cần làm:
 
-Các hành động "Sau N giây" chạy nối tiếp nhau thành chuỗi. **Bắt đầu** chọn **Tự động khi vào slide** hoặc **Thủ công** (người vận hành bấm **Bắt đầu tự động** trên cửa sổ Điều khiển). Bấm Tiếp tay sẽ huỷ chuỗi đang chờ; Ẩn hình Màn hình chính tạm dừng tự động. Nút Xoá **Tất cả** (Esc) trên cửa sổ Điều khiển dừng cả tự động và đồng hồ.
+- Khi nào: **Sau N giây**, **Khi đồng hồ hết** hoặc **Khi video hết**.
+- Làm gì: sang slide kế, nhảy tới một slide, về đầu, bật đồng hồ, hoặc phát, dừng âm thanh.
 
-Đồng hồ dùng cho hành động tự động được tạo ở **Cài đặt Phiên → Cài đặt mặc định → Đồng hồ của Phiên**, và hiện ở cột Nguồn của cửa sổ Điều khiển.
+Slide có thể tự chạy ngay khi vào, hoặc đợi bạn bấm ở cửa sổ Điều khiển (**Thủ công (bấm nút ở Điều khiển)**). Đang tự chạy mà bạn bấm Tiếp thì nó nhường cho bạn. Phím Esc dừng hết, kể cả đồng hồ.
 
-Muốn cả một bài hát chạy theo nhạc, dùng [Kịch bản chạy theo Nhóm](/guide/group-playback) thay vì đặt tự động cho từng slide.
+Đồng hồ đếm ngược tạo ở **Cài đặt Phiên → Cài đặt mặc định → Đồng hồ của Phiên**.
+
+Còn nếu muốn cả bài hát tự sang slide theo nhạc, xem [Chạy theo Nhóm](/guide/group-playback), đỡ phải đặt giờ cho từng slide.
+
+## Tắt hết chuyển động
+
+Máy yếu, hoặc có người xem dễ chóng mặt: tắt hoạt cảnh cho một màn ở **Cài đặt Phiên → Màn hình chiếu**, hoặc tắt cho mọi màn bằng ⋯ → **Tắt hoạt cảnh** ở cửa sổ Điều khiển.
+
+Nếu hoạt cảnh không chạy, kiểm tra hai chỗ đó trước. Việc Windows tắt hiệu ứng chuyển động không ảnh hưởng tới Koinonia.

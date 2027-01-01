@@ -1,72 +1,69 @@
 ---
 title: Studio
-description: Studio in Koinonia 3.4.0, the slide tree, the zoomable canvas, the four editing tabs and the main actions.
-sourceHash: "4c9eaefe96"
+description: Make slides, arrange the service and edit text, pictures and backgrounds in the Studio tab of Koinonia 3.4.0.
+sourceHash: "5405f9d75e"
 ---
 
 # Studio
 
-**Studio** is where you build and arrange slides. The app opens here every time it starts.
+**Studio** is where you make slides and put them in the order of the service. Koinonia opens here.
 
-![Studio: the slide tree, the canvas and the editing column](/images/3.4/en/03-soan.webp)
+![Studio: the slide list on the left, the slide being edited in the middle, the editing panel on the right](/images/3.4/en/03-soan.webp)
 
 ## Toolbar
 
-| Area | Buttons |
-|---|---|
-| Left | Show/hide the slide tree · **File** menu (**Save to Saved slides**, **Apply Model**) · **Undo** (Ctrl+Z) · **Redo** (Ctrl+Shift+Z) |
-| Center | **+ Add content**: Bible, Bulk import, PowerPoint, Group package |
-| Right | **Remote Control** (with the number of devices waiting for approval) · **Sync** while presenting · **?** (shortcuts, first five steps) · **Session settings** |
+The big button in the middle, **+ Add content**, brings Bible verses, songs, sermons or a PowerPoint file into the session. [Adding content](/guide/content) covers it in detail.
 
-## Left column: the slide tree
+On the left are a button that hides the slide list, the **File** menu for saving and reusing slides, **Undo** (Ctrl+Z) and **Redo** (Ctrl+Shift+Z).
 
-The tree shows the Groups and the slides in them, with **Not in any group** at the end. The buttons above it act on what you have selected: add to a group, move up or down, hide, delete; the rest are under ⋯. See [Groups & Group Locks](/guide/groups) for details.
+On the right are **Remote Control** for phones, **?** for the list of shortcuts, and **Session settings**. While you are presenting, **Sync** appears there as well.
 
-Two quick ways to make a slide are at the bottom of the column: **Layout slide** and **Blank slide**.
+## Left column: the slide list {#left-column-the-slide-tree}
 
-Click to select one item, Ctrl to add or remove, Shift to select a range. Dragging an item inside the selection drags the whole block. Cut, copy and paste slides or whole Groups with Ctrl+X, Ctrl+C and Ctrl+V; cutting and pasting moves them.
+Slides are listed by Group. Slides without a Group are at the bottom, under **Not in any group**. Drag to change the order.
 
-**Show Flat list (true order)** shows the exact order that Next and Previous will follow. **Check all** measures every slide again and marks those whose text still overflows.
+The row of buttons above the list acts on the slide or Group you have selected: duplicate, move up, move down, hide or show, delete. The rest are under ⋯. Hold Ctrl to select several one by one, or Shift to select a range.
 
-## Canvas
+Ctrl+X, Ctrl+C and Ctrl+V work on slides and on whole Groups. Cut and paste to move something.
 
-The canvas shows the selected slide in its true aspect ratio. Click a layer to select it, drag to move it (guides appear near edges and centers; hold Alt to turn them off), and double-click a text layer to edit the text in place.
+Two buttons at the bottom make new slides. **Layout slide** comes with text boxes in place; **Blank slide** is empty.
 
-| Action | How |
-|---|---|
-| Zoom | Ctrl + scroll, pinch on a touchpad, or Ctrl + `=` / `−`; from 10% to 400% |
-| Fit to window | Ctrl + 0, or double-click the area outside the slide |
-| Pan | Scroll (vertical), Shift + scroll (horizontal), the **Hand** tool (H), hold Space, or the middle mouse button |
-| Back to selecting | **Select** (V) |
-| Area outside the slide | **Off-canvas** dims the layers that sit outside the slide, so you can place layers waiting to fly in. Turn it off to see exactly what the screen shows |
+Three small icons above the list are worth knowing:
 
-A selected layer has eight resize handles and one rotation handle; Shift keeps proportions while resizing and snaps to 15° steps while rotating. Each drag is one Undo step.
+- **Show Flat list (true order)** shows exactly what Next will do when you present.
+- **Check all** finds slides whose text doesn't fit.
+- **Detailed view** shows a thumbnail of each slide.
 
-The bar above the canvas acts on the selected layers: **Align** (align and distribute), **Order** (bring forward, send backward), **Group / Ungroup**, **Duplicate**, **Delete**, **Deselect**.
+## The middle: the slide you're editing {#canvas}
+
+Click a block of text or a picture to select it, and drag to move it. Double-click text to edit it in place. Guide lines appear near the edges and center of the slide to help you line things up. Hold Alt if you don't want them to pull.
+
+A selected box has eight handles for resizing and one for rotating. Hold Shift to keep the proportions while resizing, or to rotate in steps of 15°.
+
+Zoom with Ctrl and the mouse wheel, or pinch on a touchpad. Ctrl+0 fits the slide to the view. Hold Space and drag to pan.
+
+The buttons above the slide act on the selected layers: **Align**, **Order**, **Group**, **Duplicate** and **Delete**. Turn off **Off-canvas** in the bottom bar to see the slide as it will look on screen, without the parts that stick out.
 
 ## Right column: four tabs
 
-| Tab | Contents |
-|---|---|
-| **Slide** | Name, notes, frame; the slide's layout and theme; background (color, image, video, animated background); transition; automation |
-| **Layers** | List of layers: add text, images, video, shapes; show/hide; lock; rename (double-click); select as on the canvas |
-| **Format** | Content, text, fill and border, position and size of the selected layer |
-| **Animate** | Enter/Exit animations, layer effects, the run order of steps (Full mode) |
+**Slide** changes the whole page: name, notes, layout, theme, background and transition. What you type under **Notes** appears on the [Stage screen](/guide/remote#ban-nhac-va-san-khau) for the speaker. The congregation doesn't see it.
 
-The Format tab is available only when a layer is selected. Select several layers to edit them in one panel; a field showing **Mixed** means the layers differ, and editing it applies the value to all of them.
+**Layers** lists everything on the slide, and it's where you add text, pictures, video and shapes.
 
-More detail: [Layers & Format](/guide/slides), [Animations & Transitions](/guide/animation), [Animated backgrounds](/guide/backgrounds).
+**Format** sets the font, size, color, border and position of the selected layer. It is grayed out until you select one. See [Layers & Format](/guide/slides).
 
-## Draft and Sync
+**Animate** makes text and shapes appear step by step (Full mode). See [Animations & Transitions](/guide/animation).
 
-While you are presenting, the screens read the **live copy** and Studio is a draft: you can edit freely and the congregation sees nothing change. The **Sync** button shows a dot when there are changes that have not been sent; click it to send the draft to every screen. Show control has the same button.
+## Editing while you present {#draft-and-sync}
 
-No key in Studio sends a slide to the screens except **Ctrl+Enter**, which shows the selected slide.
+Edit as much as you like; the congregation sees none of it. While you are presenting, Studio is a draft. When there are changes the screen doesn't have yet, **Sync** shows a dot. Click it and the screen updates.
 
-## Copying layers and formatting
+In Studio, only **Ctrl+Enter** puts the selected slide on screen. No other key moves the show.
 
-- **Ctrl+C, Ctrl+V** on a layer: you can paste it into another slide. With several slides selected, it is pasted into all of them.
-- **Copy format** copies the style of a layer, or of the whole slide when no layer is selected; **Paste format** applies it to what you have selected.
-- The arrow keys nudge a layer by 1 px; hold Shift for 10 px.
+## Copying a style to other slides {#copying-layers-and-formatting}
 
-The full list is under the **?** button in the toolbar.
+When one slide looks right and you want others to match, select it, press Ctrl+Shift+C, select the other slides and press Ctrl+Shift+V. It works for a single block of text too.
+
+To copy a text block or picture itself, use Ctrl+C and Ctrl+V. If several slides are selected when you paste, each of them gets it.
+
+Arrow keys move the selected layer by 1 px, or by 10 px with Shift. The **?** button has the full list of keys.

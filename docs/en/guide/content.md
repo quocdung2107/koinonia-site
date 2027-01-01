@@ -1,66 +1,77 @@
 ---
 title: Adding content
-description: Generate slides from Bible verses, songs, long text, PowerPoint and Group packages, with a Preview dialog before you create them.
-sourceHash: "958c34fcb3"
+description: Bring Bible verses, songs, sermons and PowerPoint files into a session, and preview the slides before you create them.
+sourceHash: "f9ba11b5d0"
 ---
 
 # Adding content
 
-All content enters a session through one place: the **+ Add content** button in Studio. The drawer has four tabs: **Bible**, **Bulk import**, **PowerPoint** and **Group package**.
+In Studio, click **+ Add content**. The panel has tabs for **Bible**, **Bulk import** and **PowerPoint**, plus **Group package** in Full mode.
 
-Generated slides use the design (layouts and theme) the session has chosen for that type of content. See [Design](/guide/design).
+New slides take the colors, fonts and layout of the [design](/guide/design) the session is using.
 
 ## Bible {#kinh-thanh}
 
-This tab shows the verses selected in the Bible tab as a tree of Translation → Book → Chapter, which you can reorder with the up and down buttons. You can generate at any level: **Generate all**, or the generate icon on a translation, book or chapter . By default each verse gets its own slide; to put several on one slide, change **Scripture display** in the [theme](/guide/design#chu-de). Verses already generated show how many slides they have.
+First go to the Bible tab in the title bar and click the verses you want. Back in Studio, open **+ Add content → Bible**. Your verses are there, sorted by translation, book and chapter.
 
-Slides made from a study notebook do not need this tab; see [Study notebook](/guide/notebook).
+Click **Generate all** to make slides for every verse. For one chapter only, click the icon in that chapter's row.
+
+Each verse gets its own slide. To put several on one slide, change **Scripture display** in the [theme](/guide/design#chu-de).
 
 ## Bulk import {#nhap-hang-loat}
 
-Paste a long block of text and choose the **Content type**: Song, Sermon, Scripture or Text.
+This tab takes a long piece of text and splits it into slides. Choose the **Content type** first, because each type is split in its own way.
 
-**Songs.** Paste the lyrics with a blank line between sections. Label a section at its start if you like: `[Chorus]`, `Verse 2:`. Koinonia recognises verses, choruses, pre-choruses, bridges, intros and endings. If the song is already in the [Collection](/guide/songs), search for it by title or lyrics; if it is new, **Save to Collection** so you never have to type it again.
+### Songs
 
-| Option | What it does |
-|---|---|
-| Song title, Author / source | Used for the cover slide and the Group name |
-| **Singing order** | For example `V1 C V2 C B C`; leave it empty to follow the written order; **Suggest** inserts the chorus after every verse |
-| **Add a cover slide**, **Add an ending slide** | First and last slides of the song |
-| **Max lines per slide** | Limits the number of lines on a slide |
-| **Join lines into continuous text** | Removes the line breaks in the lyrics and splits each section into slides of roughly equal length (on by default) |
-| **Show section labels on slides** | Shows "Chorus", "Verse 1" and so on (off by default) |
-| **Remove chords** | Strips chords from lyrics copied from a chord sheet |
+If the song is in the [Collection](/guide/songs), type its title or a line from it. If not, paste the lyrics with a blank line between sections:
 
-**Text and sermons.** Each passage between two `---` marks becomes a slide, in the same order. **Remove blank lines**, **Remove line breaks** and **Format Bible text** help clean up text pasted from elsewhere.
+```
+Verse 1:
+Morning by morning we lift up our song
+Thanking the Lord who has loved us so long
 
-Click **Create Slides** to generate right away, or **Preview…** to adjust first.
+Chorus:
+Praise Him forever, praise Him today
+His love for His children will not pass away
+```
+
+Koinonia understands labels such as `Verse 2:`, `[Chorus]` or `Bridge:`. A section with no label counts as a verse. Lyrics copied from a chord site may still have chords in them; the slides show only the words.
+
+You don't need to paste a repeated chorus again. In **Singing order**, type something like `V1 C V2 C B C`, where V is a verse, C the chorus and B the bridge. **Suggest** puts the chorus after each verse for you.
+
+You can also add a cover and an ending slide, limit the number of lines per slide and show section labels. **Join lines into continuous text** is on to begin with and divides the lyrics into slides of roughly equal length. Turn it off to keep the line breaks as you pasted them.
+
+### Text and sermons
+
+Type `---` where a new slide should start. Text pasted from elsewhere often has extra blank lines or breaks in odd places. **Remove blank lines** and **Remove line breaks** clean that up.
+
+A long sermon with headings and many Bible verses is better written in a [Study notebook](/guide/notebook), which divides it into slides more neatly.
 
 ### Editing and regenerating
 
-Songs and bulk-imported text remember their source. Select the song's Group and use **Edit lyrics & regenerate** (songs) or **Edit & regenerate**: the drawer reopens with the exact text you entered. When you are done, click **Regenerate** to replace the old slides in place. If some slides were edited by hand, the app asks whether to **Keep edited slides** or **Overwrite all**.
+If you spot a mistake after creating the slides, select the song's Group in the slide list and use **Edit lyrics & regenerate** for songs or **Edit & regenerate** for other text. The text you pasted comes back. Fix it, regenerate, and the old slides are replaced where they are.
 
-## The Preview dialog
+If you had changed some of those slides by hand, the app asks whether to **Keep edited slides** or **Overwrite all**.
 
-**Preview** (in Bulk import and in the verse tree) shows every slide about to be created before anything is written to the session.
+## Preview {#the-preview-dialog}
 
-- **Font size for this run**: adjust the text size of each box for this run only; the layout in the library does not change. **Use layout** restores the original size.
-- **Parts**: at the start of each section, increase or decrease the number of slides that section is split into.
-- The **Shrunk** and **Overflow** badges show which slides had to shrink their text or still do not fit; **Show only slides to check** filters to those slides.
-- For songs, maximum lines, joined lines and section labels can be adjusted right in the dialog.
+Click **Preview…** to see all the slides before they are made. Here you can adjust:
 
-**Create N slides** uses exactly what is on display. For bulk import, your adjustments are remembered for the next **Regenerate**.
+- **Font size for this run** changes the text size for this batch only. Your design stays as it is.
+- **Parts** splits a verse or section over more slides, or fewer.
+- **Show only slides to check** leaves just the slides whose text was shrunk or still doesn't fit.
 
-## PowerPoint
+When it looks right, click the **Create … slides** button at the bottom.
 
-The **PowerPoint** tab reads a `.pptx` file into editable Koinonia slides, in a new Group named after the file. A preview grid lets you tick the slides to import.
+## PowerPoint {#powerpoint}
 
-Kept: text and its formatting, images, freeform and preset shapes (as shape layers whose color, border and gradient you can edit), backgrounds, transitions, stepped Enter/Exit animations, emphasis, motion paths, automatic slide timing and notes.
+Choose a `.pptx` file, tick the slides you want and import them. They go into a new Group named after the file, and you can edit their text and colors like any other slide.
 
-Not imported yet: video, audio, SmartArt, charts, WordArt, and emf/wmf/tiff images.
+Text, pictures, shapes, backgrounds, transitions and most animations come across. **Video, sound, SmartArt, charts and WordArt do not**, so you'll need to add those again.
 
-Each slide and the file as a whole get a three-level report: **Exact**, **Approximate** (for example, Arial, Calibri and Times are replaced with the closest Noto font) and **Skipped**. Read the report before you click **Import N slides** so you know what to adjust.
+Microsoft fonts such as Arial and Calibri are replaced with similar ones. Check the report on each slide before importing: **Exact** matches the original, **Approximate** deserves a look, and **Skipped** lists what could not be brought in.
 
 ## Group package
 
-The **Group package** tab imports a `.kgroup` file (Groups with their slides, images, scripts, music and Outputs) into the open session (**Full** mode). See [Groups & Group Locks](/guide/groups#goi-nhom-kgroup).
+This opens a `.kgroup` file someone sent you: a few Groups of slides with their pictures, music and scripts. See [Groups & Group Locks](/guide/groups#goi-nhom-kgroup).

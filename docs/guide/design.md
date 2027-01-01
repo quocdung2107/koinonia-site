@@ -1,84 +1,87 @@
 ---
 title: Thiết kế
-description: "Bộ dựng sẵn, bố cục, chủ đề, kiểu chữ, cách hiện Kinh Thánh, áp và cập nhật slide."
+description: Chọn bộ dựng sẵn cho buổi nhóm, chỉnh màu, phông, cách xếp chữ và cập nhật những slide đã làm.
 ---
 
 # Thiết kế
 
+Tab **Thiết kế** quyết định slide của bạn trông ra sao: nền gì, phông nào, chữ nằm ở đâu.
+
 ![Tab Thiết kế với các bộ dựng sẵn theo mùa lễ và sắc màu](/images/3.4/vi/04-bo-dung-san.webp)
 
-## Bắt đầu từ bộ dựng sẵn
+## Chọn một bộ có sẵn {#bat-đau-tu-bo-dung-san}
 
-Tab **Thiết kế** có 13 bộ **Của Koinonia**: Giáng Sinh, Năm mới, Phục Sinh, Thập tự, Tình yêu, Bình an, Hy vọng và sáu bộ theo sắc màu. Mỗi bộ có đủ trang cho bài hát, Kinh Thánh, bài giảng và văn bản. Muốn thay nền, thư viện có 73 ảnh nền dùng được ngay.
+Nếu bạn mới dùng thì chỉ cần làm đúng việc này. Bấm **Bộ dựng sẵn…**, chọn một trong 13 bộ: Giáng Sinh, Năm mới, Phục Sinh, Thập tự, Tình yêu, Bình an, Hy vọng, hoặc một trong sáu bộ theo sắc màu. Từ đó bài hát, Kinh Thánh, bài giảng và văn bản trong Phiên đều theo bộ ấy.
 
-Phần còn lại của trang này dành cho người muốn tự chỉnh.
+Slide đã có chưa đổi ngay. Muốn đổi luôn, bấm nút **Cập nhật … slide** hiện ra trong trang Thiết kế.
 
-## Bố cục và Chủ đề
+Muốn giữ bộ đó mà thay nền thì chọn một trong 73 ảnh có sẵn.
 
-Koinonia tách hình thức của slide thành hai phần độc lập:
+Phần dưới đây dành cho ai muốn tự chỉnh.
 
-| | **Bố cục** | **Chủ đề** |
-|---|---|---|
-| Quyết định | Vị trí, kích thước và cỡ chữ của từng ô (tiêu đề, nội dung, tham chiếu…) | Màu, phông, kiểu chữ, nền, lớp phủ màu, logo |
-| Theo tỉ lệ khung | Mỗi bố cục có biến thể cho 16:9, 4:3… | Không phụ thuộc tỉ lệ |
-| Ví dụ | "Bìa bài hát — vạch nhấn", "Câu Kinh Thánh trong bài giảng" | "Tối ấm", "Giáng Sinh" |
+## Bố cục và chủ đề {#bo-cuc-va-chu-đe}
 
-Một **Bộ thiết kế** gom bố cục cho từng loại trang của một loại nội dung (bìa, nội dung, câu Kinh Thánh, kết…) cùng một chủ đề. Ví dụ Bộ thiết kế cho Bài hát gồm bố cục bìa, bố cục lời và bố cục kết.
+Koinonia để hai thứ này riêng ra:
 
-## Nguyên tắc: slide giữ bản chụp
+- **Bố cục** là chỗ đặt chữ: tiêu đề ở đâu, lời hát ở đâu, cỡ chữ bao nhiêu.
+- **Chủ đề** là vẻ ngoài: màu, phông, nền, logo.
 
-Khi một slide được sinh hoặc được áp thiết kế, nó chép bố cục và chủ đề vào chính nó. Sửa chủ đề hay bố cục trong thư viện **không** tự đổi slide đã có; chỉ slide sinh sau mới theo bản mới. Muốn cập nhật slide cũ, bạn chủ động **Áp** hoặc **Sinh lại**. Nhờ vậy sửa thiết kế cho tuần sau không làm xáo trộn Phiên tuần trước.
+Nhờ vậy bạn đổi nền Giáng Sinh sang nền Năm mới mà chữ vẫn nằm yên chỗ cũ, hoặc dời chữ xuống dưới mà không đụng tới màu.
 
-## Trang Thiết kế
+Một **Bộ thiết kế** là một chủ đề đi cùng bố cục cho từng loại trang. Ví dụ bộ dành cho bài hát có trang bìa, trang lời và trang kết.
 
-Mở bằng tab **Thiết kế** trên thanh tiêu đề. Cột trái có **Bộ thiết kế** và **Thành phần** (gồm **Bố cục** và **Chủ đề**), mỗi nhóm có nút tạo mới. Chọn một mục để sửa ở vùng chính. Nút **Nâng cao** hiện thêm lề, tỉ lệ khung, co chữ và kiểu dòng.
+## Sửa thiết kế không làm hỏng slide cũ {#nguyen-tac-slide-giu-ban-chup}
 
-Mọi thay đổi **lưu tự động**, có Hoàn tác, Làm lại và **Về bản lúc mở**. Mục đang được Phiên dùng có dòng báo phạm vi: sửa chỉ áp cho slide sinh sau, kèm nút **Cập nhật slide…** nếu bạn muốn đổi cả slide đã có, hoặc **Nhân bản để sửa riêng**. Bố cục và chủ đề dựng sẵn không sửa trực tiếp; nhân bản để có bản của bạn.
+Slide giữ nguyên vẻ của nó từ lúc được tạo. Hôm nay bạn đổi chủ đề sang màu khác thì slide tuần trước vẫn như cũ, chỉ slide tạo sau mới theo màu mới.
+
+Khi muốn đổi cả slide đã có, bạn bấm **Cập nhật … slide**, hoặc mở tab **Slide** ở cột phải và bấm **Áp…**.
+
+## Sửa trong trang Thiết kế {#trang-thiet-ke}
+
+Cột trái là danh sách bộ thiết kế, bố cục và chủ đề. Chọn một mục, sửa ở giữa màn hình. Mọi thay đổi tự lưu, làm sai thì bấm Hoàn tác hoặc **Về bản lúc mở**.
+
+Cứ sửa thẳng vào các mẫu của Koinonia cũng được. Ngay khi bạn đổi thứ gì đó, ứng dụng tạo ra một bản của bạn, còn mẫu gốc vẫn nguyên.
+
+Nút **Nâng cao** (chế độ Đầy đủ) mở thêm phần lề, tỉ lệ khung, co chữ và kiểu dòng.
 
 ### Chủ đề {#chu-de}
 
-- **Màu**: chữ, nền, nhấn, phụ.
-- **Font**: phông tiêu đề và phông nội dung, có **Cặp gợi ý**. Kho có 85 họ phông đi kèm.
-- **Kiểu chữ**: Cấp 1 tới Cấp 4, Văn bản, Gạch đầu dòng, Trích dẫn, Câu Kinh Thánh, Địa chỉ Kinh Thánh, Ghi chú, Nhấn mạnh; mỗi kiểu có phông, giãn dòng, giãn chữ, màu, đậm, nghiêng, viết hoa và hiệu ứng (đổ bóng, viền chữ, nền khung).
-- **Nền**: màu, ảnh (cách hiển thị), lớp phủ màu và độ đậm, nền động, logo.
-- **Cách hiện Kinh Thánh**: mỗi câu một trang hay dồn nhiều câu, số câu thường hay chỉ số trên, chỗ ghi địa chỉ, tên sách đầy đủ hay viết tắt. Áp cho slide Kinh Thánh, Sổ tay và Ghi trực tiếp.
-- **Bố cục hợp với chủ đề này**: gợi ý để hộp chọn bố cục xếp lên trước.
+- **Màu:** chọn màu cho chữ, nền, màu nhấn và màu phụ.
+- **Font:** một phông cho tiêu đề, một phông cho nội dung. Không biết chọn phông nào đi với nhau thì xem **Cặp gợi ý**. Có 85 họ phông đi kèm ứng dụng.
+- **Kiểu chữ:** chỉnh riêng cho câu Kinh Thánh, địa chỉ câu, trích dẫn, gạch đầu dòng và các loại dòng khác.
+- **Nền:** màu, ảnh, lớp phủ màu, [nền động](/guide/backgrounds) và logo hội thánh.
+- **Cách hiện Kinh Thánh:** một câu hay nhiều câu một slide, số câu viết thường hay viết nhỏ phía trên, địa chỉ đặt ở đâu, tên sách đầy đủ hay viết tắt.
 
-Chủ đề không chứa cỡ chữ. Cỡ chữ thuộc về bố cục.
+Không thấy cỡ chữ ở đây là đúng. Cỡ chữ nằm bên bố cục.
 
 ### Bố cục
 
-Trình thiết kế bố cục đặt các ô theo vai trò (Tiêu đề, Phụ đề, Đề mục, Nội dung, Lời bài hát, Câu Kinh Thánh, Tham chiếu, Nhãn đoạn, Tác giả, Người giảng, Ngày) và cỡ chữ của từng ô. Mỗi ô là vùng chứa: một ô nội dung có thể chứa nhiều dòng với kiểu chữ khác nhau. Chữ quá dài sẽ được co tối đa tới 80% cỡ gốc rồi chia sang slide sau, ưu tiên chia ở cuối câu hoặc dấu phẩy.
+Mỗi ô trên bố cục có một việc: tiêu đề, lời bài hát, câu Kinh Thánh, địa chỉ câu. Kéo ô để dời, đổi cỡ chữ của từng ô. Khi tạo slide, chữ dài quá được thu lại, nhỏ nhất còn 80%, rồi mới chia sang slide sau. Ứng dụng ưu tiên ngắt ở cuối câu hoặc chỗ có dấu phẩy.
 
-Bố cục có thể có biến thể cho từng tỉ lệ khung. Nếu chưa có biến thể cho khung đang dùng, Koinonia báo ngay và tạm co giãn biến thể sẵn có.
+Hội thánh vừa có máy chiếu 16:9 vừa có máy 4:3 thì nên làm một cách xếp riêng cho mỗi khung. Nếu chưa làm, Koinonia tạm co giãn cách xếp đang có và báo cho bạn biết.
 
 ### Bộ thiết kế {#bo-thiet-ke}
 
-Chọn một Bộ thiết kế để xem mọi loại trang dưới một chủ đề. Bấm một ô để phóng to, nhấp đúp để sửa bố cục của loại trang đó, **Đổi bố cục…** để chọn bố cục khác.
+Mở một bộ, bạn thấy mọi loại trang của nó cạnh nhau. Bấm vào một trang để xem to, bấm đúp để sửa, hoặc dùng **Đổi bố cục…** để thay cách xếp khác.
 
-## Gán thiết kế cho Phiên
+## Dùng thiết kế nào cho Phiên nào {#gan-thiet-ke-cho-phien}
 
-Trong **Cài đặt Phiên → Cài đặt mặc định**: **Chủ đề mặc định** của Phiên, **Bố cục mặc định theo loại trang**, và Bộ thiết kế cho từng loại nội dung (Kinh Thánh, Bài hát, Bài giảng, Văn bản). Lựa chọn **Mặc định của app** dùng bố cục dựng sẵn với chủ đề của Phiên. Ô chọn Bộ thiết kế cũng có sẵn trong ngăn **Thêm nội dung** và ở chế độ **Tạo slide** của Sổ tay, để đổi ngay lúc sinh.
+Bấm **Dùng cho Phiên** ở bộ bạn thích. Cần mỗi loại nội dung một kiểu thì vào **Cài đặt Phiên → Cài đặt mặc định** chọn riêng cho bài hát, Kinh Thánh, bài giảng và văn bản.
 
-Đổi Bộ thiết kế của Phiên không đổi slide đã có. Khi bộ đang chọn khác lần sinh trước, hộp sinh lại sẽ nhắc.
+Lúc thêm nội dung cũng có ô chọn bộ thiết kế, tiện khi chỉ muốn đổi kiểu cho một lần tạo slide.
 
-## Áp lên slide có sẵn
+## Đổi kiểu cho slide đã có {#ap-len-slide-co-san}
 
-Ở tab Soạn, cột phải, tab **Slide**, mục **Thiết kế** cho chọn bố cục (hộp xem trước bằng chữ và chủ đề của chính slide đó) và chủ đề. Nút **Áp…** hỏi phạm vi:
+Ở tab Soạn, chọn slide, mở tab **Slide** ở cột phải rồi chọn bố cục hoặc chủ đề khác. Nút **Áp…** hỏi bạn muốn đổi slide này, các slide đang chọn, cả Nhóm, hay mọi slide cùng loại trong Phiên.
 
-- Slide này
-- Các slide đang chọn
-- Cả nhóm chứa slide này
-- Mọi slide cùng loại nội dung và cùng vai trò trong Phiên
+Đánh dấu **Giữ chỉnh tay** nếu không muốn mất những chỗ đã tự sửa. Chữ và ảnh bạn tự thêm thì luôn được giữ.
 
-Tuỳ chọn **Giữ chỉnh tay** giữ lại những gì bạn đã sửa tay trên slide (màu chữ, cỡ chữ của một lớp…). Áp bố cục chỉ dời các ô theo vai trò; lớp bạn tự thêm được giữ nguyên.
+## Lỡ chỉnh tay rồi muốn về như cũ {#chinh-tay-va-quay-ve}
 
-## Chỉnh tay và quay về
+Lớp nào bạn đã đổi cỡ, màu hay phông thì có dòng **Đã chỉnh tay, khác bố cục/chủ đề**. Bấm **Về theo bố cục/chủ đề** là nó trở lại như lúc mới tạo.
 
-Sửa tay một lớp sinh từ thiết kế (đổi cỡ, màu, phông) sẽ đánh dấu lớp đó **Đã chỉnh tay, khác bố cục/theme**. Nút **Về theo bố cục/theme** bỏ phần chỉnh tay; **Theo chủ đề** và **Theo bố cục** bỏ riêng giá trị kiểu chữ hoặc cỡ chữ.
+Xoá nhầm một ô, chẳng hạn địa chỉ câu Kinh Thánh: mở tab **Slide**, tìm mục **Nội dung của slide**, bấm **Hiện lại**.
 
-Xoá nhầm một ô sinh từ bố cục (ví dụ địa chỉ câu) thì vào tab **Slide → Nội dung của slide**, bấm **Hiện lại**.
+## Giữ lại cách xếp bạn vừa làm {#luu-bo-cuc-tu-mot-slide}
 
-## Lưu bố cục từ một slide
-
-Đã xếp một slide ưng ý bằng tay? Trong hộp chọn bố cục, **+ Lưu bố cục này** lưu vị trí các lớp thành bố cục dùng lại được (không lưu chữ). **Lưu làm biến thể cho khung …** thêm cách xếp đó làm biến thể tỉ lệ khung của một bố cục có sẵn.
+Xếp tay được một slide ưng ý, bạn mở hộp chọn bố cục và bấm **+ Lưu bố cục này**. Lần sau nó có trong danh sách như mọi bố cục khác. Chỉ vị trí và cỡ chữ được lưu, không lưu chữ trên slide.

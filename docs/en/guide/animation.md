@@ -1,62 +1,66 @@
 ---
 title: Animations & Transitions
-description: Stepped Enter/Exit animations, layer effects, run order, slide transitions and automatic actions.
-sourceHash: "caba0b880a"
+description: Bring text in line by line, add effects, choose how slides change and let slides run by themselves.
+sourceHash: "3a10b7bc25"
 ---
 
 # Animations & Transitions
 
-Koinonia divides motion into three levels, each edited in its own place:
+This page is for sermons where points appear one at a time, or announcement slides that run by themselves before the service. If you only show lyrics and Scripture, you can skip it.
 
-| Level | The question | Edit it in |
-|---|---|---|
-| Layer animation | How does this layer appear, disappear and move? | The **Animate** tab |
-| Transition | How does this slide replace the previous one? | The **Slide → Slide transition** section |
-| Automation | What happens when nobody presses anything? | The **Slide → Automation** section |
+Transitions between slides are available in both modes. Layer animations and automation need **Full** mode.
 
-All animations run on outputs and on phones, even when animation effects are turned off in Windows. You can turn them off for one output (**Session settings → Output**) or for all of them (⋯ **→ Turn animations off** in Show control). Animation editing is available in **Full** mode.
+## Show lines one at a time {#layer-animation}
 
-## Layer animation
+1. In Studio, select the text or shape layer.
+2. Open the **Animate** tab. Under **On enter**, choose an effect such as a fade.
+3. Look at **Run order** below. Lines set to **Step** wait for you to press Next.
+4. Click **Preview**.
 
-Select one or more layers and open the **Animate** tab.
+**On exit** does the reverse. Direction, duration and delay are next to each effect. To make text fly in from outside the slide, click **From off-canvas**.
 
-**Enter and Exit.** Style, direction, duration and delay. **Slide distance** decides how far the layer travels; the **From off-canvas** button works out the distance so the layer flies in from outside the slide. On the canvas, a dashed ghost shows where Enter starts and Exit ends.
+## Layer effects
 
-**Layer effects.** Add several effects to the same layer. Each one can run together with Enter, after Enter finishes, or as a step in the run order:
+A layer can also move while it's on screen. Under **Layer effects**, add one of these:
 
-| Effect | Examples |
-|---|---|
-| **Emphasis** | Pulse, Grow/Shrink, Spin, Teeter, Transparency, Color change, Bold flash |
-| **Motion path** | Line, arc, loop; or draw the path with the mouse right on the canvas |
-| **Continuous motion** | Drifting, swaying or orbiting for as long as the layer is shown |
-| **Falling particles** | Snow, leaves, petals and more, falling from a shape layer |
+- **One-shot** effects are Emphasis and Motion path. Use them to draw attention to something. You can draw a motion path with the mouse on the slide.
+- **Looping** effects include Breathe, Bob, Sway, Drift, Ken Burns and Falling particles. They run until you leave the slide.
 
-Effects have a duration, a number of repeats (or repeat until the end of the slide) and auto-reverse. You can save an adjusted preset and use it again.
+Each effect has a start setting: **With enter**, **After enter**, **On next click**, or tied to the line before it.
 
 ## Run order
 
-The **Run order** list shows the Enter, Exit and effect rows of every layer on the slide. Each row has a trigger:
+This list shows everything that happens on the slide, from top to bottom. Each line is one of three kinds:
 
-- **Step**: waits for the operator to press Next.
-- **With previous**: runs together with the row before it.
-- **Next**: runs when the row before it finishes.
+- **Step** waits for the operator to press Next.
+- **With previous** runs together with the line above.
+- **Next** runs when the line above has finished.
 
-Move rows up and down to change the order, and insert **+ Wait** to add a pause. **Preview** plays it in Studio. The rows of the selected layer are highlighted.
+Move lines up or down to change the order. Add **+ Wait** for a pause.
 
-While presenting, each Output remembers the step it reached on every slide. If you leave a slide partway through and come back, it continues from that step; Show control shows `n/N` and a **Restart from the beginning** button.
+If you leave a slide halfway and come back, it continues from the same step. Show control displays the step, for example `2/5`, and has a **Restart from the beginning** button.
 
-## Slide transitions
+## From one slide to the next {#slide-transitions}
 
-There are six kinds: **Cut**, **Cross-fade**, **Fade through color**, **Slide**, **Wipe** and **Zoom**, with direction, duration and color (for Fade through color). **Old layers still run their own exit** lets each layer's Exit animation run during the transition.
+New sessions use **Instant**, which simply switches slides. To change it for the whole session, go to **Session settings → Default settings → Session slide transition**.
 
-Set the default transition for the whole session in **Session settings → Default settings → Session slide transition**; slides without their own choice follow it. New sessions use **Instant**. **Apply to N selected slides** sets several slides at once.
+For a single slide, go to **Slide → Slide transition** and choose **Cut**, **Cross-fade**, **Fade through color**, **Slide**, **Wipe** or **Zoom**. For lyrics, a short cross-fade is usually easiest on the people singing.
 
-## Automation
+## Slides that run by themselves {#automation}
 
-The **Automation** section holds actions in the form *condition → action*. The conditions are **After** N seconds, **When timer ends** and **When video ends**. The actions are **Next**, **Go to slide**, **Back to start**, **Stop automatic**, **Start timer** and **Audio** (play, stop now, or fade out and stop a clip, with volume and fade time).
+This suits announcements before the service. In the **Slide** tab, under **Automation**, you set a condition and an action:
 
-"After N seconds" actions run one after another as a chain. **Start** is either **Automatically on entering the slide** or **Manual** (the operator clicks **Start auto** in Show control). Pressing Next by hand cancels the pending chain; blanking the Main output pauses automation. Clear **All** (Esc) in Show control also stops automation and timers.
+- When: after a number of seconds, **When timer ends** or **When video ends**.
+- What: go to the next slide, jump to a slide, go back to the first, start a timer, or play and stop sound.
 
-The timers used by automatic actions are created in **Session settings → Default settings → Session timers** and appear in the Sources column of Show control.
+A slide can start on its own when you reach it, or wait for you (**Manual (press the button in Controller)**). If you press Next while it's running, your press wins. Esc stops everything, timers included.
 
-To run a whole song in time with music, use a [Group run script](/guide/group-playback) instead of setting automation on each slide.
+Countdown timers are created in **Session settings → Default settings → Session timers**.
+
+To make a whole song follow its music, use a [Group run script](/guide/group-playback). You won't have to time each slide.
+
+## Turning movement off
+
+If the computer is slow, or someone in the room gets dizzy, turn animations off for one screen in **Session settings → Outputs**, or for every screen with ⋯ → **Turn animations off** in Show control.
+
+If animations don't run, check those two places first. Turning off animation effects in Windows makes no difference to Koinonia.

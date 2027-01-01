@@ -1,84 +1,62 @@
 ---
 title: Outputs & Screen Flow
-description: Assign projectors and TVs, run secondary outputs with Main or independently, give each screen its own Bible translation, and use Screen Flow.
-sourceHash: "9c4ce2789b"
+description: Connect projectors and TVs, show two languages on two screens and give each screen its own content.
+sourceHash: "ead8db0517"
 ---
 
 # Outputs & Screen Flow
 
-Each **Output** is a full-screen window assigned to one physical display: the projector in the hall, a TV in the lobby, a monitor for the band. There is exactly one **Main output**, the reference for the playlist, navigation and phones. The Main output is fixed and cannot be changed. The others are secondary outputs.
-
-If your church uses a single projector, you only need the first part of this page.
-
-## Setup
-
-**Session settings → Output**:
-
-| Setting | Meaning |
-|---|---|
-| **Output name** | Name it after its use: "Main screen", "Bilingual", "Band" |
-| **Add Output / Remove Output** | Manage the list |
-| **Control** | **Follow Main screen** or **Independent** (see below) |
-| **Bible translation** | **As on slide**, or a translation just for this screen |
-| Frame | The aspect ratio and size of that screen's slides, from presets or custom |
-| **Use physical display** | Assign it to a particular projector or TV; **Auto-detect display** lets the app find it; the display labelled **(primary)** is the computer's own screen |
-| **Disable animations for this Output** | For a weak screen or content that should stay simple |
-| **Play** / **Open all Outputs** | Open the presentation windows |
-
-You can also assign a projector in Show control: click **Prepare** (Ctrl+E), choose the display, and click **Identify** to put a number on each screen. Connect the projector and let the operating system recognise it first.
-
-This setup is saved in the session. To have it ready every week, save the session as a [Template](/guide/projects#khuon-phien-tho-phuong).
+An output is a screen the congregation looks at: a projector or a TV. If your church has one projector, the first part of this page is all you need.
 
 ## One projector
 
-1. Connect the projector.
-2. Click **Present** to open Show control and assign Main to the projector.
+1. Plug the projector into the computer and wait for Windows, macOS or Linux to find it.
+2. In Koinonia, click **Present**. In Show control, turn on **Prepare** (Ctrl+E) and choose the projector for the Main output. **Identify** shows a number on each screen so you don't have to guess.
 3. Click **Start show**.
 
-## Secondary outputs: with Main or on their own
+If both screens show the same desktop, the computer is mirroring them. On Windows, press Windows+P and choose **Extend**.
 
-**Follow Main screen** is the default: press Next once and every screen changes, each following its Screen Flow.
+## Adding a second screen {#setup}
 
-**Independent** is for a screen with its own operator, such as a TV in the children's room. It ignores commands given to Main; control it from its own card in Show control or from a phone.
+Go to **Session settings → Outputs**, click **Add Output**, name it after where it is ("Lobby TV", "Band") and choose **Use physical display**. Each output has its own shape, so a 16:9 projector and a 4:3 TV can share a session.
 
-## A different translation on each screen
+One output is always the **Main output**. When you press Next, you press it for this one, and the others follow.
 
-Choose a **Bible translation** for a secondary output and every Scripture slide appears there in that translation, with no extra slides to prepare. For example, the main screen shows Vietnamese and the TV on the right shows English. This applies to Bible verses; bilingual song lyrics still need their own slides and Screen Flow.
+Outputs are saved in the session. If you use the same screens every week, save them in a [Session Template](/guide/projects#khuon-phien-tho-phuong).
 
-Independent outputs, separate translations and Screen Flow are available in **Full** mode.
+## A different Bible translation on each screen {#a-different-translation-on-each-screen}
+
+The main screen can show Vietnamese while the TV beside it shows English, and you still prepare the slides once. On the second output, change **Bible translation** from **As on slide** to the English one. Whatever verse goes up on the main screen, the other shows the same verse in English.
+
+This works for Bible verses. Songs in two languages need slides with the translated lyrics, plus Screen Flow, described below.
+
+Per-screen translations, independent outputs and Screen Flow need **Full** mode.
+
+## A screen with its own operator {#secondary-outputs-with-main-or-on-their-own}
+
+A TV in the children's room may show something completely different from the hall. Change that output's **Control** to **Independent**. Pressing Next on the Main output no longer affects it. Whoever looks after it uses its own card in Show control, or a phone.
 
 ## Screen Flow {#luong-man-hinh}
 
-With several screens, **Session settings → Screen Flow** answers the question: *when the Main output is on slide X, what does a secondary output do?*
+Screen Flow says what a secondary output shows while the Main output is on a given slide. Open **Session settings → Screen Flow**, choose the output and set each slide:
 
-| Action | The secondary output |
+| Choose | The secondary output |
 |---|---|
-| Inherit | Follows the general rule |
-| **Mirror** | Shows exactly what the Main output shows, same slide, same step |
-| **Show slide…** | Shows a different slide that you choose |
-| **Hold** | Keeps what it is showing |
-| **Blank** | Black screen |
+| **Mirror** | Shows the same as Main |
+| **Show slide…** | Shows another slide that you pick |
+| **Hold** | Keeps what it has |
+| **Blank** | Goes black |
 
-For example, a bilingual screen uses **Show slide…** to point to the matching slide in the other language; the band's screen uses **Hold** during the sermon to keep the lyrics of the last song; the lobby screen uses **Blank** or an announcement slide.
+For example, the screen for translated lyrics uses **Show slide…** to point to the English slides. The band's screen uses **Hold** during the sermon.
 
-The editor has three columns: the Main output's sequence, the actions of the output being edited, and the source slides (searchable by title, body and reference). Select items on both sides and drag:
+### Setting a whole song at once
 
-| You select | Result |
-|---|---|
-| 1 source → several targets | The same source slide for every target |
-| N sources → N targets | Paired one to one, in order |
-| N sources → M targets, different counts | The app asks and does not guess |
+Select the song's slides for the Main output in the left column, select the same number of translated slides in the slide source on the right, and drag them over. The app pairs them in order: first with first, second with second. If the numbers don't match, it asks you what to do. You always see a preview before anything is applied.
 
-Every change shows a **preview** before it is applied. **Copy from Output** takes the whole script of another output; **Reset to Inherit** clears the custom settings.
+If two of your screens should behave alike, use **Copy from Output**.
 
-The slide tree in Studio shows each slide's flow icons, including a warning when a **Show slide** rule points to a slide that has been deleted.
+When you change Screen Flow during a show, the other screens keep to the old one until you click **Sync**.
 
-If you edit Screen Flow while presenting, secondary outputs keep running the old script until you click **Sync**. An Output you have just added follows the new script right away.
+## Output Lock or Screen Flow? {#how-this-differs-from-the-output-lock}
 
-## How this differs from the Output lock
-
-| | Output lock | Screen Flow |
-|---|---|---|
-| Answers | Which screen does this slide belong to? | What does a secondary output do when the Main output is on slide X? |
-| The Main output's playlist | Locked slides are taken out | Unchanged |
-| Set in | The Group's Locks panel | Session settings → Screen Flow |
+[Locking a Group](/guide/groups#five-independent-locks) to an output takes its slides out of the Main list, so Next never reaches them. Screen Flow leaves the Main list as it is and decides what the other screen shows for each slide. Bilingual lyrics usually need both: lock the translated slides to the second output, then use Screen Flow to show them at the right time.

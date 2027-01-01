@@ -1,77 +1,76 @@
 ---
 title: Ghi trực tiếp
-description: Gõ ý bài giảng lên màn chiếu khi diễn giả đang nói, chèn câu Kinh Thánh bằng địa chỉ, lưu thành Sổ tay.
+description: Gõ ý bài giảng lên màn chiếu khi người giảng đang nói, chèn câu Kinh Thánh bằng địa chỉ và lưu lại thành Sổ tay.
 ---
 
 # Ghi trực tiếp
 
-Ghi trực tiếp đưa ý bài giảng lên màn chiếu từng dòng trong lúc diễn giả đang nói. Bạn không cần soạn slide trước: gõ một dòng, bấm Enter, dòng đó lên màn. Hết chỗ thì Koinonia tự sang trang.
+Dùng khi người giảng không gửi bài trước và bạn phải vừa nghe vừa gõ. Mỗi lần bấm Enter, dòng vừa gõ hiện lên màn chiếu; đầy trang thì Koinonia tự sang trang mới.
 
 ![Ghi trực tiếp: trang đang chiếu, các trang đã ghi và ô gõ](/images/3.4/vi/05-ghi-truc-tiep.webp)
 
 ## Bắt đầu
 
-1. Mở cửa sổ Điều khiển, bấm **Bắt đầu chiếu**.
+1. Ở cửa sổ Điều khiển, bấm **Bắt đầu chiếu**.
 2. Bấm biểu tượng **Ghi trực tiếp** ở hàng trên cùng.
-3. Gõ **Tên bài giảng** nếu muốn, chọn màn hình sẽ hiện ghi chép, bấm **Bắt đầu ghi**.
+3. Chọn màn sẽ hiện ghi chép, gõ **Tên bài giảng** nếu đã biết, rồi bấm **Bắt đầu ghi**.
 
-Dòng đầu tiên là đề mục của trang.
+Dòng đầu tiên bạn gõ sẽ là đề mục của trang.
 
-## Phím khi gõ
+## Các phím khi gõ {#phim-khi-go}
 
 | Phím | Tác dụng |
 |---|---|
 | Enter | Đưa dòng lên màn |
 | Shift+Enter | Để dòng vào hàng chờ, chưa chiếu |
-| Ctrl+Enter | Đưa dòng lên làm đề mục, mở trang mới |
+| Ctrl+→ | Đưa dòng kế trong hàng chờ lên, hoặc sang trang |
+| Ctrl+Enter | Mở trang mới với dòng này làm đề mục |
 | ↑ | Sửa dòng vừa gõ |
-| Ctrl+Backspace | **Rút dòng cuối** |
-| Ctrl+Z khi ô gõ trống | Đưa lại dòng vừa rút |
-| Alt+↑ / Alt+↓ | Đổi đề mục đang ghi vào |
+| Ctrl+Backspace | Rút dòng cuối khỏi màn |
+| Ctrl+Z khi ô gõ trống | Đưa dòng vừa rút trở lại |
+| Alt+↑, Alt+↓ | Đổi đề mục đang ghi vào |
 
 ## Ký hiệu đầu dòng {#ky-hieu-dau-dong}
+
+Muốn một dòng trông khác đi, gõ thêm ký hiệu ở đầu:
 
 | Gõ | Thành |
 |---|---|
 | `# ` | Đề mục, mở trang mới |
-| `## `, `### `, `#### ` | Đề mục nhỏ dần |
+| `## `, `### `, `#### ` | Đề mục nhỏ hơn |
 | `- ` | Gạch đầu dòng |
 | `>` | Trích dẫn |
 | `!` | Nhấn mạnh |
 | `~` | Ghi chú nhỏ |
 
-Các ký hiệu này dùng giống nhau ở Ghi trực tiếp và [Sổ tay bài học](/guide/notebook).
+[Sổ tay bài học](/guide/notebook) cũng dùng đúng các ký hiệu này.
 
-## Câu Kinh Thánh
+## Chèn câu Kinh Thánh {#cau-kinh-thanh}
 
-Gõ địa chỉ trong ngoặc vuông, ví dụ `[TTH 23:1-3]` hoặc `[GIA 3:16]`. Gõ `[` là có gợi ý tên sách. Không nhớ địa chỉ thì gõ `[?` rồi vài chữ trong câu để tìm.
+Gõ địa chỉ trong ngoặc vuông: `[TTH 23:1-3]` cho Thi Thiên 23, `[GIA 3:16]` cho Giăng 3:16. Vừa gõ `[` là tên sách hiện ra để chọn. Không nhớ địa chỉ thì gõ `[?` kèm vài chữ trong câu, ví dụ `[?yêu thương thế gian`.
 
-Khoảng câu dài tự chia qua nhiều trang. Cách ghi địa chỉ, số câu và chia trang đặt ở mục **Cách hiện Kinh Thánh** của [chủ đề](/guide/design#chu-de). Màn phụ có bản dịch riêng thì hiện đúng câu đó theo bản dịch của nó.
+Đoạn dài tự chia ra nhiều trang. Nếu một màn phụ đang dùng bản dịch khác, màn đó hiện cùng câu ấy bằng bản dịch của nó.
 
-## Chèn slide có sẵn
+## Cần một bài hát giữa chừng {#chen-slide-co-san}
 
-- `//` tìm trong **Slide đã lưu**.
-- `///` tìm trong **Thư viện Nhạc**.
+Gõ `//` rồi vài chữ để tìm trong Bộ sưu tập và Slide đã lưu. Gõ `///` để tìm trong Thư viện Nhạc. Chọn một mục thì nó lên màn chiếu, còn phần ghi chép chuyển sang **Tạm rời**. Hát xong bấm **Quay lại ghi** để tiếp tục.
 
-Chọn một mục để đưa vào Phiên mà không rời ô gõ.
+Nếu Phiên đang có chỗ sửa mà chưa đồng bộ, bài chỉ được thêm vào Phiên. Bấm **Đồng bộ** rồi mới chiếu được.
 
-## Trang, phụ đề, tạm rời
+Muốn chiếu một slide có sẵn trong Phiên thì cũng bấm **Tạm rời**. Trong lúc đó bạn vẫn gõ tiếp được, các dòng nằm ở hàng chờ.
 
-Mỗi màn hình chọn một trong ba cách: **Trang** (nguyên trang ghi chép), **Phụ đề** (dải chữ ở cạnh trên hoặc dưới, hợp khi màn đó đang hiện camera) hoặc **Tắt**.
+## Mỗi màn hiện một kiểu {#trang-phu-đe-tam-roi}
 
-Cần chiếu slide khác giữa chừng, ví dụ một bài hát, bấm **Tạm rời**. Dòng gõ lúc này vào hàng chờ. Bấm **Quay lại ghi** để tiếp tục.
+Với từng màn, chọn **Trang** để hiện nguyên trang ghi chép, **Phụ đề** để chỉ hiện một dải chữ ở cạnh trên hoặc cạnh dưới, hoặc **Tắt**. Màn đang hiện hình camera thì nên chọn Phụ đề.
 
-Có nhiều màn hình với nhiều thứ tiếng, chọn **Làn gõ** để viết bản dịch cho riêng từng màn.
+Có màn dành cho tiếng khác thì bạn đổi **Làn gõ** bằng Ctrl+1, Ctrl+2… rồi gõ bản dịch cho riêng màn đó.
 
-## Người khác gõ từ điện thoại hoặc laptop
+## Nhờ người khác gõ {#nguoi-khac-go-tu-đien-thoai-hoac-laptop}
 
-Người ghi và người dịch ngồi chỗ khác vẫn gõ được. Trên trang [Điện thoại](/guide/remote), chọn **Xin ghế: Ghi** hoặc ghế dịch của một màn. Người vận hành duyệt ở cửa sổ Điều khiển, và có thể bật **Cần duyệt** để xem từng dòng trước khi lên màn.
+Người ghi hay người dịch có thể ngồi chỗ khác với laptop hoặc điện thoại của mình. Họ mở trang [Điện thoại](/guide/remote), chọn **Xin ghế: Ghi** kèm tên màn, hoặc **Xin ghế: Dịch** kèm tên màn. Bạn duyệt ở cửa sổ Điều khiển. Người gõ còn mới thì duyệt bằng **Duyệt, cần duyệt dòng**, khi đó từng dòng phải qua bạn mới lên màn.
 
 ## Kết thúc
 
-Bấm **Kết thúc ghi** hai lần. Bài ghi đã được tự lưu thành một Sổ tay trong suốt buổi. Hộp tổng kết cho bạn:
+Bấm **Kết thúc ghi** hai lần. Bài ghi đã tự lưu thành một Sổ tay trong suốt buổi, nên không có gì để mất.
 
-- **Mở Sổ tay** để sửa lại bài;
-- **Sinh slide vào Phiên**;
-- **Lưu chữ (.txt)** hoặc **Chép chữ**;
-- **Chép mốc thời gian** của từng đề mục để dán vào phần mô tả video YouTube.
+Hộp hiện ra sau đó cho bạn mở Sổ tay để sửa, sinh slide vào Phiên, hoặc lưu thành tệp chữ. Nếu đăng bài giảng lên YouTube, bấm **Chép mốc thời gian** rồi dán vào phần mô tả. YouTube chỉ chia chương khi có ít nhất ba mốc, mỗi mốc cách nhau từ 10 giây.

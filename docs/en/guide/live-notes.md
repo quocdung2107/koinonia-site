@@ -1,36 +1,39 @@
 ---
 title: Live notes
-description: Type sermon points onto the screen while the speaker talks, bring in Bible verses by reference, and keep everything as a notebook.
-sourceHash: "f947b8e350"
+description: Type sermon points onto the screen while the preacher speaks, insert Bible verses by reference and keep it all as a notebook.
+sourceHash: "21f1d310f2"
 ---
 
 # Live notes
 
-Live notes put sermon points on screen line by line while the speaker is talking. There is nothing to prepare: type a line, press Enter, and it appears. When the page is full, Koinonia starts a new one.
+Use this when the preacher hasn't sent the sermon beforehand and you have to type while listening. Each time you press Enter, the line goes up on the screen. When the page is full, Koinonia starts a new one.
 
-![Live notes: the page on screen, the pages written and the input line](/images/3.4/en/05-ghi-truc-tiep.webp)
+![Live notes: the page on screen, the pages already written and the input line](/images/3.4/en/05-ghi-truc-tiep.webp)
 
 ## Starting
 
-1. Open Show control and click **Start show**.
+1. In Show control, click **Start show**.
 2. Click the **Live notes** icon in the top row.
-3. Type a **Sermon title** if you like, choose which screens show the notes, and click **Start notes**.
+3. Choose which screens show the notes, type a **Sermon title** if you know it, and click **Start notes**.
 
-The first line becomes the heading of the page.
+The first line you type becomes the page heading.
 
 ## Keys while typing
 
 | Key | What it does |
 |---|---|
-| Enter | Shows the line |
-| Shift+Enter | Puts the line in the queue without showing it |
-| Ctrl+Enter | Shows the line as a heading on a new page |
-| ↑ | Edits the line you just typed |
-| Ctrl+Backspace | **Withdraw last line** |
-| Ctrl+Z in an empty input | Brings back the line you withdrew |
-| Alt+↑ / Alt+↓ | Changes the heading you are writing under |
+| Enter | Puts the line on screen |
+| Shift+Enter | Puts the line in the queue, not on screen |
+| Ctrl+→ | Shows the next line in the queue, or the next page |
+| Ctrl+Enter | Starts a new page with this line as its heading |
+| ↑ | Edits the last line |
+| Ctrl+Backspace | Takes the last line off the screen |
+| Ctrl+Z in an empty input | Puts that line back |
+| Alt+↑, Alt+↓ | Changes the heading you are writing under |
 
 ## Line markers {#ky-hieu-dau-dong}
+
+To make a line look different, start it with a marker:
 
 | Type | For |
 |---|---|
@@ -41,40 +44,36 @@ The first line becomes the heading of the page.
 | `!` | Emphasis |
 | `~` | A small note |
 
-The same markers work in Live notes and in the [Study notebook](/guide/notebook).
+The [Study notebook](/guide/notebook) uses the same markers.
 
 ## Bible verses
 
-Type a reference in square brackets, such as `[PSA 23:1-3]` or `[JHN 3:16]`. Typing `[` suggests book names. If you can't remember the reference, type `[?` and a few words of the verse.
+Type the reference in square brackets: `[PSA 23:1-3]` for Psalm 23, `[JHN 3:16]` for John 3:16. As soon as you type `[`, book names appear to choose from. If you don't remember the reference, type `[?` and a few words from the verse, such as `[?so loved the world`.
 
-The book codes are those of the translation you have open: the KJV uses English codes, the 1925 Vietnamese Bible uses Vietnamese ones.
+Book codes come from the translation you have open. The King James Version uses English codes, and the 1925 Vietnamese Bible uses Vietnamese ones.
 
-Long passages continue over several pages. How verses are split, numbered and referenced is set under **Scripture display** in the [theme](/guide/design#chu-de). A secondary output with its own translation shows the same verses in that translation.
+Long passages continue over several pages. If another screen uses a different translation, it shows the same verses in that translation.
 
-## Bringing in existing slides
+## When a song is needed {#bringing-in-existing-slides}
 
-- `//` searches **Saved slides**.
-- `///` searches the **Music Library**.
+Type `//` and a few words to search the Collection and Saved slides. Type `///` to search the Music Library. Choose one and it goes on screen, while your notes switch to **Away**. After the song, click **Back to notes**.
 
-Pick an item to add it to the session without leaving the input line.
+If the session has changes you haven't synced, the song is only added to the session. Click **Sync** before showing it.
 
-## Pages, captions, stepping away
+To show a slide already in the session, click **Step away** first. You can keep typing meanwhile; the lines wait in the queue.
 
-Each output can show **Page** (the full page of notes), **Captions** (a strip of text at the top or bottom, useful when that screen shows a camera) or nothing.
+## What each screen shows {#pages-captions-stepping-away}
 
-To show something else for a while, such as a song, click **Step away**. Lines you type then wait in the queue. Click **Back to notes** to continue.
+For each screen, choose **Page** for the full page of notes, **Captions** for a strip of text at the top or bottom, or nothing at all. Captions work best on a screen that is showing a camera.
 
-If your screens use different languages, choose a **Typing lane** to write a translation for one particular screen.
+If a screen is for another language, switch the **Typing lane** with Ctrl+1, Ctrl+2 and so on, then type the translation for that screen.
 
-## Typing from a phone or laptop
+## Letting someone else type {#nguoi-khac-go-tu-đien-thoai-hoac-laptop}
 
-Someone sitting elsewhere can write or translate. On the [phone page](/guide/remote), they choose **Request seat: Write Main screen** or a translation seat. The operator approves it in Show control and can turn on review to check each line before it is shown.
+The person writing or translating can sit elsewhere with their own laptop or phone. On the [phone page](/guide/remote) they choose **Request seat: Write Main screen**, or the seat for translating a screen. You approve it in Show control. If they are new to it, choose **Approve, review lines**, and each line has to pass you before it goes up.
 
 ## Finishing
 
-Click **End notes** twice. The notes have been saved as a notebook all along. The summary gives you:
+Click **End notes** twice. The notes have been saved as a notebook all along, so there is nothing to lose.
 
-- **Open notebook**, to edit the text;
-- **Generate slides into Session**;
-- **Save text (.txt)** or **Copy text**;
-- **Copy timestamps** of each heading, ready for a YouTube video description.
+The box that follows lets you open the notebook to edit it, generate slides into the session, or save the text to a file. If the sermon goes on YouTube, click **Copy timestamps** and paste them into the description. YouTube makes chapters only when there are at least three, each 10 seconds or longer.

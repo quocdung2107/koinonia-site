@@ -1,76 +1,72 @@
 ---
 title: Phones
-description: Use a phone to change slides, take sermon notes, read chords, show the Stage screen or act as a camera; approving devices and roles.
-sourceHash: "33fb8af725"
+description: Change slides from a phone, open chord sheets for the band, a Stage screen for the speaker, or use a phone as a camera.
+sourceHash: "31da573ba8"
 ---
 
 # Phones
 
-A phone, tablet or laptop on the same Wi-Fi connects to Koinonia through its browser. There is no app to install and no Internet needed.
+Any phone, tablet or laptop on the same Wi-Fi as the computer can connect to Koinonia. People scan a code and it opens in their browser. They don't install anything, and the Wi-Fi doesn't need Internet access.
 
-![Three phone screens: the list of outputs, slide control and the Stage screen](/images/3.4/en/06-dien-thoai.webp)
+![The start page on a phone, the Stage screen and a chord sheet](/images/3.4/en/06-dien-thoai.webp)
 
-| To | Approval needed? |
-|---|---|
-| **Watch full screen** | No |
-| **Stage: next slide, clock, messages** | No |
-| **Band: chord sheet** | No |
-| **Request control** of the slides | Yes |
-| **Request seat: Write** or translate | Yes |
-| **Use this phone as a camera** | You choose which picture goes on screen |
+## Connecting a phone for the first time {#starting-the-server}
 
-## Starting the server
+1. On the computer, in Studio, click **Remote Control**, then **Start server**.
+2. Scan the QR code with the phone's camera.
+3. The browser will warn that the page isn't secure. That's because the page comes from your own computer, which has no certificate like the ones Internet sites have. Choose to continue: on an iPhone, open the details and visit the website; on Android, tap Advanced, then proceed. A phone usually asks only once.
 
-In Studio, click **Remote Control**, then **Start server**. The panel shows the **PIN**, the **IP address** and a QR code.
+The QR code already contains the PIN. Anyone who types the address by hand also has to enter the four-digit **PIN** shown in the panel. It changes each time you start the server. After five wrong tries, a phone has to wait 30 seconds.
 
-If the server cannot start, another program may be using port 8770. If no LAN address is found, check that the computer is connected to Wi-Fi or a wired network.
-
-Scan the QR code with the phone's camera (or type the IP address into a browser) and enter the PIN. Anyone with the PIN can see what is being presented, so give it only to people who need it.
+Anyone with the PIN can see everything you present, so give it only to people who need it.
 
 ## Changing slides from a phone
 
-The person with the phone taps **Request control** on an output. The request appears under **Pending requests**; choose a **Role** and click **Approve**. **Revoke** takes a device's access away.
+On the phone, tap **Request control** for the screen you want. On the computer, the request appears under **Pending requests**; choose a role and click **Approve**. The phone can now go to the next and previous slides. **Revoke** takes that away.
 
-Slides on the phone are drawn by the same engine as the projection screen, including animations, images, video and timed lyrics.
-
-If two people press at almost the same moment on the same output, the later command is refused so that the slides don't jump twice. Just press again.
-
-## Roles
-
-**Manage roles** defines who may do what (Full mode):
-
-| Setting | Options |
-|---|---|
-| **Applies to screen** | Main or a secondary output |
-| **Allowed actions** | Prev/Next · First/Last slide · Blank screen · Toggle overlays · Follow main screen |
-| **Limit to Group** | One Group only, or the entire list |
-
-For example, a "Pastor" role on Main with Prev/Next only, limited to the "Sermon" Group.
-
-With a Group limit, Prev/Next stop at the ends of the group; if the screen is outside the group, Next jumps to its first slide. If the group is deleted or empty, the buttons are locked with a warning bar; point the role to another group to clear it. The computer checks every command against the role. Roles are saved in the session.
+If the operator and the phone press at the same moment, the second command is ignored so the slides don't jump twice. Press again.
 
 ## Band and Stage {#ban-nhac-va-san-khau}
 
-**Band: chord sheet** shows the lyrics and chords of the current song and follows the section being sung. Each player can transpose on their own device.
+Anyone with the code can open these two pages without approval.
 
-**Stage** is for speakers and worship leaders: the current slide, the next slide, the time, timers and messages from the operator. One tablet in front of the pulpit is enough. Send messages from the **Sources** column of Show control.
+**Band: chord sheet** shows the lyrics and chords of the song on screen and moves to the section being sung. Each player can change the key on their own device without affecting anyone else. There are chords only if the song came from the [Collection](/guide/songs).
 
-Both always follow the Main output.
+**Stage: next slide, clock, messages** is for the preacher and the worship leader. It shows the current slide, the next one, the time, the slide's Notes and any [message](/guide/controller#loi-nhan-san-khau) from the operator. The text size can be changed right there. One tablet in front of the pulpit will do.
+
+On an iPhone, to fill the whole screen, tap Safari's Share button and choose Add to Home Screen.
+
+## Using a phone as a camera {#dien-thoai-lam-camera}
+
+1. On the phone, tap **Use this phone as a camera** and allow the camera.
+2. On the computer, click **Approve**.
+3. On the phone, tap **Start sending**. Hold it sideways and don't lock the screen.
+4. In Show control, add a **Live source (camera)** overlay and choose **Selected camera (camera switcher)**. See [how to add an overlay](/guide/overlays).
+
+Up to four phones can connect. With two or more, the **Camera switcher** in the **Sources** column lets you preview each angle; click the one you want, then **Take**.
+
+Phones send the picture only, no sound. How smooth it is depends on the Wi-Fi in the hall, so try it before the service with the phone where it will stand.
 
 ## Sermon notes from another device
 
-**Request seat: Write Main screen** lets someone type [Live notes](/guide/live-notes) from a phone or laptop. A screen with its own language has its own translation seat.
+Choose **Request seat: Write Main screen** to type [Live notes](/guide/live-notes#nguoi-khac-go-tu-đien-thoai-hoac-laptop) from a laptop or phone. Each screen in another language has its own seat for translating.
 
-## A phone as a camera {#dien-thoai-lam-camera}
+## Giving each person the right access {#roles}
 
-Tap **Use this phone as a camera** and allow the browser to use the camera. Up to four phones can send at once. The first time, the browser warns about a certificate because the page runs on your local network; choose to continue.
+Suppose the pastor only needs Next and Previous within the sermon. Open **Manage roles** (**Full** mode) and make a "Pastor" role for the Main output. Allow only previous and next, and under **Limit to Group** choose the "Sermon" Group. Pick that role when you approve the pastor's phone. At the last slide of the Group it stops and can't wander into the next part.
 
-In Show control, add a **Live source (camera)** overlay and choose the phone. The picture goes straight over your Wi-Fi, so its quality depends on the signal in the hall; try it before the service.
+Other things a role can allow are jumping to the first or last slide, blanking the screen, toggling overlays and making a secondary screen follow Main again. Roles are saved in the session.
+
+If the Group is deleted, the buttons on the phone are locked and a warning appears. Choose another Group for the role and they work again.
 
 ## Language
 
-The phone page uses the language of Koinonia on the computer, including language packs you have added. You can also choose another one on the phone.
+The phone page uses the computer's language. Anyone who prefers another one can change it on their own phone.
 
-## Not available yet
+## If it won't connect {#not-available-yet}
 
-Phones cannot control timers, Clear all or Group scripts.
+- **The server won't start:** another program may be using port 8770. Restart the computer and try again.
+- **There is no IP address:** the computer isn't on a network. Check the Wi-Fi or the cable.
+- **The code scans but the page doesn't open:** the phone is on mobile data or a different Wi-Fi. Guest Wi-Fi often stops devices from seeing each other.
+
+Phones can't control timers, Clear all or a Group's run script yet.

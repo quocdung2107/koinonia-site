@@ -1,30 +1,28 @@
 ---
 title: Search
-description: Four search modes, search scope and accent-free search in Koinonia.
-sourceHash: "a7bb6f992e"
+description: Find a Bible verse from a few words you remember.
+sourceHash: "91b3bd6955"
 ---
 
 # Search
 
-Type in the quick search box on the toolbar, or open the **Search** tab in the strip on the right. Choose a translation and a scope (**All Books**, **Old Testament**, **New Testament** or **Search in Book**), then choose a mode.
+When you remember the words but not the reference, type a few of them in the quick search box at the top of the Bible tab. For Vietnamese, you can leave out the accents: `duc chua troi` finds "Đức Chúa Trời". With accents you get fewer, closer results.
 
-## Four modes
+Click a result and the reading pane opens at that verse. To show it, click the verse once more in the reading pane to select it.
 
-| Mode | Finds verses with | Use it when |
-|---|---|---|
-| **Exact Phrase** | The exact phrase, in the same order | You remember the exact wording |
-| **Contains Words** | All the words, anywhere in the verse | You remember the idea but not the wording |
-| **Words Nearby** | All the words, no more than 5 words apart | *Contains Words* returns too many results |
-| **Fuzzy Match** | Words that begin with what you typed | You are unsure how the word ends |
+## Four ways to search {#four-modes}
 
-*Fuzzy Match* compares the beginning of words; it does not correct spelling mistakes.
+In the **Search** tab on the right you choose how to search, in which translation, and whether to look in the whole Bible, one Testament or one book.
 
-## With and without accents
+| Way | Use it when |
+|---|---|
+| **Exact Phrase** | You remember the exact words in a row |
+| **Contains Words** | You remember a few words but not their order |
+| **Words Nearby** | The last one finds too many. This one wants the words within 5 words of each other |
+| **Fuzzy Match** | You remember only the beginning of a word |
 
-You can search without typing accents, including the Vietnamese letter "đ": `duc chua troi` finds "Đức Chúa Trời". Typing accents gives narrower results and highlights the exact match. The app highlights whole words only.
+## When nothing turns up {#results}
 
-## Results
+Switch to **Contains Words** and drop a word or two. If there is still nothing, check which translation you're searching, because each one words things differently. **Fuzzy Match** doesn't correct spelling mistakes.
 
-Results are sorted by relevance, up to 100 verses at a time. Click a result and the reading pane jumps to that verse. Clicking a result does not select the verse; to add it to the list for presenting, click the verse in the reading pane as well.
-
-If nothing turns up, try these in order: switch to *Contains Words*, use fewer words, widen the scope, and check that you are searching the right translation.
+Each search shows up to 100 verses.
