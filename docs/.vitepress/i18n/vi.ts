@@ -242,13 +242,19 @@ export const vi = {
 
   community: {
     loading: 'Đang tải danh sách bài hát…',
-    errorHtml:
-      'Chưa thể tải dữ liệu cộng đồng. Nếu bạn là quản trị viên, kiểm tra lại <code>community.supabaseUrl</code> / <code>supabaseAnonKey</code> trong <code>docs/.vitepress/site.ts</code>.',
-    empty: 'Chưa có bài hát nào được chia sẻ.',
-    copy: 'Sao chép',
+    error: 'Chưa tải được danh sách bài hát. Kiểm tra kết nối Internet rồi thử lại.',
+    retry: 'Tải lại',
+    empty: 'Chưa có bài hát nào được công khai.',
+    noMatch: 'Không có bài nào khớp.',
+    search: 'Tìm theo tên bài, tác giả hoặc lời',
+    loadingSong: 'Đang tải lời…',
+    songError: 'Chưa tải được bài này.',
+    more: 'Xem thêm',
+    copy: 'Sao chép lời',
     copied: 'Đã sao chép',
-    download: 'Tải .txt',
-    fileName: 'bai-hat'
+    download: 'Tải bài cho Koinonia',
+    fileName: 'bai-hat',
+    sections: { verse: 'Phiên khúc', chorus: 'Điệp khúc', preChorus: 'Tiền điệp khúc', bridge: 'Câu nối', intro: 'Dạo đầu', ending: 'Kết', tag: 'Tag' }
   },
 
   /* ---------- Sản phẩm ---------- */
