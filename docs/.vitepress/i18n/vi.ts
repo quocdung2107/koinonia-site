@@ -241,20 +241,127 @@ export const vi = {
   /* ---------- Cộng đồng ---------- */
 
   community: {
+    title: 'Bài hát các hội thánh góp chung',
+    lead: 'Các hội thánh dùng Koinonia góp bài vào đây. Ai cần thì mở xem, chép lời hoặc tải về, không cần tài khoản.',
+    toSongs: 'Tìm bài hát',
+    toGive: 'Cùng đóng góp',
+    newest: 'Bài mới công khai',
+    /** Ba màn ở đầu trang, khi kho chưa đủ ba bài. */
+    free: ['Bài đầu tiên là của hội thánh bạn?', 'Chỗ này còn trống', 'Để dành cho bài của hội thánh bạn'],
+
+    songsTitle: 'Danh sách bài hát',
+    guideLink: 'Cách lấy bài và công khai bài',
     loading: 'Đang tải danh sách bài hát…',
     error: 'Chưa tải được danh sách bài hát. Kiểm tra kết nối Internet rồi thử lại.',
     retry: 'Tải lại',
     empty: 'Chưa có bài hát nào được công khai.',
-    noMatch: 'Không có bài nào khớp.',
+    emptyLink: 'Xem cách đưa bài đầu tiên lên',
+    noMatch: 'Không có bài nào khớp. Thử gõ ít chữ hơn, không dấu cũng được.',
     search: 'Tìm theo tên bài, tác giả hoặc lời',
+    more: 'Xem thêm',
+
+    sharedBy: (church: string) => `Do ${church} công khai`,
     loadingSong: 'Đang tải lời…',
     songError: 'Chưa tải được bài này.',
-    more: 'Xem thêm',
+    chords: 'Hợp âm',
     copy: 'Sao chép lời',
     copied: 'Đã sao chép',
     download: 'Tải bài cho Koinonia',
     fileName: 'bai-hat',
-    sections: { verse: 'Phiên khúc', chorus: 'Điệp khúc', preChorus: 'Tiền điệp khúc', bridge: 'Câu nối', intro: 'Dạo đầu', ending: 'Kết', tag: 'Tag' }
+    /** Chỉ hiện khi bản đang phát hành chưa nhập được tệp bài hát (site.community.inRelease). */
+    fileNote: (version: string) => `Bản ${version} chưa nhập được tệp bài hát. Trong lúc chờ bản kế, bạn chép lời rồi dán vào phần mềm.`,
+    fileNoteLink: 'Xem cách dán',
+    notYet: (version: string) => `Có từ bản Koinonia kế tiếp. Bản ${version} đang tải về chưa có phần này.`,
+    report: 'Bài này ghi sai hoặc chưa được phép chia sẻ? Nhắn cho chúng tôi',
+    sections: { verse: 'Phiên khúc', chorus: 'Điệp khúc', preChorus: 'Tiền điệp khúc', bridge: 'Câu nối', intro: 'Dạo đầu', ending: 'Kết', tag: 'Tag' },
+
+    give: {
+      title: 'Bạn góp được gì cho Koinonia?',
+      text: 'Koinonia miễn phí. Thứ giúp nó tốt lên là bài hát, chuyện thật trong buổi nhóm và người rành tiếng.',
+      /** Chữ trên hai slide minh hoạ. */
+      slides: { song: 'Bài hát của hội thánh bạn', songNote: 'Hội thánh khác cùng hát', feedback: '“Chúa Nhật rồi, tôi bấm Tiếp mà…”' },
+      items: {
+        song: {
+          who: 'Hội thánh bạn có bài hay muốn chia sẻ',
+          text: 'Công khai bài từ Thư viện Bài hát, hội thánh khác mở trang này là thấy. Chỉ đưa lên những bài hội thánh được phép chia sẻ.',
+          link: 'Xem cách công khai bài'
+        },
+        feedback: {
+          who: 'Bạn ngồi máy Chúa Nhật và vướng chỗ nào đó',
+          text: 'Kể lại lúc đó bạn định làm gì và màn hình hiện ra gì. Một tình huống thật giúp chúng tôi sửa đúng chỗ.',
+          link: 'Gửi góp ý hoặc báo lỗi'
+        },
+        interface: {
+          who: 'Hội thánh bạn nói một thứ tiếng khác',
+          text: 'Koinonia xuất sẵn tệp mẫu để dịch giao diện, không cần biết lập trình. Dịch xong nhập vào là dùng được ngay. Phần này chỉ dịch nút bấm và lời hướng dẫn, không dịch Kinh Thánh.',
+          link: 'Xem cách dịch giao diện'
+        },
+        website: {
+          who: 'Bạn rành tiếng Hàn, Tây Ban Nha hoặc Hoa',
+          text: 'Lời chào bằng ba thứ tiếng này ở trang chủ cần người bản ngữ đọc lại. Thấy câu nào nghe chưa tự nhiên thì nhắn cho chúng tôi. Bạn muốn dịch cả trang web sang tiếng của mình cũng được.',
+          link: 'Nhắn cho chúng tôi'
+        }
+      }
+    },
+
+    /* Trang /community-guide */
+    guide: {
+      back: 'Cộng đồng',
+      title: 'Lấy bài về, đưa bài lên',
+      lead: 'Bài trong trang Cộng đồng lấy về dùng được ngay. Hội thánh bạn có bài muốn chia sẻ thì làm theo phần thứ hai.',
+      take: {
+        title: 'Lấy bài về Koinonia',
+        ways: {
+          copy: {
+            title: 'Chép lời',
+            text: 'Dùng được ngay với bản Koinonia đang tải về. Dán vào phần mềm trình chiếu khác cũng được.',
+            stepsHtml: [
+              'Ở trang Cộng đồng, mở bài bạn cần rồi bấm <b>Sao chép lời</b>.',
+              'Trong Koinonia, mở một Phiên, bấm <b>+ Thêm nội dung</b>, chọn <b>Nhập hàng loạt</b>, kiểu <b>Bài hát</b>.',
+              'Dán lời vào và bấm <b>Tạo Slide</b>. Phiên khúc, điệp khúc đã có nhãn nên Koinonia tự chia.'
+            ]
+          },
+          app: {
+            title: 'Lấy thẳng trong Koinonia',
+            text: 'Bài vào Thư viện Bài hát của bạn, còn nguyên hợp âm, bản dịch và thứ tự hát.',
+            stepsHtml: [
+              'Mở <b>Thư viện Phiên</b>, chọn tab <b>Bài hát công khai</b>.',
+              'Tìm bài rồi bấm <b>Lấy về</b>.'
+            ]
+          },
+          file: {
+            title: 'Lấy bằng tệp',
+            text: 'Khi máy chiếu không có Internet: tải ở máy khác, chép qua USB.',
+            stepsHtml: [
+              'Ở trang Cộng đồng, mở bài rồi bấm <b>Tải bài cho Koinonia</b>.',
+              'Chép tệp sang máy có Koinonia, vào <b>Thư viện Bài hát</b>, bấm <b>Nhập tệp…</b>'
+            ]
+          }
+        },
+        more: 'Đọc thêm về Nhập hàng loạt'
+      },
+      share: {
+        title: 'Công khai bài của hội thánh',
+        text: 'Mỗi hội thánh đăng ký và được duyệt một lần. Sau đó muốn đưa bài nào lên là tự làm.',
+        stepsHtml: [
+          'Trong <b>Thư viện Bài hát</b>, bấm <b>Công khai…</b> ở bài muốn chia sẻ.',
+          'Lần đầu, đăng nhập bằng Google và đăng ký tên hội thánh, rồi chờ duyệt.',
+          'Điền tác giả và nguồn, xem lại đúng những gì mọi người sẽ thấy, rồi bấm <b>Công khai</b>.'
+        ],
+        know: {
+          rights: { q: 'Bài nào thì đưa lên được?', a: 'Bài hội thánh tự sáng tác, bài đã được tác giả cho phép, hoặc bài đã hết thời hạn bảo hộ.' },
+          seen: { q: 'Người khác thấy những gì?', a: 'Lời, hợp âm, tác giả, nguồn, tên và tỉnh thành của hội thánh. Email, ghi chú, thẻ và cách trình chiếu thì không.' },
+          remove: { q: 'Đổi ý thì sao?', a: 'Bạn gỡ bài xuống được bất cứ lúc nào. Bản mà người khác đã lấy về vẫn còn ở máy họ.' },
+          report: { q: 'Thấy một bài có vấn đề?', a: 'Bài ghi sai tác giả, chưa được phép chia sẻ hoặc không phù hợp thì nhắn cho chúng tôi ở trang Hỗ trợ, kèm tên bài. Trong ứng dụng thì bấm Báo ở bài đó.' }
+        }
+      },
+      end: {
+        title: 'Làm theo mà vẫn vướng?',
+        text: 'Nhắn cho chúng tôi biết bạn dừng ở bước nào, kèm ảnh chụp màn hình thì càng dễ tìm ra chỗ sai.',
+        support: 'Nhắn cho chúng tôi',
+        songs: 'Về danh sách bài hát'
+      }
+    }
   },
 
   /* ---------- Sản phẩm ---------- */

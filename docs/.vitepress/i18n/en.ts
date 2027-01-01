@@ -224,20 +224,123 @@ export const en: Messages = {
   },
 
   community: {
+    title: 'Songs churches share with one another',
+    lead: 'Churches that use Koinonia add their songs here. Open one to read it, copy the words or download it. No account needed.',
+    toSongs: 'Find a song',
+    toGive: 'Lend a hand',
+    newest: 'Recently shared songs',
+    free: ['Could the first song be yours?', 'This screen is free', 'Saved for a song from your church'],
+
+    songsTitle: 'The song list',
+    guideLink: 'How to get a song or share one',
     loading: 'Loading songs…',
     error: 'The songs could not be loaded. Check your Internet connection and try again.',
     retry: 'Reload',
     empty: 'No songs have been made public yet.',
-    noMatch: 'No matching songs.',
+    emptyLink: 'See how to add the first one',
+    noMatch: 'No matching songs. Try fewer words; accents are optional.',
     search: 'Search by title, author or lyrics',
+    more: 'Show more',
+
+    sharedBy: (church) => `Shared by ${church}`,
     loadingSong: 'Loading lyrics…',
     songError: 'This song could not be loaded.',
-    more: 'Show more',
+    chords: 'Chords',
     copy: 'Copy lyrics',
     copied: 'Copied',
     download: 'Download for Koinonia',
     fileName: 'song',
-    sections: { verse: 'Verse', chorus: 'Chorus', preChorus: 'Pre-chorus', bridge: 'Bridge', intro: 'Intro', ending: 'Ending', tag: 'Tag' }
+    fileNote: (version) => `Version ${version} cannot import song files yet. Until the next version, copy the lyrics and paste them into the app.`,
+    fileNoteLink: 'See how to paste them',
+    notYet: (version) => `Coming in the next Koinonia version. Version ${version}, the current download, does not have this yet.`,
+    report: 'Something wrong with this song, or shared without permission? Write to us',
+    sections: { verse: 'Verse', chorus: 'Chorus', preChorus: 'Pre-chorus', bridge: 'Bridge', intro: 'Intro', ending: 'Ending', tag: 'Tag' },
+
+    give: {
+      title: 'What could you bring to Koinonia?',
+      text: 'Koinonia is free. Songs, real stories from your services and people who know a language well are what make it better.',
+      slides: { song: 'A song from your church', songNote: 'Sung by another church', feedback: '“Last Sunday I pressed Next and…”' },
+      items: {
+        song: {
+          who: 'Your church has songs worth sharing',
+          text: 'Make a song public from the Song Library and other churches will find it on this page. Only share songs your church has permission to share.',
+          link: 'See how to share a song'
+        },
+        feedback: {
+          who: 'You run the computer on Sunday and got stuck',
+          text: 'Tell us what you were trying to do and what the screen showed. One real situation helps us fix the right thing.',
+          link: 'Send feedback or report a problem'
+        },
+        interface: {
+          who: 'Your church speaks another language',
+          text: 'Koinonia exports a template for translating its interface, no coding needed. Import your translation and it works right away. This covers buttons and instructions only, never the Bible text.',
+          link: 'See how to translate the interface'
+        },
+        website: {
+          who: 'You speak Korean, Spanish or Chinese',
+          text: 'The greetings in these three languages on our home page need a native reader. If a line sounds unnatural, tell us. You are also welcome to translate this website into your own language.',
+          link: 'Write to us'
+        }
+      }
+    },
+
+    guide: {
+      back: 'Community',
+      title: 'Get a song, share a song',
+      lead: 'Songs on the Community page are ready to use. If your church has songs to share, follow the second part.',
+      take: {
+        title: 'Get a song into Koinonia',
+        ways: {
+          copy: {
+            title: 'Copy the lyrics',
+            text: 'This works today with the version you can download. You can paste the words into other presentation software too.',
+            stepsHtml: [
+              'On the Community page, open the song and click <b>Copy lyrics</b>.',
+              'In Koinonia, open a project, click <b>+ Add content</b>, then choose <b>Bulk import</b> and the <b>Song</b> type.',
+              'Paste the lyrics and click <b>Create Slides</b>. Verses and choruses are already labelled, so Koinonia splits them for you.'
+            ]
+          },
+          app: {
+            title: 'From inside Koinonia',
+            text: 'The song goes into your Song Library with its chords, translations and arrangement.',
+            stepsHtml: [
+              'Open the <b>Session Library</b> and choose the <b>Public songs</b> tab.',
+              'Find the song and click <b>Copy to library</b>.'
+            ]
+          },
+          file: {
+            title: 'With a file',
+            text: 'For a projection computer with no Internet: download on another computer and carry it over on a USB stick.',
+            stepsHtml: [
+              'On the Community page, open the song and click <b>Download for Koinonia</b>.',
+              'Copy the file to the computer that has Koinonia, open the <b>Song Library</b> and click <b>Import files…</b>'
+            ]
+          }
+        },
+        more: 'Read more about Bulk import'
+      },
+      share: {
+        title: 'Share songs from your church',
+        text: 'Each church registers and is approved once. After that you can add songs whenever you like.',
+        stepsHtml: [
+          'In the <b>Song Library</b>, click <b>Make public…</b> on the song you want to share.',
+          'The first time, sign in with Google, register the name of your church and wait for approval.',
+          'Fill in the author and source, review exactly what people will see, then click <b>Make public</b>.'
+        ],
+        know: {
+          rights: { q: 'Which songs can we share?', a: 'Songs your church wrote, songs the author has allowed you to share, and songs whose copyright has expired.' },
+          seen: { q: 'What do other people see?', a: 'The lyrics, chords, author, source, and the name and place of your church. Never your email, notes, tags or slide settings.' },
+          remove: { q: 'What if we change our mind?', a: 'You can remove a song at any time. Copies other people have already taken stay on their computers.' },
+          report: { q: 'Is something wrong with a song?', a: 'If it names the wrong author, was shared without permission or is inappropriate, write to us from the Support page with the song title. In the app, click Report on that song.' }
+        }
+      },
+      end: {
+        title: 'Followed the steps and still stuck?',
+        text: 'Tell us which step you stopped at. A screenshot makes the problem much easier to find.',
+        support: 'Write to us',
+        songs: 'Back to the song list'
+      }
+    }
   },
 
   products: {

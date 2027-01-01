@@ -1,0 +1,209 @@
+/* Trang Cộng đồng và trang hướng dẫn đi kèm. Màu, chữ, .wrap, .part--*, .go, .btn, .card
+   lấy từ home/home.css (.kh); ở đây chỉ có phần riêng của hai trang này (.kc). */
+
+.kc { --paper: #f4eefb; --brick: #8a230c; }
+.kc h1 {
+  font-family: 'Archivo', 'Be Vietnam Pro', system-ui, sans-serif;
+  font-stretch: 112%;
+  font-weight: 800;
+  font-size: clamp(36px, 5.4vw, 66px);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.kc h4, .kc ol, .kc dl, .kc dd { margin: 0; padding: 0; list-style: none; }
+/* Dưới 960px thanh trên cùng cuộn theo trang, không che đầu mục. */
+@media (min-width: 960px) { .kc section[id] { scroll-margin-top: var(--nav); } }
+.koinonia-home .VPLocalNav { display: none; }
+.kc .btn { min-height: 52px; padding: 0 24px; font-size: 17px; }
+.kc .btn--coral { color: #22060a; background: var(--coral); }
+.kc .btn--coral:hover { background: #ff8068; }
+.kc .btn--ghost { color: #fff; background: #ffffff24; }
+.kc .btn--ghost:hover { background: #ffffff40; }
+.kc .btn--line { margin-top: 24px; box-shadow: inset 0 0 0 2px var(--ink); background: none; color: var(--ink); }
+.kc .btn--line:hover { background: var(--paper); }
+.kc .btn:disabled { opacity: 0.55; cursor: default; }
+.kc .link { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.kc .soon { margin-top: 12px; font-size: 15px; line-height: 1.5; font-weight: 600; color: var(--brick); }
+
+/* ---------- Đầu trang: ba màn chiếu, mỗi màn một bài ---------- */
+
+.kc .part--plum { overflow: hidden; }
+.kc .hero { position: relative; padding-top: clamp(36px, 5vw, 64px); padding-bottom: 0; }
+.kc .hero .lead { color: #e6dbf3; }
+.kc .stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 36px;
+  padding-bottom: 74px;
+}
+/* Ánh sáng hắt từ màn chiếu, và hàng người ngồi phía trước. */
+.kc .stage::before {
+  content: '';
+  position: absolute;
+  inset: -12% -20% -10%;
+  background: radial-gradient(closest-side, #8b4aa8a6, #8b4aa800);
+  pointer-events: none;
+}
+.kc .stage::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -1px;
+  width: 100vw;
+  height: 92px;
+  transform: translateX(-50%);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 92' fill='%23170829'%3E%3Cpath d='M0 92V78Q4 60 20 58Q14 52 14 42A14 15 0 0 1 42 42Q42 52 36 58Q56 60 61 78Q66 66 79 64Q73 58 73 49A13 14 0 0 1 99 49Q99 58 93 64Q108 66 113 80Q118 54 136 51Q129 45 129 34A15 16 0 0 1 159 34Q159 45 152 51Q172 54 177 78Q182 66 195 63Q189 57 189 48A13 14 0 0 1 215 48Q215 57 209 63Q224 66 229 80Q234 62 249 59Q243 53 243 43A14 15 0 0 1 271 43Q271 53 265 59Q285 62 290 78Q295 78 300 78V92Z'/%3E%3C/svg%3E") repeat-x 50% 100% / auto 92px;
+  pointer-events: none;
+}
+.kc .stage__screen:first-child { grid-column: 1 / -1; }
+.kc .stage .card {
+  width: 100%;
+  border: max(3px, 0.3vw) solid #120a1c;
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.25s;
+}
+.kc .stage button.card:hover { transform: translateY(-4px); }
+.kc .card--off { background: #1d0c31; }
+.kc .stage .card--free {
+  display: grid;
+  place-items: center;
+  border: 2px dashed #a98cc9;
+  background: #3d1c61;
+}
+.kc .card--free span { padding: 0 8cqw; font-weight: 700; font-size: clamp(13px, 8cqw, 26px); line-height: 1.3; text-align: center; text-wrap: balance; }
+.kc .stage .card--free:hover { border-color: var(--apricot); color: var(--apricot); }
+
+/* ---------- Danh sách bài hát ---------- */
+
+.kc .songs__top { display: flex; flex-wrap: wrap; gap: 6px 32px; align-items: baseline; justify-content: space-between; }
+.kc .songs__top .go { margin-top: 0; }
+.kc .songs__search {
+  display: block;
+  width: 100%;
+  min-height: 60px;
+  margin-top: 22px;
+  padding: 0 20px;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  color: var(--ink);
+  background: #fff;
+  font: 18px/1.4 'Be Vietnam Pro', system-ui, sans-serif;
+}
+.kc .songs__search::placeholder { color: #6d5f7f; opacity: 1; }
+.kc .songs__state { padding: 40px 0 20px; }
+.kc .songs__state a { font-weight: 700; text-underline-offset: 4px; text-decoration: underline; }
+.kc .songs { margin-top: 24px; }
+.kc .songs__list > li { border-top: 2px solid var(--ink); }
+.kc .songs__list > li:last-child { border-bottom: 2px solid var(--ink); }
+.kc .song { display: block; width: 100%; padding: 16px 0; text-align: start; overflow-wrap: anywhere; }
+.kc .song strong {
+  display: block;
+  font-family: 'Archivo', 'Be Vietnam Pro', system-ui, sans-serif;
+  font-stretch: 108%;
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 1.3;
+}
+.kc .song span { display: block; margin-top: 2px; }
+.kc .song small { margin-top: 4px; }
+.kc .song:hover strong { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
+/* ---------- Một bài đang mở ---------- */
+
+.kc .sheet { padding: 24px 20px 20px; border-radius: 14px; background: var(--paper); }
+.kc .songs__list .sheet { margin: 0 0 18px; }
+.kc .songs__list .sheet__head h3 { display: none; }
+.kc .sheet__head { overflow-wrap: anywhere; }
+.kc .sheet__head h3 { font-size: clamp(26px, 2.8vw, 36px); line-height: 1.16; }
+.kc .sheet__head p { margin-top: 6px; font-weight: 600; }
+.kc .songs__list .sheet__head p:first-of-type { margin-top: 0; }
+.kc .sheet__head .sheet__church { margin-top: 2px; font-weight: 400; }
+.kc .sheet__state { padding: 24px 0; }
+.kc .sheet__tools { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.kc .sheet__tools .btn { flex: 1 1 auto; justify-content: center; min-height: 48px; padding: 0 18px; border-radius: 12px; font-size: 16px; background: #fff; color: var(--ink); }
+.kc .sheet__tools .btn:hover { background: #e4d6f5; }
+.kc .sheet__tools .btn--main, .kc .sheet__tools .btn--main:hover { color: #fff; background: var(--plum); }
+.kc .sheet__hint { margin-top: 12px; font-size: 15px; line-height: 1.5; }
+.kc .sheet__hint a, .kc .sheet__report a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.kc .sheet__view { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.kc .sheet__view button { min-height: 42px; padding: 0 16px; border-radius: 99px; font-size: 15px; font-weight: 600; box-shadow: inset 0 0 0 1.5px #6d5f7f; }
+.kc .sheet__view button[aria-pressed='true'] { color: var(--ink); background: var(--apricot); box-shadow: none; }
+.kc .sheet__report { margin-top: 26px; font-size: 14px; }
+.kc .sheet__report a { font-weight: 400; }
+
+.kc .lyrics { margin-top: 24px; display: grid; gap: 24px; font-size: 18px; line-height: 1.6; overflow-wrap: anywhere; }
+.kc .lyrics h4 { margin-bottom: 4px; font: 700 15px/1.4 'Be Vietnam Pro', system-ui, sans-serif; color: var(--brick); }
+.kc .lyrics__row { display: grid; gap: 10px; }
+.kc .lyrics__text + .lyrics__text { color: #5b4d6d; }
+.kc .lyrics--chords .lyrics__text { padding-top: 6px; }
+.kc .lyrics--chords .lyrics__text p { line-height: 2.5; }
+.kc .ch i {
+  position: absolute;
+  margin-top: -0.35em;
+  font: 700 0.78em/1 'Be Vietnam Pro', system-ui, sans-serif;
+  color: #a32c12;
+  white-space: nowrap;
+}
+/* Hợp âm đứng một mình, không có chữ bên dưới: chừa chỗ cho khỏi đè hợp âm kế. */
+.kc .ch--bare { padding-inline-end: 1.8em; }
+
+/* ---------- Đóng góp ---------- */
+
+.kc .give { margin-top: 40px; }
+.kc .give li { display: grid; gap: 20px; padding: 26px 0 30px; border-top: 2px solid var(--ink); }
+.kc .give h3 { max-width: 24ch; margin-bottom: 8px; }
+.kc .give p { max-width: 58ch; }
+.kc .give .go { margin-top: 10px; }
+
+/* ---------- Trang hướng dẫn ---------- */
+
+.kc .hero--guide { padding-bottom: clamp(44px, 6vw, 72px); }
+.kc .hero__back { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: 8px; color: var(--apricot); font-weight: 600; text-underline-offset: 4px; }
+.kc .hero__back::before { content: '←'; margin-inline-end: 8px; }
+.kc .hero__back:hover { text-decoration: underline; }
+.kc .way { display: grid; gap: 18px; margin-top: 30px; padding-top: 28px; border-top: 2px solid var(--ink); }
+.kc .way__name > p { margin-top: 8px; max-width: 44ch; }
+.kc .way__name .go { margin-top: 8px; }
+.kc .way ol, .kc .big { counter-reset: step; }
+.kc .way li, .kc .big li { counter-increment: step; }
+.kc .way li { display: grid; grid-template-columns: 44px 1fr; padding: 10px 0; }
+.kc .way li::before { content: counter(step); font: 800 24px/1.15 'Archivo', system-ui, sans-serif; color: #a32c12; }
+.kc .big { display: grid; gap: 14px; margin-top: 30px; }
+.kc .big li { padding: 20px 22px 24px; border-radius: 14px; background: #ffffff80; }
+.kc .big li::before { content: counter(step); display: block; margin-bottom: 8px; font: 800 44px/1 'Archivo', system-ui, sans-serif; font-stretch: 110%; }
+.kc .know { display: grid; gap: 24px 48px; margin-top: 44px; }
+.kc .know dt { font-weight: 700; font-size: 19px; line-height: 1.35; }
+.kc .know dd { margin-top: 6px; max-width: 56ch; }
+
+@media (min-width: 760px) {
+  .kc .hero:not(.hero--guide) .hero__text { display: grid; grid-template-columns: 1.5fr 1fr; gap: 0 56px; align-items: start; }
+  .kc .hero:not(.hero--guide) h1 { grid-row: 1 / 3; }
+  .kc .hero:not(.hero--guide) .actions { margin-top: 20px; }
+  .kc .stage { grid-template-columns: 1fr 1.8fr 1fr; gap: 3%; align-items: center; margin-top: 48px; padding-bottom: 66px; }
+  .kc .stage__screen:first-child { grid-column: 2; grid-row: 1; }
+  .kc .stage__screen:nth-child(2) { grid-column: 1; grid-row: 1; transform: perspective(900px) rotateY(20deg); }
+  .kc .stage__screen:nth-child(3) { grid-column: 3; grid-row: 1; transform: perspective(900px) rotateY(-20deg); }
+
+  .kc .lyrics__row { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 24px; }
+  .kc .sheet { padding: 32px 34px 26px; }
+  .kc .sheet__tools .btn { flex: none; }
+  .kc .give li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 56px; align-items: center; padding: 30px 0; }
+  .kc .way { grid-template-columns: 1fr 1.5fr; gap: 56px; }
+  .kc .big { grid-template-columns: repeat(3, 1fr); }
+  .kc .know { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 960px) {
+  .kc .songs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); gap: 40px; align-items: start; }
+  .kc .songs__side { position: sticky; top: calc(var(--nav) + 20px); max-height: calc(100vh - var(--nav) - 40px); overflow: auto; border-radius: 14px; }
+  .kc .songs__list > li:first-child { border-top-color: transparent; }
+  .kc .song { padding: 14px 16px; border-radius: 12px; }
+  .kc .songs__list > li { border-width: 1px; border-color: #22103a33; }
+  .kc .songs__list > li:last-child { border-bottom-width: 1px; border-color: #22103a33; }
+  .kc .song[aria-pressed='true'] { background: var(--apricot); }
+  .kc .song[aria-pressed='true'] small { color: inherit; }
+}

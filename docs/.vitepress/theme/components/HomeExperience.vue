@@ -435,5 +435,3 @@ onBeforeUnmount(() => {
     </div>
   </div>
 </template>
-
-<style src="./home/home.css"></style>

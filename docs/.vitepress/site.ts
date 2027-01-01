@@ -38,7 +38,10 @@ export const site = {
   // service_role vào đây, vì tệp này chạy ở trình duyệt của người xem.
   community: {
     supabaseUrl: "https://zaivqiejqbcrvspuojkp.supabase.co",
-    supabaseKey: "sb_publishable_rWEXK1gfe9jLOExHU9SWzQ_QiU9Fq-D"
+    supabaseKey: "sb_publishable_rWEXK1gfe9jLOExHU9SWzQ_QiU9Fq-D",
+    // Bản đang phát hành (release.version) đã có Thư viện Bài hát và mục Công khai chưa?
+    // Khi phát hành bản có các mục này thì đổi thành true: các dòng "có từ bản kế tiếp" tự ẩn.
+    inRelease: false as boolean
   },
 
   license: "MIT"

@@ -34,7 +34,7 @@ Click the **Settings** icon in the Studio title bar. The dialog has seven tabs.
 
 The theme button in the Studio title bar (and on the Reader toolbar) cycles through light and dark color schemes. Tech booths are usually dark, so a dark theme is easier on the eyes and spills less light.
 
-## Languages and language packs
+## Languages and language packs {#ngon-ngu-va-goi-ngon-ngu}
 
 The interface comes in Vietnamese and English. Add other languages with a language pack:
 
