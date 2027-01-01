@@ -250,7 +250,7 @@ export const vi = {
     free: ['Bài đầu tiên là của hội thánh bạn?', 'Chỗ này còn trống', 'Để dành cho bài của hội thánh bạn'],
 
     songsTitle: 'Danh sách bài hát',
-    guideLink: 'Cách lấy bài và công khai bài',
+    guideLink: 'Cách nhập bài và công khai bài',
     loading: 'Đang tải danh sách bài hát…',
     error: 'Chưa tải được danh sách bài hát. Kiểm tra kết nối Internet rồi thử lại.',
     retry: 'Tải lại',
@@ -269,8 +269,8 @@ export const vi = {
     download: 'Tải bài cho Koinonia',
     fileName: 'bai-hat',
     /** Chỉ hiện khi bản đang phát hành chưa nhập được tệp bài hát (site.community.inRelease). */
-    fileNote: (version: string) => `Bản ${version} chưa nhập được tệp bài hát. Trong lúc chờ bản kế, bạn chép lời rồi dán vào phần mềm.`,
-    fileNoteLink: 'Xem cách dán',
+    fileNote: (version: string) => `Bản ${version} chưa nhập được tệp bài hát. Trong lúc chờ bản kế, bạn sao chép lời rồi dán vào Nhập hàng loạt.`,
+    fileNoteLink: 'Xem cách nhập',
     notYet: (version: string) => `Có từ bản Koinonia kế tiếp. Bản ${version} đang tải về chưa có phần này.`,
     report: 'Bài này ghi sai hoặc chưa được phép chia sẻ? Nhắn cho chúng tôi',
     sections: { verse: 'Phiên khúc', chorus: 'Điệp khúc', preChorus: 'Tiền điệp khúc', bridge: 'Câu nối', intro: 'Dạo đầu', ending: 'Kết', tag: 'Tag' },
@@ -307,37 +307,42 @@ export const vi = {
     /* Trang /community-guide */
     guide: {
       back: 'Cộng đồng',
-      title: 'Lấy bài về, đưa bài lên',
-      lead: 'Bài trong trang Cộng đồng lấy về dùng được ngay. Hội thánh bạn có bài muốn chia sẻ thì làm theo phần thứ hai.',
+      title: 'Nhập bài hát, chia sẻ bài hát',
+      lead: 'Koinonia nhập bài hát từ nguồn nào cũng được, không nhất thiết phải lấy ở trang Cộng đồng. Hội thánh bạn có bài muốn chia sẻ thì xem phần thứ hai.',
       take: {
-        title: 'Lấy bài về Koinonia',
+        title: 'Nhập bài hát vào Koinonia',
+        text: 'Lời bài hát ở đâu cũng nhập được: trang web, tài liệu Word, tin nhắn, bản bạn tự gõ hay trang Cộng đồng này. Chỉ cần chép được chữ.',
         ways: {
-          copy: {
-            title: 'Chép lời',
-            text: 'Dùng được ngay với bản Koinonia đang tải về. Dán vào phần mềm trình chiếu khác cũng được.',
+          bulk: {
+            title: 'Nhập hàng loạt',
+            text: 'Dùng được ngay với bản Koinonia đang tải về. Bạn dán lời, Koinonia chia thành slide.',
             stepsHtml: [
-              'Ở trang Cộng đồng, mở bài bạn cần rồi bấm <b>Sao chép lời</b>.',
+              'Chép lời bài hát từ nguồn bạn có.',
               'Trong Koinonia, mở một Phiên, bấm <b>+ Thêm nội dung</b>, chọn <b>Nhập hàng loạt</b>, kiểu <b>Bài hát</b>.',
-              'Dán lời vào và bấm <b>Tạo Slide</b>. Phiên khúc, điệp khúc đã có nhãn nên Koinonia tự chia.'
+              'Dán lời vào, mỗi đoạn cách nhau một dòng trống. Đầu đoạn có nhãn như <b>Phiên khúc 1:</b> hay <b>[Điệp khúc]</b> thì Koinonia nhận ra, không có nhãn thì tính là phiên khúc.',
+              'Điền <b>Thứ tự hát</b> nếu có đoạn hát lại, ví dụ V1 C V2 C. Lời chép từ trang hợp âm thì bật <b>Lọc hợp âm</b>.',
+              'Bấm <b>Xem trước…</b> để chỉnh, hoặc <b>Tạo Slide</b> để có slide ngay.'
+            ]
+          },
+          file: {
+            title: 'Nhập tệp',
+            text: 'Giữ được cả hợp âm. Nhận tệp tải từ trang Cộng đồng, và tệp ChordPro, OpenLyrics hay .txt từ nơi khác.',
+            stepsHtml: [
+              'Chép tệp bài hát vào máy có Koinonia.',
+              'Mở <b>Thư viện Bài hát</b>, bấm <b>Nhập tệp…</b> rồi chọn tệp.'
             ]
           },
           app: {
-            title: 'Lấy thẳng trong Koinonia',
-            text: 'Bài vào Thư viện Bài hát của bạn, còn nguyên hợp âm, bản dịch và thứ tự hát.',
+            title: 'Lấy bài các hội thánh đã công khai',
+            text: 'Lấy ngay trong Koinonia, còn nguyên hợp âm, bản dịch và thứ tự hát.',
             stepsHtml: [
               'Mở <b>Thư viện Phiên</b>, chọn tab <b>Bài hát công khai</b>.',
               'Tìm bài rồi bấm <b>Lấy về</b>.'
             ]
-          },
-          file: {
-            title: 'Lấy bằng tệp',
-            text: 'Khi máy chiếu không có Internet: tải ở máy khác, chép qua USB.',
-            stepsHtml: [
-              'Ở trang Cộng đồng, mở bài rồi bấm <b>Tải bài cho Koinonia</b>.',
-              'Chép tệp sang máy có Koinonia, vào <b>Thư viện Bài hát</b>, bấm <b>Nhập tệp…</b>'
-            ]
           }
         },
+        exampleText: 'Lời bạn dán vào',
+        exampleSlides: 'Slide Koinonia chia ra',
         more: 'Đọc thêm về Nhập hàng loạt'
       },
       share: {

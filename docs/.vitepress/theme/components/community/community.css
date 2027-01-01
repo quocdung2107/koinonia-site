@@ -167,6 +167,9 @@
 .kc .hero__back:hover { text-decoration: underline; }
 .kc .way { display: grid; gap: 18px; margin-top: 30px; padding-top: 28px; border-top: 2px solid var(--ink); }
 .kc .way__name > p { margin-top: 8px; max-width: 44ch; }
+.kc .example { display: grid; gap: 20px; padding: 20px; border-radius: 14px; background: var(--paper); }
+.kc .example figcaption { margin-bottom: 10px; font-weight: 700; font-size: 15px; }
+.kc .example pre { margin: 0; padding: 14px 16px; border-radius: 10px; background: #fff; font: 15px/1.55 'Be Vietnam Pro', system-ui, sans-serif; white-space: pre-wrap; }
 .kc .way__name .go { margin-top: 8px; }
 .kc .way ol, .kc .big { counter-reset: step; }
 .kc .way li, .kc .big li { counter-increment: step; }
@@ -193,6 +196,7 @@
   .kc .sheet__tools .btn { flex: none; }
   .kc .give li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 56px; align-items: center; padding: 30px 0; }
   .kc .way { grid-template-columns: 1fr 1.5fr; gap: 56px; }
+  .kc .example { grid-column: 1 / -1; grid-template-columns: 1fr 1.5fr; gap: 36px; padding: 28px; }
   .kc .big { grid-template-columns: repeat(3, 1fr); }
   .kc .know { grid-template-columns: 1fr 1fr; }
 }

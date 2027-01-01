@@ -1,11 +1,14 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { site } from '../../../site'
+import { song, splitSong } from '../../../data/home'
 import { useI18n } from '../../../i18n/useI18n'
+import HomeSlide from '../home/HomeSlide.vue'
 
-/** Hai việc của người mới: lấy bài về, và công khai bài của hội thánh mình. */
+/** Hai việc của người mới: nhập bài hát từ bất kỳ nguồn nào, và công khai bài của hội thánh mình. */
 const { t, link } = useI18n()
 const g = computed(() => t.value.community.guide)
+const slides = splitSong(song.sample)
 const notYet = computed(() => (site.community.inRelease ? '' : t.value.community.notYet(site.release.version)))
 </script>
 
@@ -17,25 +20,36 @@ const notYet = computed(() => (site.community.inRelease ? '' : t.value.community
         <h1>{{ g.title }}</h1>
         <p class="lead">{{ g.lead }}</p>
         <div class="actions">
-          <a class="btn btn--coral" href="#lay-bai">{{ g.take.title }}</a>
+          <a class="btn btn--coral" href="#nhap-bai">{{ g.take.title }}</a>
           <a class="btn btn--ghost" href="#cong-khai">{{ g.share.title }}</a>
         </div>
       </div>
     </header>
 
-    <section id="lay-bai" class="part part--white">
+    <section id="nhap-bai" class="part part--white">
       <div class="wrap">
         <h2>{{ g.take.title }}</h2>
+        <p class="lead">{{ g.take.text }}</p>
         <div v-for="(way, id) in g.take.ways" :key="id" class="way">
           <div class="way__name">
             <h3>{{ way.title }}</h3>
             <p>{{ way.text }}</p>
-            <a v-if="id === 'copy'" class="go" :href="link('/guide/content#nhap-hang-loat')">{{ g.take.more }}</a>
+            <a v-if="id === 'bulk'" class="go" :href="link('/guide/content#nhap-hang-loat')">{{ g.take.more }}</a>
             <p v-else-if="notYet" class="soon">{{ notYet }}</p>
           </div>
           <ol>
             <li v-for="s in way.stepsHtml" :key="s"><span v-html="s" /></li>
           </ol>
+          <div v-if="id === 'bulk'" class="example">
+            <figure>
+              <figcaption>{{ g.take.exampleText }}</figcaption>
+              <pre lang="en">{{ song.sample }}</pre>
+            </figure>
+            <figure>
+              <figcaption>{{ g.take.exampleSlides }}</figcaption>
+              <div class="deck"><div v-for="s in slides" :key="s" class="card"><HomeSlide :text="s" scene="night" lang="en" /></div></div>
+            </figure>
+          </div>
         </div>
       </div>
     </section>

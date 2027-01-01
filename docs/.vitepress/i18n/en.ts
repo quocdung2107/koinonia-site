@@ -232,7 +232,7 @@ export const en: Messages = {
     free: ['Could the first song be yours?', 'This screen is free', 'Saved for a song from your church'],
 
     songsTitle: 'The song list',
-    guideLink: 'How to get a song or share one',
+    guideLink: 'How to import and share songs',
     loading: 'Loading songs…',
     error: 'The songs could not be loaded. Check your Internet connection and try again.',
     retry: 'Reload',
@@ -250,8 +250,8 @@ export const en: Messages = {
     copied: 'Copied',
     download: 'Download for Koinonia',
     fileName: 'song',
-    fileNote: (version) => `Version ${version} cannot import song files yet. Until the next version, copy the lyrics and paste them into the app.`,
-    fileNoteLink: 'See how to paste them',
+    fileNote: (version) => `Version ${version} cannot import song files yet. Until the next version, copy the lyrics and paste them into Bulk import.`,
+    fileNoteLink: 'See how to import',
     notYet: (version) => `Coming in the next Koinonia version. Version ${version}, the current download, does not have this yet.`,
     report: 'Something wrong with this song, or shared without permission? Write to us',
     sections: { verse: 'Verse', chorus: 'Chorus', preChorus: 'Pre-chorus', bridge: 'Bridge', intro: 'Intro', ending: 'Ending', tag: 'Tag' },
@@ -286,37 +286,42 @@ export const en: Messages = {
 
     guide: {
       back: 'Community',
-      title: 'Get a song, share a song',
-      lead: 'Songs on the Community page are ready to use. If your church has songs to share, follow the second part.',
+      title: 'Import songs, share songs',
+      lead: 'Koinonia takes songs from any source, not only from the Community page. If your church has songs to share, see the second part.',
       take: {
-        title: 'Get a song into Koinonia',
+        title: 'Bring a song into Koinonia',
+        text: 'The lyrics can come from anywhere: a website, a Word document, a message, your own typing or this Community page. If you can copy the text, you can import it.',
         ways: {
-          copy: {
-            title: 'Copy the lyrics',
-            text: 'This works today with the version you can download. You can paste the words into other presentation software too.',
+          bulk: {
+            title: 'Bulk import',
+            text: 'Works today with the version you can download. Paste the lyrics and Koinonia splits them into slides.',
             stepsHtml: [
-              'On the Community page, open the song and click <b>Copy lyrics</b>.',
+              'Copy the lyrics from wherever you have them.',
               'In Koinonia, open a project, click <b>+ Add content</b>, then choose <b>Bulk import</b> and the <b>Song</b> type.',
-              'Paste the lyrics and click <b>Create Slides</b>. Verses and choruses are already labelled, so Koinonia splits them for you.'
+              'Paste the lyrics with a blank line between sections. Koinonia recognises labels such as <b>Verse 1:</b> or <b>[Chorus]</b> at the start of a section. A section with no label counts as a verse.',
+              'If a section repeats, fill in the <b>Singing order</b>, for example V1 C V2 C. For lyrics copied from a chord sheet, turn on <b>Remove chords</b>.',
+              'Click <b>Preview…</b> to adjust first, or <b>Create Slides</b> to get your slides right away.'
+            ]
+          },
+          file: {
+            title: 'Import a file',
+            text: 'Keeps the chords. Takes files downloaded from the Community page, and ChordPro, OpenLyrics or .txt files from elsewhere.',
+            stepsHtml: [
+              'Copy the song file to the computer that has Koinonia.',
+              'Open the <b>Song Library</b>, click <b>Import files…</b> and choose the file.'
             ]
           },
           app: {
-            title: 'From inside Koinonia',
-            text: 'The song goes into your Song Library with its chords, translations and arrangement.',
+            title: 'Take a song another church shared',
+            text: 'Right inside Koinonia, with chords, translations and arrangement intact.',
             stepsHtml: [
               'Open the <b>Session Library</b> and choose the <b>Public songs</b> tab.',
               'Find the song and click <b>Copy to library</b>.'
             ]
-          },
-          file: {
-            title: 'With a file',
-            text: 'For a projection computer with no Internet: download on another computer and carry it over on a USB stick.',
-            stepsHtml: [
-              'On the Community page, open the song and click <b>Download for Koinonia</b>.',
-              'Copy the file to the computer that has Koinonia, open the <b>Song Library</b> and click <b>Import files…</b>'
-            ]
           }
         },
+        exampleText: 'The lyrics you paste',
+        exampleSlides: 'The slides Koinonia makes',
         more: 'Read more about Bulk import'
       },
       share: {

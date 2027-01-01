@@ -77,7 +77,7 @@ function download() {
         <button type="button" class="btn" :class="{ 'btn--main': !site.community.inRelease }" @click="copy">{{ copied ? c.copied : c.copy }}</button>
         <button type="button" class="btn" :class="{ 'btn--main': site.community.inRelease }" @click="download">{{ c.download }}</button>
       </div>
-      <p v-if="!site.community.inRelease" class="sheet__hint">{{ c.fileNote(site.release.version) }} <a :href="link('/community-guide#lay-bai')">{{ c.fileNoteLink }}</a></p>
+      <p v-if="!site.community.inRelease" class="sheet__hint">{{ c.fileNote(site.release.version) }} <a :href="link('/community-guide#nhap-bai')">{{ c.fileNoteLink }}</a></p>
 
       <div v-if="song.languages.length > 1 || canChord" class="sheet__view">
         <template v-if="song.languages.length > 1">
