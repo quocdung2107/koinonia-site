@@ -33,15 +33,12 @@ export const site = {
     msStore: "https://apps.microsoft.com/detail/9N0ZHC3CM1D2"
   },
 
-  // Giai đoạn 1 — trang /community đọc trực tiếp bảng "songs" qua
-  // Supabase REST API (PostgREST), dùng ANON KEY (chỉ có quyền đọc nhờ
-  // RLS policy "read_public" — xem supabase/001_songs_raw.sql).
-  // KHÔNG bao giờ điền service_role key vào đây, vì file này chạy ở
-  // trình duyệt của người xem web (public).
+  // Trang /community đọc bài hát các hội thánh công khai từ app, trong kho Supabase của Koinonia.
+  // Đây là khoá CÔNG KHAI, chỉ đọc được những gì RLS cho phép. Không bao giờ đặt khoá secret hay
+  // service_role vào đây, vì tệp này chạy ở trình duyệt của người xem.
   community: {
-    supabaseUrl: "https://YOUR_PROJECT_REF.supabase.co",
-    supabaseAnonKey: "YOUR_SUPABASE_ANON_KEY",
-    table: "songs"
+    supabaseUrl: "https://zaivqiejqbcrvspuojkp.supabase.co",
+    supabaseKey: "sb_publishable_rWEXK1gfe9jLOExHU9SWzQ_QiU9Fq-D"
   },
 
   license: "MIT"

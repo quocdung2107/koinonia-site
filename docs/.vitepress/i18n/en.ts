@@ -225,13 +225,19 @@ export const en: Messages = {
 
   community: {
     loading: 'Loading songs…',
-    errorHtml:
-      'Community songs could not be loaded. If you run this site, check <code>community.supabaseUrl</code> / <code>supabaseAnonKey</code> in <code>docs/.vitepress/site.ts</code>.',
-    empty: 'No songs have been shared yet.',
-    copy: 'Copy',
+    error: 'The songs could not be loaded. Check your Internet connection and try again.',
+    retry: 'Reload',
+    empty: 'No songs have been made public yet.',
+    noMatch: 'No matching songs.',
+    search: 'Search by title, author or lyrics',
+    loadingSong: 'Loading lyrics…',
+    songError: 'This song could not be loaded.',
+    more: 'Show more',
+    copy: 'Copy lyrics',
     copied: 'Copied',
-    download: 'Download .txt',
-    fileName: 'song'
+    download: 'Download for Koinonia',
+    fileName: 'song',
+    sections: { verse: 'Verse', chorus: 'Chorus', preChorus: 'Pre-chorus', bridge: 'Bridge', intro: 'Intro', ending: 'Ending', tag: 'Tag' }
   },
 
   products: {

@@ -5,11 +5,11 @@ description: Koinonia Bible xử lý dữ liệu của bạn như thế nào.
 
 # Chính sách quyền riêng tư
 
-*Áp dụng cho Koinonia Bible trên Windows (gồm bản Microsoft Store), macOS và Linux. Cập nhật ngày 08/12/2026.*
+*Áp dụng cho Koinonia Bible trên Windows (gồm bản Microsoft Store), macOS và Linux. Cập nhật ngày 01/01/2027.*
 
 ## Tóm tắt
 
-Koinonia Bible là ứng dụng chạy trên máy của bạn. Ứng dụng không thu thập dữ liệu cá nhân, không gửi số liệu sử dụng, không có quảng cáo và không theo dõi bạn. Mọi thứ bạn tạo ra được lưu trên chính máy tính đó.
+Koinonia Bible là ứng dụng chạy trên máy của bạn. Ứng dụng không gửi số liệu sử dụng, không có quảng cáo và không theo dõi bạn. Mọi thứ bạn tạo ra được lưu trên chính máy tính đó, trừ phần bạn chủ động gửi sang máy khác hoặc công khai.
 
 ## Dữ liệu lưu trên máy
 
@@ -21,7 +21,7 @@ Koinonia Bible là ứng dụng chạy trên máy của bạn. Ứng dụng khô
 - Ảnh, video, âm thanh bạn đưa vào slide (bản sao hoặc đường dẫn tới file gốc).
 - Cài đặt giao diện và cài đặt theo máy.
 
-Các dữ liệu này không được gửi đi đâu. Gỡ ứng dụng và xoá thư mục dữ liệu là xoá hết. Khi bạn tự xuất file `.kon` hoặc `.kgroup`, file đó chứa nội dung bạn đã chọn xuất và đi tới nơi bạn gửi.
+Các dữ liệu này không được gửi đi đâu nếu bạn không dùng các tính năng chia sẻ nêu dưới đây. Gỡ ứng dụng và xoá thư mục dữ liệu là xoá hết. Khi bạn tự xuất file `.kon` hoặc `.kgroup`, file đó chứa nội dung bạn đã chọn xuất và đi tới nơi bạn gửi.
 
 ## Điều khiển bằng điện thoại
 
@@ -29,9 +29,21 @@ Khi bạn bật **Điều khiển từ xa**, ứng dụng mở một máy chủ 
 
 Hệ điều hành có thể hỏi quyền cho ứng dụng nhận kết nối mạng ở lần bật đầu tiên. Đây là quyền cần cho tính năng này.
 
-## Tài khoản (thử nghiệm)
+## Bài hát dùng chung giữa các máy
 
-Tab **Tài khoản** trong Cài đặt là tính năng đang phát triển và chỉ hoạt động khi được cấu hình với một máy chủ đồng bộ. Nếu bạn đăng nhập ở đó, email và mật khẩu được gửi tới máy chủ đó để xác thực; phiên đăng nhập được mã hoá và lưu trên máy bằng cơ chế bảo mật của hệ điều hành. Không đăng nhập thì không có dữ liệu nào được gửi.
+Khi bạn ghép hai máy, bài hát và Phiên bạn gửi đi thẳng từ máy này sang máy kia, có mã hoá. Mặc định hai máy chỉ trao đổi trong mạng nội bộ.
+
+Nếu bạn bật **Đồng bộ qua Internet**, hai máy tìm nhau nhờ máy chủ của Koinonia trên Supabase và máy chủ STUN của Cloudflare và Google. Các máy chủ này thấy địa chỉ Internet của máy bạn. Lời hẹn kết nối được mã hoá, còn bài hát và Phiên không đi qua và không được lưu ở máy chủ nào.
+
+## Tài khoản và bài hát công khai
+
+Bạn chỉ cần tài khoản khi hội thánh muốn công khai bài hát. Xem và lấy bài công khai không cần tài khoản.
+
+Nếu bạn đăng nhập bằng Google, máy chủ của Koinonia trên Supabase nhận email, tên và ảnh đại diện trong tài khoản Google đó. Phiên đăng nhập được mã hoá và lưu trên máy bằng cơ chế bảo mật của hệ điều hành. Email không hiện cho người khác.
+
+Khi bạn bấm **Công khai** ở một bài, lời, hợp âm, tác giả, nguồn và tên, tỉnh thành của hội thánh được đưa lên Internet để ai cũng xem được. Ghi chú, thẻ và cách trình chiếu không được gửi. Bạn gỡ bài xuống được bất cứ lúc nào, nhưng bản người khác đã lấy về vẫn còn ở máy họ. Muốn xoá tài khoản và mọi bài đã công khai, liên hệ qua trang [Hỗ trợ](/support).
+
+Khi bạn báo một bài, lý do và cách liên lạc bạn điền được gửi cho người vận hành.
 
 ## Quyền ứng dụng yêu cầu
 
@@ -39,7 +51,7 @@ Bản Microsoft Store khai báo quyền "Sử dụng tất cả tài nguyên c�
 
 ## Trẻ em
 
-Ứng dụng không thu thập thông tin của bất kỳ ai, kể cả trẻ em.
+Ứng dụng không dành riêng cho trẻ em và không chủ ý thu thập thông tin của trẻ em. Người đăng ký hội thánh phải là người lớn.
 
 ## Thay đổi chính sách
 
