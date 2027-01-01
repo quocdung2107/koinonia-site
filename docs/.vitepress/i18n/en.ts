@@ -224,7 +224,8 @@ export const en: Messages = {
     latest: 'Open the latest release',
     kinds: {
       msi: 'MSI installer (x64)',
-      dmg: 'DMG disk image (x64)',
+      dmgArm: 'DMG for Apple silicon (M1 or later)',
+      dmg: 'DMG for Intel chips',
       zip: 'ZIP archive (x64)',
       appimage: 'AppImage (x86_64)',
       deb: '.deb package (amd64)'

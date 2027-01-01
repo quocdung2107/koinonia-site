@@ -239,7 +239,8 @@ export const vi = {
     /** Theo `kind` của từng file trong site.ts. */
     kinds: {
       msi: 'Trình cài MSI (x64)',
-      dmg: 'Ảnh đĩa DMG (x64)',
+      dmgArm: 'DMG cho Apple Silicon (M1 trở lên)',
+      dmg: 'DMG cho chip Intel',
       zip: 'Gói ZIP (x64)',
       appimage: 'AppImage (x86_64)',
       deb: 'Gói .deb (amd64)'

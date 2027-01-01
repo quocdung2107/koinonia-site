@@ -5,7 +5,7 @@ description: Tải Koinonia Bible 3.4.0 cho Windows, macOS và Linux.
 
 # Tải xuống
 
-Koinonia Bible miễn phí cho cá nhân, Hội Thánh và mục đích phi lợi nhuận. Bản 3.4.0 có cho Windows và Linux; bản macOS 3.4.0 đang được chuẩn bị. Đọc, soạn và trình chiếu không cần Internet.
+Koinonia Bible miễn phí cho cá nhân, Hội Thánh và mục đích phi lợi nhuận. Có bản cho Windows, macOS và Linux. Đọc, soạn và trình chiếu không cần Internet.
 
 <DownloadCard />
 
@@ -16,7 +16,7 @@ Koinonia Bible miễn phí cho cá nhân, Hội Thánh và mục đích phi lợ
 | Hệ điều hành | Nên dùng | Ghi chú |
 |---|---|---|
 | Windows 10/11 (64-bit) | Microsoft Store, hoặc file `.msi` | Bản Store tự cập nhật. File `.msi` chưa ký số nên Windows SmartScreen có thể hỏi lại; chọn **Thông tin thêm → Vẫn chạy**. |
-| macOS | File `.dmg` của [bản 3.1.0](https://github.com/quocdung2107/koinonia-site/releases/tag/v3.1.0) | Bản mới hơn sẽ có ở trang này khi dựng xong. Bản 3.1.0 dựng cho chip Intel (x64). Ứng dụng chưa được Apple công chứng: lần đầu mở, vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật** và bấm **Vẫn mở**. |
+| macOS | File `.dmg` đúng loại chip | Vào **menu Apple → Giới thiệu về máy Mac này** để xem chip: M1 trở lên dùng `-mac-arm64.dmg`, Intel dùng `-mac-x64.dmg`. Ứng dụng chưa được Apple công chứng: lần đầu mở, vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật** và bấm **Vẫn mở**. |
 | Linux | `.AppImage` hoặc `.deb` | AppImage chạy trên hầu hết bản phân phối (cấp quyền thực thi trước khi mở). Gói `.deb` dành cho Ubuntu, Debian và các bản dựa trên chúng. |
 
 ## Có gì trong gói cài

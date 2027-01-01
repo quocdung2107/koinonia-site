@@ -29,7 +29,7 @@ Tải bản phù hợp ở trang [Tải xuống](/download).
 
 **Windows.** Cài từ Microsoft Store, hoặc chạy file `Koinonia-Bible-3.4.0-x64.msi`. File MSI chưa ký số nên Windows có thể hiện cảnh báo SmartScreen; chọn **Thông tin thêm → Vẫn chạy**. Sau khi cài, file `.kon` trên máy mở được bằng nhấp đúp.
 
-**macOS.** Bản 3.4.0 đang được chuẩn bị. Với bản đang có, mở file `.dmg`, kéo Koinonia Bible vào Applications. Ứng dụng chưa được Apple công chứng, nên lần mở đầu tiên macOS sẽ chặn. Vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, bấm **Vẫn mở**.
+**macOS.** Chọn file `.dmg` đúng loại chip (xem [Tải xuống](/download)), mở ra, kéo Koinonia Bible vào Applications. Ứng dụng chưa được Apple công chứng, nên lần mở đầu tiên macOS sẽ chặn. Vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, bấm **Vẫn mở**.
 
 **Linux.** Với AppImage, cấp quyền thực thi (`chmod +x Koinonia-Bible-3.4.0-linux-x86_64.AppImage`) rồi chạy. Với Ubuntu/Debian, cài gói `.deb` bằng trình quản lý gói hoặc `sudo apt install ./Koinonia-Bible-3.4.0-linux-amd64.deb`.
 

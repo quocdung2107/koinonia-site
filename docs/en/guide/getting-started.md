@@ -1,7 +1,7 @@
 ---
 title: Introduction & installation
 description: What Koinonia Bible 3.4.0 is, how to install it on Windows, macOS and Linux, and what to do the first time you open it.
-sourceHash: "f6da60b81f"
+sourceHash: "376fb52566"
 ---
 
 # Introduction & installation
@@ -30,7 +30,7 @@ Get the right file from the [Download](/download) page.
 
 **Windows.** Install from the Microsoft Store, or run `Koinonia-Bible-3.4.0-x64.msi`. The MSI file is not code-signed, so Windows may show a SmartScreen warning; choose **More info → Run anyway**. After installing, you can open `.kon` files by double-clicking them.
 
-**macOS.** Version 3.4.0 is on its way. With the version available now, open the `.dmg` file and drag Koinonia Bible to Applications. The app is not notarized by Apple, so macOS blocks it the first time. Go to **System Settings → Privacy & Security** and click **Open Anyway**.
+**macOS.** Choose the `.dmg` file for your chip (see [Download](/download)), open it and drag Koinonia Bible to Applications. The app is not notarized by Apple, so macOS blocks it the first time. Go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
 **Linux.** For the AppImage, make it executable (`chmod +x Koinonia-Bible-3.4.0-linux-x86_64.AppImage`) and run it. On Ubuntu or Debian, install the `.deb` package with your package manager or `sudo apt install ./Koinonia-Bible-3.4.0-linux-amd64.deb`.
 
