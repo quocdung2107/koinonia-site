@@ -1,7 +1,7 @@
 ---
 title: Install and get started
 description: Install Koinonia Bible 3.4.0 on Windows, macOS or Linux and put your first slide on the screen.
-sourceHash: "7f394008c4"
+sourceHash: "ad5ef7296c"
 ---
 
 # Install and get started {#introduction-installation}
@@ -63,7 +63,7 @@ The app opens in **Studio** with a session already made. Each service is one ses
 2. **Choose the screen.** Plug in the projector or TV. In **Studio**, open **Session settings**, go to **Outputs** and pick it. See [Outputs](/guide/outputs).
 3. **Add content.** Click **+ Add content** and choose **Bible** or **Bulk import**. See [Adding content](/guide/content).
 4. **Start.** Click **Present** in the title bar to open the Show control window, then click **Start show**.
-5. **Try it.** Click a slide, press → for the next one, press **Blank** for a black screen. When you're done, click **End show…**. See [Show control](/guide/controller).
+5. **Try it.** Click a slide, press → for the next one, press **Blank** for a black screen. When you're done, click **End show…** See [Show control](/guide/controller).
 
 Studio shows the same five steps and ticks off the ones you've done. If you close the list, click **?** and choose **Show the first five steps again**.
 

@@ -50,6 +50,6 @@ Còn để màn "Song ngữ" tự hiện đúng lời dịch mỗi khi màn chí
 
 ## Gửi riêng một Nhóm: tệp .kgroup {#goi-nhom-kgroup}
 
-Khi chỉ muốn gửi một bài hát đã làm xong, không cần gửi cả Phiên: chọn Nhóm, ⋯ → **Xuất gói nhóm (.kgroup)…**. Trong tệp có slide, ảnh, video và kịch bản chạy. Đánh dấu **Nhúng file nhạc vào gói** nếu muốn nhạc đi cùng.
+Khi chỉ muốn gửi một bài hát đã làm xong, không cần gửi cả Phiên: chọn Nhóm, ⋯ → **Xuất gói nhóm (.kgroup)…** Trong tệp có slide, ảnh, video và kịch bản chạy. Đánh dấu **Nhúng file nhạc vào gói** nếu muốn nhạc đi cùng.
 
 Người nhận mở **+ Thêm nội dung → Gói nhóm**, chọn tệp. Ứng dụng hỏi Nhóm này sẽ dùng màn nào của họ, rồi bấm **Nhập**. Nhóm vào cuối Phiên đang mở. Phần này có ở chế độ **Đầy đủ**.

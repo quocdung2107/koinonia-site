@@ -1,7 +1,7 @@
 ---
 title: Design
 description: Choose a ready-made set for the service, change colors, fonts and layout, and update slides you already made.
-sourceHash: "8a8f00f83a"
+sourceHash: "09f515923c"
 ---
 
 # Design
@@ -35,7 +35,7 @@ A **design set** is one theme with a layout for each kind of page. A set for son
 
 A slide keeps the look it had when it was made. Change the theme's colors today and last week's slides stay as they were; only slides you make afterwards use the new colors.
 
-When you do want to change existing slides, click **Update … slides**, or open the **Slide** tab on the right in Studio and click **Apply…**.
+When you do want to change existing slides, click **Update … slides**, or open the **Slide** tab on the right in Studio and click **Apply…**
 
 ## Editing in the Design tab {#the-design-page}
 

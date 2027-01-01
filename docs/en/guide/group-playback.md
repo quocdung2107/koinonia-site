@@ -1,7 +1,7 @@
 ---
 title: Group run scripts
 description: Let a whole song follow its music, color the lyrics as they are sung, make an instrumental and start songs from a list.
-sourceHash: "a23703189b"
+sourceHash: "6ad2780359"
 ---
 
 # Group run scripts
@@ -14,7 +14,7 @@ This needs **Full** mode, which you turn on in **Settings → General**.
 
 ## Make a song follow its music {#creating-a-script}
 
-1. In Studio, select the song's Group and choose ⋯ → **Create run script…**.
+1. In Studio, select the song's Group and choose ⋯ → **Create run script…**
 2. Click the slides in the left column in the order they are sung. If the chorus is sung three times, click it three times. If the slides are already in the right order, click **Add all in order**.
 3. Under **Clock**, choose music and then the music file.
 4. Click **Listen**. Each time the next slide should appear, press **M**. The app records the time and moves to the next step, so you're finished when the song ends.
@@ -34,7 +34,7 @@ To repeat part of it, such as looping announcements, select those steps and crea
 
 On the projector and on phones, the words change color as they are sung. Choose the music for the Group first, then open the **Timed lyrics** tab in the run script dialog.
 
-If you have a lyrics file with times, click **Import LRC file…**. If not, Koinonia can listen and work out the times:
+If you have a lyrics file with times, click **Import LRC file…** If not, Koinonia can listen and work out the times:
 
 1. Click **Time lyrics from the music…** and paste the words.
 2. Choose **Fast** or **Thorough**. Thorough takes three to four times as long and gives more exact times.

@@ -1,7 +1,7 @@
 ---
 title: Songs
 description: Put songs in the Collection, turn them into slides, print chord sheets, share between two computers and with other churches.
-sourceHash: "ecc5f90e04"
+sourceHash: "866d32c337"
 ---
 
 # Songs
@@ -50,7 +50,7 @@ If the same song was changed on both before they could exchange it, Koinonia kee
 
 **When the computers are in different places.** The first pairing and sync still have to happen on one network. After that, turn on **Sync over the Internet when the computers are on different networks** on both. They talk directly to each other, so Koinonia must be open on both at the same time.
 
-Some networks block this kind of connection. In that case click **Save Song bundle…**, send the file by chat or USB, and on the other computer click **Import Song bundle…**. Importing it twice doesn't create duplicates.
+Some networks block this kind of connection. In that case click **Save Song bundle…**, send the file by chat or USB, and on the other computer click **Import Song bundle…** Importing it twice doesn't create duplicates.
 
 Paired computers can also send each other whole [sessions](/guide/projects).
 
@@ -60,7 +60,7 @@ These are songs other churches have shared. Find one and click **Copy to library
 
 To share a song from your church:
 
-1. On that song in the Collection, click **Make public…**.
+1. On that song in the Collection, click **Make public…**
 2. The first time, sign in with Google and register your church's name and city or province. A church is approved once. After that you share songs yourself.
 3. Fill in the author and source, look over what people will see, tick the box confirming that your church has the right to share the song, and make it public.
 

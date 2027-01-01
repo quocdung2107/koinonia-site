@@ -9,7 +9,7 @@ Nền động là những cảnh chuyển động nhẹ phía sau chữ: sao, á
 
 ## Đặt nền động cho slide {#mo-hop-nen-đong}
 
-Ở tab Soạn, chọn slide, mở tab **Slide** ở cột phải, tìm mục **Nền** rồi bấm **Tuỳ chỉnh nền động…**.
+Ở tab Soạn, chọn slide, mở tab **Slide** ở cột phải, tìm mục **Nền** rồi bấm **Tuỳ chỉnh nền động…**
 
 Nhanh nhất là sang tab **Mẫu** và bấm một mẫu: Giáng Sinh, Phục Sinh, Lễ Ngũ Tuần, Xuân, Thu, Đêm thờ phượng, Cầu nguyện, Biển lặng… Khung xem trước dùng đúng slide bạn đang sửa, nên thấy ngay chữ có dễ đọc không. Nếu chữ chìm vào nền, hộp này sẽ báo, và bạn bấm **Thêm lớp phủ tối 40%**.
 
@@ -36,7 +36,7 @@ Chỉnh xong một cảnh vừa ý, bấm **Lưu làm mẫu** để tuần sau d
 
 ### Gửi mẫu cho người khác {#goi-mau}
 
-**Xuất gói…** ghi các mẫu thành một tệp nhỏ, người nhận bấm **Nhập gói…**. Ảnh và tệp Lottie lấy từ máy bạn không nằm trong gói, phải gửi riêng. Mẫu lưu theo máy, không đi theo Phiên.
+**Xuất gói…** ghi các mẫu thành một tệp nhỏ, người nhận bấm **Nhập gói…** Ảnh và tệp Lottie lấy từ máy bạn không nằm trong gói, phải gửi riêng. Mẫu lưu theo máy, không đi theo Phiên.
 
 ## Đổi nền khi bấm Tiếp {#đoi-nen-theo-buoc}
 

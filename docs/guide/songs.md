@@ -49,7 +49,7 @@ Nếu cùng một bài mà cả hai máy đều sửa trước khi kịp trao đ
 
 **Hai máy ở hai nơi khác nhau.** Lần đầu vẫn phải ghép và đồng bộ trong cùng một mạng. Sau đó bật **Đồng bộ qua Internet khi hai máy không chung mạng** ở cả hai máy. Hai máy nói chuyện thẳng với nhau, nên phải cùng mở Koinonia một lúc.
 
-Có những mạng không cho nối kiểu này. Khi đó bấm **Lưu Gói bài hát…**, gửi tệp qua Zalo hoặc USB, rồi ở máy kia bấm **Nhập Gói bài hát…**. Nhập lại nhiều lần cũng không bị trùng bài.
+Có những mạng không cho nối kiểu này. Khi đó bấm **Lưu Gói bài hát…**, gửi tệp qua Zalo hoặc USB, rồi ở máy kia bấm **Nhập Gói bài hát…** Nhập lại nhiều lần cũng không bị trùng bài.
 
 Hai máy đã ghép còn gửi được cả [Phiên](/guide/projects#xuat-va-nhap-kon) cho nhau.
 
@@ -59,7 +59,7 @@ Hai máy đã ghép còn gửi được cả [Phiên](/guide/projects#xuat-va-nh
 
 Muốn chia sẻ bài của hội thánh mình:
 
-1. Ở bài đó trong Bộ sưu tập, bấm **Công khai…**.
+1. Ở bài đó trong Bộ sưu tập, bấm **Công khai…**
 2. Lần đầu, đăng nhập bằng Google và đăng ký tên hội thánh, tỉnh thành. Hội thánh được duyệt một lần, từ đó tự chia sẻ.
 3. Điền tác giả và nguồn, xem lại phần mọi người sẽ thấy, đánh dấu xác nhận hội thánh có quyền chia sẻ bài này, rồi bấm **Công khai**.
 

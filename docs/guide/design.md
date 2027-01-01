@@ -34,7 +34,7 @@ Một **Bộ thiết kế** là một chủ đề đi cùng bố cục cho từn
 
 Slide giữ nguyên vẻ của nó từ lúc được tạo. Hôm nay bạn đổi chủ đề sang màu khác thì slide tuần trước vẫn như cũ, chỉ slide tạo sau mới theo màu mới.
 
-Khi muốn đổi cả slide đã có, bạn bấm **Cập nhật … slide**, hoặc mở tab **Slide** ở cột phải và bấm **Áp…**.
+Khi muốn đổi cả slide đã có, bạn bấm **Cập nhật … slide**, hoặc mở tab **Slide** ở cột phải và bấm **Áp…**
 
 ## Sửa trong trang Thiết kế {#trang-thiet-ke}
 

@@ -1,7 +1,7 @@
 ---
 title: Groups & Group Locks
 description: Gather slides into the parts of a service, lock them so nothing shifts, and send a single Group to another computer.
-sourceHash: "448248f60c"
+sourceHash: "b7c9ce2278"
 ---
 
 # Groups & Group Locks
@@ -51,6 +51,6 @@ To have that screen show the right translation by itself each time the Main outp
 
 ## Sending one Group: .kgroup files {#goi-nhom-kgroup}
 
-To send a single finished song, you don't need the whole session. Select the Group and choose ⋯ → **Export group package (.kgroup)…**. The file holds its slides, pictures, video and run script. Tick **Embed music files in the package** to include the music.
+To send a single finished song, you don't need the whole session. Select the Group and choose ⋯ → **Export group package (.kgroup)…** The file holds its slides, pictures, video and run script. Tick **Embed music files in the package** to include the music.
 
 The other person opens **+ Add content → Group package** and chooses the file. The app asks which of their outputs the Group should use; then they click **Import**. The Group is added at the end of the open session. This needs **Full** mode.

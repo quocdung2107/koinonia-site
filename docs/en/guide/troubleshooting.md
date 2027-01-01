@@ -1,7 +1,7 @@
 ---
 title: Troubleshooting
 description: What to do when Koinonia won't open, slides don't change, a phone won't connect or a video has no sound.
-sourceHash: "aeecf47a1d"
+sourceHash: "d6637cb92f"
 ---
 
 # Troubleshooting
@@ -70,7 +70,7 @@ If you are in the middle of a service, go to the [quick table](/guide/service-ch
 
 ## Timed lyrics
 
-**The listening files won't download.** The first time needs the Internet for about 330 MB. If your connection is slow, download them on another computer, copy them over and click **Use existing files…**.
+**The listening files won't download.** The first time needs the Internet for about 330 MB. If your connection is slow, download them on another computer, copy them over and click **Use existing files…**
 
 **Many lines say "Doesn't match".** The singer on the recording uses other words than the ones you pasted, or repeats a section. Change the lyrics to what you hear and time them again.
 
@@ -86,7 +86,7 @@ If you are in the middle of a service, go to the [quick table](/guide/service-ch
 
 **The computers can't find each other.** They must be on the same network and run the same version of Koinonia. If Windows asks about the firewall, allow private networks. If that doesn't help, type the address shown under the code.
 
-**They won't connect from different networks.** Many networks block this kind of connection. Send the songs with **Save Song bundle…**.
+**They won't connect from different networks.** Many networks block this kind of connection. Send the songs with **Save Song bundle…**
 
 ## Still stuck? {#still-not-solved}
 

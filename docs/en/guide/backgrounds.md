@@ -1,7 +1,7 @@
 ---
 title: Animated backgrounds
 description: Put a moving background such as stars, candlelight or snow behind your slides, and keep it running smoothly.
-sourceHash: "0f2222c1be"
+sourceHash: "7c9ef51f2d"
 ---
 
 # Animated backgrounds
@@ -10,7 +10,7 @@ Animated backgrounds are quiet moving scenes behind the text: stars, candlelight
 
 ## Adding one to a slide {#opening-the-animated-background-dialog}
 
-In Studio, select a slide, open the **Slide** tab on the right, find **Background** and click **Customize animated background…**.
+In Studio, select a slide, open the **Slide** tab on the right, find **Background** and click **Customize animated background…**
 
 The quickest way is the **Presets** tab. Click one: Christmas, Easter, Pentecost, Spring, Autumn, Worship night, Prayer, Calm sea and others. The preview uses your own slide, so you can see at once whether the text is readable. If it gets lost in the background, the dialog says so and you can click **Add 40% dark overlay**.
 
@@ -37,7 +37,7 @@ When you've made something you like, click **Save as preset** and use it again n
 
 ### Sending presets to someone {#preset-packs}
 
-**Export pack…** writes your presets to a small file, and the other person clicks **Import pack…**. Pictures and Lottie files from your computer are not in the pack, so send those separately. Presets belong to the computer and don't travel with a session.
+**Export pack…** writes your presets to a small file, and the other person clicks **Import pack…** Pictures and Lottie files from your computer are not in the pack, so send those separately. Presets belong to the computer and don't travel with a session.
 
 ## Changing the background when you press Next {#changing-the-background-by-step}
 

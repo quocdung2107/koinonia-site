@@ -13,7 +13,7 @@ Phần này có ở chế độ **Đầy đủ**, bật ở **Cài đặt → Ch
 
 ## Cho một bài hát chạy theo nhạc {#tao-kich-ban}
 
-1. Ở tab Soạn, chọn Nhóm của bài, mở ⋯ → **Tạo kịch bản chạy…**.
+1. Ở tab Soạn, chọn Nhóm của bài, mở ⋯ → **Tạo kịch bản chạy…**
 2. Bấm vào các slide ở cột trái theo đúng thứ tự hát. Điệp khúc hát ba lần thì bấm ba lần. Nếu thứ tự slide đã đúng sẵn, bấm **Thêm tất cả theo thứ tự**.
 3. Ở mục **Đồng hồ**, chọn **Theo nhạc** rồi chọn tệp nhạc.
 4. Bấm **Nghe**. Mỗi khi tới câu cần sang slide, bấm phím **M**. Ứng dụng ghi mốc và tự sang bước kế, nên nghe hết bài là xong.
@@ -33,7 +33,7 @@ Hết kịch bản thì sao cũng do bạn chọn ở **Khi hết**: dừng ở 
 
 Trên màn chiếu và trên điện thoại, chữ đổi màu đúng lúc câu đó được hát. Chọn nhạc cho Nhóm trước, rồi mở tab **Lời theo nhạc** trong hộp kịch bản.
 
-Có sẵn tệp lời kèm giờ thì bấm **Nhập tệp LRC…**. Chưa có thì để Koinonia nghe và căn giúp:
+Có sẵn tệp lời kèm giờ thì bấm **Nhập tệp LRC…** Chưa có thì để Koinonia nghe và căn giúp:
 
 1. Bấm **Căn lời từ bản nhạc…** và dán lời.
 2. Chọn **Nhanh** hoặc **Kỹ**. Kỹ lâu gấp ba, bốn lần, đổi lại mốc chính xác hơn.

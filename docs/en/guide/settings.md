@@ -1,7 +1,7 @@
 ---
 title: Settings
 description: Change the language, switch to Full mode, add a language pack, connect other devices and see the shortcuts.
-sourceHash: "9f047ccdfe"
+sourceHash: "8d733183f6"
 ---
 
 # Settings

@@ -13,7 +13,7 @@ Nút ⚙ ở thanh trên cùng mở cài đặt của máy này. Nút **Cài đ�
 - **Kinh Thánh:** thêm, kiểm tra và xoá [bản dịch](/guide/bible-data).
 - **Tài khoản:** chỉ cần khi hội thánh muốn [chia sẻ bài hát](/guide/songs#bai-hat-chia-se).
 - **Kết nối (API):** cho thiết bị khác chuyển slide, xem [bên dưới](#ket-noi-api).
-- **Giới thiệu:** số phiên bản, cách liên hệ và nút **Xuất báo cáo lỗi…**.
+- **Giới thiệu:** số phiên bản, cách liên hệ và nút **Xuất báo cáo lỗi…**
 
 Hướng dẫn nói tới một nút mà bạn tìm không ra thì gần như chắc là máy đang ở chế độ **Cơ bản**. Đổi sang **Đầy đủ** ở mục **Chung**.
 

@@ -67,7 +67,7 @@ description: Cách xử lý khi Koinonia không mở được, slide không đ�
 
 ## Lời theo nhạc
 
-**Không tải được phần nghe lời.** Lần đầu cần Internet để tải khoảng 330 MB. Mạng yếu thì tải ở máy khác, chép sang rồi dùng **Lấy từ tệp có sẵn…**.
+**Không tải được phần nghe lời.** Lần đầu cần Internet để tải khoảng 330 MB. Mạng yếu thì tải ở máy khác, chép sang rồi dùng **Lấy từ tệp có sẵn…**
 
 **Nhiều dòng "Nghe không khớp".** Người hát trong bản thu hát khác với lời bạn dán, hoặc hát lặp thêm một đoạn. Sửa lời cho đúng như đang nghe rồi căn lại.
 
@@ -83,7 +83,7 @@ description: Cách xử lý khi Koinonia không mở được, slide không đ�
 
 **Hai máy không thấy nhau.** Hai máy phải cùng mạng và cùng phiên bản Koinonia. Windows có hỏi về tường lửa thì chọn cho phép ở mạng riêng. Vẫn không thấy thì gõ địa chỉ hiện dưới mã.
 
-**Khác mạng thì không nối được.** Nhiều mạng chặn cách nối này. Gửi bài bằng **Lưu Gói bài hát…**.
+**Khác mạng thì không nối được.** Nhiều mạng chặn cách nối này. Gửi bài bằng **Lưu Gói bài hát…**
 
 ## Vẫn chưa được? {#van-chua-giai-quyet-đuoc}
 

@@ -58,7 +58,7 @@ Lần đầu mở, Koinonia hỏi bạn muốn dùng chế độ nào. Nếu cò
 2. **Chọn màn hình chiếu.** Cắm máy chiếu hoặc TV vào máy. Ở tab **Soạn**, bấm **Cài đặt Phiên**, mục **Màn hình chiếu**, rồi chọn máy chiếu. Xem [Màn hình chiếu](/guide/outputs).
 3. **Thêm nội dung.** Bấm **+ Thêm nội dung**, chọn **Kinh Thánh** hoặc **Nhập hàng loạt**. Xem [Thêm nội dung](/guide/content).
 4. **Chiếu.** Bấm **Trình chiếu** ở thanh trên cùng để mở cửa sổ Điều khiển, rồi bấm **Bắt đầu chiếu**.
-5. **Bấm thử.** Bấm một slide, bấm phím → để sang slide kế, bấm **Ẩn hình** để màn đen. Xong thì bấm **Kết thúc chiếu…**. Xem [Cửa sổ Điều khiển](/guide/controller).
+5. **Bấm thử.** Bấm một slide, bấm phím → để sang slide kế, bấm **Ẩn hình** để màn đen. Xong thì bấm **Kết thúc chiếu…** Xem [Cửa sổ Điều khiển](/guide/controller).
 
 Ở tab Soạn, ứng dụng cũng nhắc năm bước này và tự đánh dấu bước bạn đã làm. Lỡ đóng mất thì bấm **?** rồi chọn **Xem lại năm bước đầu tiên**.
 
