@@ -5,11 +5,11 @@ import { useI18n } from '../../../i18n/useI18n'
 import { lines } from '../../../data/home'
 import HomeSlide from '../home/HomeSlide.vue'
 import SongSheet from './SongSheet.vue'
-import { firstWords, languageName, latestSongs, searchSongs, type Row } from './songs'
+import { firstWords, inRelease, languageName, latestSongs, searchSongs, type Row } from './songs'
 
 /**
  * Trang Cộng đồng: bài mới lên ba màn chiếu, danh sách bài hát, lời mời đóng góp.
- * Cách lấy và công khai bài nằm ở trang riêng, CommunityGuide.vue.
+ * Cách nhập và chia sẻ bài nằm ở trang riêng, CommunityGuide.vue.
  */
 const { t, link, lang } = useI18n()
 const c = computed(() => t.value.community)
@@ -86,7 +86,7 @@ onMounted(() => {
 onBeforeUnmount(() => media?.removeEventListener('change', onMedia))
 
 const giveLinks = {
-  song: '/community-guide#cong-khai',
+  song: '/community-guide#chia-se',
   feedback: '/support',
   interface: '/guide/settings#ngon-ngu-va-goi-ngon-ngu',
   website: '/support'
@@ -122,7 +122,7 @@ const about = (row: Row) =>
               <HomeSlide :text="firstWords(latest[i].first_line) || latest[i].title" :note="latest[i].title" :scene="scene" />
             </button>
             <span v-else-if="waiting" class="card card--off" />
-            <a v-else class="card card--free" :href="link('/community-guide#cong-khai')"><span>{{ c.free[i] }}</span></a>
+            <a v-else class="card card--free" :href="link('/community-guide#chia-se')"><span>{{ c.free[i] }}</span></a>
           </li>
         </ul>
       </div>
@@ -142,7 +142,7 @@ const about = (row: Row) =>
         </p>
         <p v-else-if="status === 'empty'" class="songs__state" role="status">
           {{ query.trim() ? c.noMatch : c.empty }}
-          <a v-if="!query.trim()" :href="link('/community-guide#cong-khai')">{{ c.emptyLink }}</a>
+          <a v-if="!query.trim()" :href="link('/community-guide#chia-se')">{{ c.emptyLink }}</a>
         </p>
 
         <div v-else class="songs" :aria-busy="busy">
@@ -174,7 +174,7 @@ const about = (row: Row) =>
             <div>
               <h3>{{ g.who }}</h3>
               <p>{{ g.text }}</p>
-              <p v-if="id === 'song' && !site.community.inRelease" class="soon">{{ c.notYet(site.release.version) }}</p>
+              <p v-if="id === 'song' && !inRelease" class="soon">{{ c.notYet(site.release.version, site.community.since) }}</p>
               <a class="go" :href="link(giveLinks[id])">{{ g.link }}</a>
             </div>
           </li>

@@ -236,8 +236,8 @@ export const en: Messages = {
     loading: 'Loading songs…',
     error: 'The songs could not be loaded. Check your Internet connection and try again.',
     retry: 'Reload',
-    empty: 'No songs have been made public yet.',
-    emptyLink: 'See how to add the first one',
+    empty: 'No songs have been shared yet.',
+    emptyLink: 'See how to share the first one',
     noMatch: 'No matching songs. Try fewer words; accents are optional.',
     search: 'Search by title, author or lyrics',
     more: 'Show more',
@@ -250,9 +250,9 @@ export const en: Messages = {
     copied: 'Copied',
     download: 'Download for Koinonia',
     fileName: 'song',
-    fileNote: (version) => `Version ${version} cannot import song files yet. Until the next version, copy the lyrics and paste them into Bulk import.`,
+    fileNote: (version, since) => `Version ${version} cannot import song files yet. Until version ${since}, copy the lyrics and paste them into Bulk import.`,
     fileNoteLink: 'See how to import',
-    notYet: (version) => `Coming in the next Koinonia version. Version ${version}, the current download, does not have this yet.`,
+    notYet: (version, since) => `Available from Koinonia ${since}. Version ${version}, the current download, does not have this yet.`,
     report: 'Something wrong with this song, or shared without permission? Write to us',
     sections: { verse: 'Verse', chorus: 'Chorus', preChorus: 'Pre-chorus', bridge: 'Bridge', intro: 'Intro', ending: 'Ending', tag: 'Tag' },
 
@@ -263,7 +263,7 @@ export const en: Messages = {
       items: {
         song: {
           who: 'Your church has songs worth sharing',
-          text: 'Make a song public from the Song Library and other churches will find it on this page. Only share songs your church has permission to share.',
+          text: 'Share a song from your Collection in Koinonia and other churches will find it on this page. Only share songs your church has permission to share.',
           link: 'See how to share a song'
         },
         feedback: {
@@ -299,7 +299,7 @@ export const en: Messages = {
               'Copy the lyrics from wherever you have them.',
               'In Koinonia, open a project, click <b>+ Add content</b>, then choose <b>Bulk import</b> and the <b>Song</b> type.',
               'Paste the lyrics with a blank line between sections. Koinonia recognises labels such as <b>Verse 1:</b> or <b>[Chorus]</b> at the start of a section. A section with no label counts as a verse.',
-              'If a section repeats, fill in the <b>Singing order</b>, for example V1 C V2 C. For lyrics copied from a chord sheet, turn on <b>Remove chords</b>.',
+              'If a section repeats, fill in the <b>Singing order</b>, for example V1 C V2 C.',
               'Click <b>Preview…</b> to adjust first, or <b>Create Slides</b> to get your slides right away.'
             ]
           },
@@ -308,14 +308,14 @@ export const en: Messages = {
             text: 'Keeps the chords. Takes files downloaded from the Community page, and ChordPro, OpenLyrics or .txt files from elsewhere.',
             stepsHtml: [
               'Copy the song file to the computer that has Koinonia.',
-              'Open the <b>Song Library</b>, click <b>Import files…</b> and choose the file.'
+              'Open the <b>Session library</b> in the top bar, choose <b>Collection</b> and click <b>Import files…</b>'
             ]
           },
           app: {
             title: 'Take a song another church shared',
-            text: 'Right inside Koinonia, with chords, translations and arrangement intact.',
+            text: 'Right inside Koinonia, with chords, translations and arrangement intact. It goes into your Collection.',
             stepsHtml: [
-              'Open the <b>Session Library</b> and choose the <b>Public songs</b> tab.',
+              'Open the <b>Session library</b> in the top bar and choose <b>Shared songs</b>. If it is not there, switch to <b>Full</b> mode in Settings, General.',
               'Find the song and click <b>Copy to library</b>.'
             ]
           }
@@ -326,11 +326,11 @@ export const en: Messages = {
       },
       share: {
         title: 'Share songs from your church',
-        text: 'Each church registers and is approved once. After that you can add songs whenever you like.',
+        text: 'Each church registers and is approved once. After that you can share songs whenever you like. Anyone on the Internet can view and take a shared song.',
         stepsHtml: [
-          'In the <b>Song Library</b>, click <b>Make public…</b> on the song you want to share.',
+          'Open the <b>Session library</b>, choose <b>Collection</b> and click <b>Share…</b> on your song. This needs <b>Full</b> mode, set in Settings, General.',
           'The first time, sign in with Google, register the name of your church and wait for approval.',
-          'Fill in the author and source, review exactly what people will see, then click <b>Make public</b>.'
+          'Fill in the author and source, review exactly what people will see, then click <b>Share</b>.'
         ],
         know: {
           rights: { q: 'Which songs can we share?', a: 'Songs your church wrote, songs the author has allowed you to share, and songs whose copyright has expired.' },

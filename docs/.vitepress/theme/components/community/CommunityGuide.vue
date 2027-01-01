@@ -4,12 +4,13 @@ import { site } from '../../../site'
 import { song, splitSong } from '../../../data/home'
 import { useI18n } from '../../../i18n/useI18n'
 import HomeSlide from '../home/HomeSlide.vue'
+import { inRelease } from './songs'
 
-/** Hai việc của người mới: nhập bài hát từ bất kỳ nguồn nào, và công khai bài của hội thánh mình. */
+/** Hai việc của người mới: nhập bài hát từ bất kỳ nguồn nào, và chia sẻ bài của hội thánh mình. */
 const { t, link } = useI18n()
 const g = computed(() => t.value.community.guide)
 const slides = splitSong(song.sample)
-const notYet = computed(() => (site.community.inRelease ? '' : t.value.community.notYet(site.release.version)))
+const notYet = computed(() => (inRelease ? '' : t.value.community.notYet(site.release.version, site.community.since)))
 </script>
 
 <template>
@@ -21,7 +22,7 @@ const notYet = computed(() => (site.community.inRelease ? '' : t.value.community
         <p class="lead">{{ g.lead }}</p>
         <div class="actions">
           <a class="btn btn--coral" href="#nhap-bai">{{ g.take.title }}</a>
-          <a class="btn btn--ghost" href="#cong-khai">{{ g.share.title }}</a>
+          <a class="btn btn--ghost" href="#chia-se">{{ g.share.title }}</a>
         </div>
       </div>
     </header>
@@ -54,7 +55,7 @@ const notYet = computed(() => (site.community.inRelease ? '' : t.value.community
       </div>
     </section>
 
-    <section id="cong-khai" class="part part--apricot">
+    <section id="chia-se" class="part part--apricot">
       <div class="wrap">
         <h2>{{ g.share.title }}</h2>
         <p class="lead">{{ g.share.text }}</p>

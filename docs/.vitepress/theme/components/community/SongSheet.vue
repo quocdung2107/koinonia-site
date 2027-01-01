@@ -2,7 +2,7 @@
 import { computed, ref, watch } from 'vue'
 import { site } from '../../../site'
 import { useI18n } from '../../../i18n/useI18n'
-import { chunks, getSong, hasChords, languageName, plainLyrics, sectionName, withoutChords, type Row, type Song } from './songs'
+import { chunks, getSong, hasChords, inRelease, languageName, plainLyrics, sectionName, withoutChords, type Row, type Song } from './songs'
 
 /** Một bài đang mở: lời theo đoạn, tối đa ba thứ tiếng cạnh nhau, bật tắt hợp âm, chép lời, tải tệp. */
 const props = defineProps<{ row: Row }>()
@@ -49,7 +49,7 @@ async function copy() {
   )
 }
 
-/** Tệp bài hát của Koinonia: Thư viện Bài hát, Nhập tệp. Giữ hợp âm, bản dịch, thứ tự hát. */
+/** Tệp bài hát của Koinonia: Bộ sưu tập, Nhập tệp. Giữ hợp âm, bản dịch, thứ tự hát. */
 function download() {
   const url = URL.createObjectURL(new Blob([JSON.stringify(song.value!.data, null, 2)], { type: 'application/json' }))
   const a = document.createElement('a')
@@ -74,10 +74,10 @@ function download() {
     <p v-else-if="!song" class="sheet__state">{{ c.loadingSong }}</p>
     <template v-else>
       <div class="sheet__tools">
-        <button type="button" class="btn" :class="{ 'btn--main': !site.community.inRelease }" @click="copy">{{ copied ? c.copied : c.copy }}</button>
-        <button type="button" class="btn" :class="{ 'btn--main': site.community.inRelease }" @click="download">{{ c.download }}</button>
+        <button type="button" class="btn" :class="{ 'btn--main': !inRelease }" @click="copy">{{ copied ? c.copied : c.copy }}</button>
+        <button type="button" class="btn" :class="{ 'btn--main': inRelease }" @click="download">{{ c.download }}</button>
       </div>
-      <p v-if="!site.community.inRelease" class="sheet__hint">{{ c.fileNote(site.release.version) }} <a :href="link('/community-guide#nhap-bai')">{{ c.fileNoteLink }}</a></p>
+      <p v-if="!inRelease" class="sheet__hint">{{ c.fileNote(site.release.version, site.community.since) }} <a :href="link('/community-guide#nhap-bai')">{{ c.fileNoteLink }}</a></p>
 
       <div v-if="song.languages.length > 1 || canChord" class="sheet__view">
         <template v-if="song.languages.length > 1">

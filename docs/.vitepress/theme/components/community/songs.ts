@@ -1,4 +1,4 @@
-// Bài hát các hội thánh công khai từ Koinonia. Đọc bảng public_songs qua REST của Supabase bằng khoá
+// Bài hát các hội thánh chia sẻ từ Koinonia. Đọc bảng public_songs qua REST của Supabase bằng khoá
 // công khai; quyền đọc do RLS quyết định (koinonia-bible-app, supabase/migrations/). Danh sách không
 // kèm lời, mở bài nào mới tải bài đó. Dữ liệu do người lạ viết: kiểm từng trường, không dùng v-html.
 import { site } from '../../../site'
@@ -33,6 +33,10 @@ async function read<T>(params: [string, string][]): Promise<T> {
   if (!res.ok) throw new Error(`HTTP ${res.status}`)
   return (await res.json()) as T
 }
+
+/** Bản đang cho tải đã có Bộ sưu tập và chia sẻ bài chưa. */
+const order = (v: string) => v.split('.').reduce((n, x) => n * 1000 + Number(x), 0)
+export const inRelease = order(site.release.version) >= order(site.community.since)
 
 /** Cùng cách bỏ dấu với cột search_text của kho. */
 const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase()

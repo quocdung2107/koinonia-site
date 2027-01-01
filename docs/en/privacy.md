@@ -1,7 +1,7 @@
 ---
 title: Privacy policy
 description: How Koinonia Bible handles your data.
-sourceHash: "43e83a9565"
+sourceHash: "8500d0cf78"
 ---
 
 # Privacy policy
@@ -10,7 +10,7 @@ sourceHash: "43e83a9565"
 
 ## Summary
 
-Koinonia Bible runs on your own computer. The app does not send usage statistics, has no ads and does not track you. Everything you create is stored on that same computer, except what you choose to send to another computer or make public.
+Koinonia Bible runs on your own computer. The app does not send usage statistics, has no ads and does not track you. Everything you create is stored on that same computer, except what you choose to send to another computer or share on the Internet.
 
 ## Data stored on your computer
 
@@ -36,13 +36,13 @@ When you pair two computers, songs and any projects you send go directly from on
 
 If you turn on **Sync over the Internet**, the two computers find each other with the help of the Koinonia server on Supabase and STUN servers run by Cloudflare and Google. These servers see your computer's Internet address. The connection details are encrypted, and your songs and projects do not pass through and are not stored on any server.
 
-## Account and public songs
+## Account and shared songs
 
-You need an account only if your church wants to make songs public. Viewing and copying public songs needs no account.
+You need an account only if your church wants to share songs on the Community page. Viewing and copying shared songs needs no account.
 
 If you sign in with Google, the Koinonia server on Supabase receives the email address, name and profile picture of that Google account. The sign-in session is encrypted and stored on the computer using the operating system's security mechanism. Your email address is not shown to others.
 
-When you click **Make public** on a song, its lyrics, chords, author and source, together with your church's name and city or province, are put on the Internet where anyone can see them. Notes, tags and slide settings are not sent. You can remove a song at any time, but copies other people have taken stay on their computers. To delete your account and everything you made public, contact us through the [Support](/support) page.
+When you click **Share** on a song, its lyrics, chords, author and source, together with your church's name and city or province, are put on the Internet where anyone can see them. Notes, tags and slide settings are not sent. You can remove a song at any time, but copies other people have taken stay on their computers. To delete your account and everything you shared, contact us through the [Support](/support) page.
 
 When you report a song, the reason and any contact details you enter are sent to the site operator.
 
