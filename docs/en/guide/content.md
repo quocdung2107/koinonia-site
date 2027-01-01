@@ -1,18 +1,18 @@
 ---
 title: Adding content
 description: Generate slides from Bible verses, songs, long text, PowerPoint and Group packages, with a Preview dialog before you create them.
-sourceHash: "da88ae79ed"
+sourceHash: "958c34fcb3"
 ---
 
 # Adding content
 
-Every source of content enters Studio through one place: the **+ Add content** button in the title bar. The drawer has four tabs: **Scripture**, **Bulk import**, **PowerPoint** and **Group package**. You need an open project.
+All content enters a session through one place: the **+ Add content** button in Studio. The drawer has four tabs: **Bible**, **Bulk import**, **PowerPoint** and **Group package**.
 
-Generated slides use the design (layouts and theme) the project has chosen for that type of content. See [Layouts & Themes](/guide/design).
+Generated slides use the design (layouts and theme) the session has chosen for that type of content. See [Design](/guide/design).
 
-## Scripture
+## Bible {#kinh-thanh}
 
-This tab shows the verses selected in Reader as a tree of Translation → Book → Chapter, which you can reorder with the up and down buttons. You can generate at any level: **Generate all**, or the generate icon on a translation, book or chapter (one slide per verse). Verses already generated show how many slides they have.
+This tab shows the verses selected in the Bible tab as a tree of Translation → Book → Chapter, which you can reorder with the up and down buttons. You can generate at any level: **Generate all**, or the generate icon on a translation, book or chapter . By default each verse gets its own slide; to put several on one slide, change **Scripture display** in the [theme](/guide/design#chu-de). Verses already generated show how many slides they have.
 
 Slides made from a study notebook do not need this tab; see [Study notebook](/guide/notebook).
 
@@ -20,7 +20,7 @@ Slides made from a study notebook do not need this tab; see [Study notebook](/gu
 
 Paste a long block of text and choose the **Content type**: Song, Sermon, Scripture or Text.
 
-**Songs.** Paste the lyrics with a blank line between sections. Label a section at its start if you like: `[Chorus]`, `Verse 2:`. Koinonia recognises verses, choruses, pre-choruses, bridges, intros and endings.
+**Songs.** Paste the lyrics with a blank line between sections. Label a section at its start if you like: `[Chorus]`, `Verse 2:`. Koinonia recognises verses, choruses, pre-choruses, bridges, intros and endings. If the song is already in the [Collection](/guide/songs), search for it by title or lyrics; if it is new, **Save to Collection** so you never have to type it again.
 
 | Option | What it does |
 |---|---|
@@ -42,7 +42,7 @@ Songs and bulk-imported text remember their source. Select the song's Group and 
 
 ## The Preview dialog
 
-**Preview** (in Bulk import and in the Scripture tree) shows every slide about to be created before anything is written to the project.
+**Preview** (in Bulk import and in the verse tree) shows every slide about to be created before anything is written to the session.
 
 - **Font size for this run**: adjust the text size of each box for this run only; the layout in the library does not change. **Use layout** restores the original size.
 - **Parts**: at the start of each section, increase or decrease the number of slides that section is split into.
@@ -63,4 +63,4 @@ Each slide and the file as a whole get a three-level report: **Exact**, **Approx
 
 ## Group package
 
-The **Group package** tab imports a `.kgroup` file (Groups with their slides, images, scripts, music and Outputs) into the open project. See [Groups & Group Locks](/guide/groups#goi-nhom-kgroup).
+The **Group package** tab imports a `.kgroup` file (Groups with their slides, images, scripts, music and Outputs) into the open session (**Full** mode). See [Groups & Group Locks](/guide/groups#goi-nhom-kgroup).

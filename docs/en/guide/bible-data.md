@@ -1,12 +1,12 @@
 ---
 title: Bible translations
 description: Bundled translations, importing from XML, checking for missing, duplicated and misplaced verses, and deleting a translation.
-sourceHash: "a3a7462ab7"
+sourceHash: "1f2020e5fb"
 ---
 
 # Bible translations
 
-Manage translations in **Settings → Bible** in Studio.
+Manage translations in ⚙ **Settings → Bible**.
 
 ## Bundled translations
 
@@ -33,9 +33,13 @@ Click **Import translation…** and go through three steps.
 
 If there are warnings, you must tick a confirmation before you can import. The best approach is to fix the file using the report and import it again.
 
-**3. Done.** The translation is available in Reader right away. If Reader is already open, reopen it to see the new translation in the list.
+**3. Done.** The translation is available in the Bible tab right away. If Show control is open, close and reopen it to see the new one there.
 
 Importing again with the same code overwrites the earlier copy.
+
+## Verse numbers of the printed 1925 Bible
+
+Some printed copies of the Vietnamese 1925 Bible number verses differently from the King James Version in a few chapters. If your church reads from a printed copy, the Bible settings can switch VIET1925 to the printed numbering using the paper edition file. Highlights, notes and notebook verses move with it; references you typed by hand do not. While the printed numbering is on, VIET1925 cannot be compared side by side with other translations. You can switch back at any time.
 
 ## Checking an installed translation
 

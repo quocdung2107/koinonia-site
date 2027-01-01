@@ -1,30 +1,44 @@
 ---
 title: Overlays
-description: Logo, ticker, image, video, background cover, clock and two-line announcements on top of the slides.
-sourceHash: "25158625d1"
+description: Logos, tickers, images, video, background covers, clocks, speaker names, cameras and custom designs on top of the slides.
+sourceHash: "2ff5844ca7"
 ---
 
 # Overlays
 
-Overlays are content that sits on top of the slides and stays still when slides change: a logo in the corner, an announcement ticker, a countdown before the service, a background cover for worship, a speaker name banner. Overlays belong to the project and need an open project.
+Overlays are content that sits on top of the slides and stays still when slides change: a logo in the corner, a ticker, a countdown, a speaker's name, a camera picture. They belong to the session.
 
-Manage them in the **Overlay Stack** panel of the Controller window: **+ Add Overlay**, turn each one on or off, edit, delete.
+Manage them under **Overlays** in the **Sources** column of Show control. Click **Prepare** (Ctrl+E) to add, edit and delete; while presenting, click one to turn it on or off, or press 1 to 9.
 
-## Seven kinds
+## Kinds of overlay
 
 | Kind | Main settings |
 |---|---|
-| **Logo** | Image file, **Anchor** (four corners or center), margin, width as % of the screen |
-| **Ticker** | Text, top or bottom position, speed, font size |
-| **Image** | File, anchor, width, **Cover** or **Contain (keep ratio)** |
+| **Logo** | Image file, position, margin, width |
+| **Ticker** | Several items in a row, position, speed, direction, font size, separator |
+| **Image** | File, position, width, **Cover** or **Contain (keep ratio)** |
 | **Video** | File, sound on or off, volume |
 | **Background** | Color, image or video, with opacity |
-| **Clock** | **System time** or **Countdown**, tick sound, urgent ticks near the end, color, width, position |
-| **Two-line Announcement** | Two lines of text (such as a speaker's name and role), alignment, accent stripe color, background color, text color |
+| **Clock** | **System time** or **Countdown**, tick sound, color, position |
+| **Two-line Announcement** | A name and role, or any two lines of text, in several styles |
+| **Live source (camera)** | A camera, capture device or phone; full screen, as the slide background or in a small corner window |
+| **Custom design** | Built from text, images and shapes like a slide, and reusable as a template |
 
-**A background at 100% opacity** covers everything and hides the slide beneath, like Blank. Below 100% it tints the slide; turn on several translucent backgrounds together to combine effects, for example a background video plus a 30% dark color layer to make the text stand out.
+For each overlay you can choose which screens show it and how it animates on and off.
 
-The **Clock** can use a **Shared timer (Session)**: the same timer as the Live bar and the automatic actions, so every screen and the Controller window show the same number. Choose **Count on its own (as before)** if you want an independent clock.
+A **Background** at 100% opacity covers the slide completely. Below that, it tints the slide.
+
+A **Clock** set to **Shared timer (Session)** shows the same number on every screen and in Show control.
+
+## Lists of names {#danh-sach-ten}
+
+One **Two-line Announcement** can hold many lines, for example the name of everyone who will speak. While presenting, click the line you want; Alt+↑ and Alt+↓ move between lines. A **Custom design** with fill-in fields uses the same list, so one drawing works for every name.
+
+## Cameras
+
+1. Plug in a webcam or capture device, or [connect a phone as a camera](/guide/remote#dien-thoai-lam-camera).
+2. Add a **Live source (camera)** overlay and choose the device.
+3. Choose how to show it. **Slide background** keeps song lyrics on top of the camera picture.
 
 ## How to work with them
 
@@ -38,6 +52,6 @@ Set up every overlay before the service and name each one after when it is used 
 | Start of sermon | Speaker (about 20 seconds) | Speaker |
 | Announcements | Ticker | |
 
-An overlay you put a lot of work into can be saved as a Model of the *Overlay* kind in the [Model Library](/guide/model-library) and used in later projects.
+To have this set of overlays in every session, save the session as a [Template](/guide/projects#khuon-phien-tho-phuong).
 
 People using a phone whose role allows **Toggle overlays** can turn overlays on and off from the phone.

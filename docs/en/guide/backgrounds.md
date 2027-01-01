@@ -1,7 +1,7 @@
 ---
 title: Animated backgrounds
 description: Moving background scenes drawn by the GPU, Lottie animations, seasonal presets, step-by-step changes and JSON preset packs.
-sourceHash: "9242cb8b4d"
+sourceHash: "8618d87b0d"
 ---
 
 # Animated backgrounds
@@ -48,11 +48,11 @@ A theme can carry an animated background too: slides with that theme get the sce
 
 ## Preset packs
 
-**Export pack…** saves presets to a JSON file (up to 1 MB) to send to others; **Import pack…** loads one you received. A pack contains settings only; Lottie animations and images referenced by a path on your computer are not included. Presets and packs are stored on the computer, not in the project file.
+**Export pack…** saves presets to a JSON file (up to 1 MB) to send to others; **Import pack…** loads one you received. A pack contains settings only; Lottie animations and images referenced by a path on your computer are not included. Presets and packs are stored on the computer, not in the session file.
 
 ## Performance
 
-**Settings → Default settings → Animated backgrounds → Quality on this computer**:
+**Session settings → Default settings → Animated backgrounds → Quality on this computer**:
 
 | Level | When to use it |
 |---|---|
@@ -65,4 +65,4 @@ A theme can carry an animated background too: slides with that theme get the sce
 
 On phones, animated backgrounds show a still frame by default to save battery; viewers can turn on the animated background if they want.
 
-Images and Lottie files in a scene are referenced by their path on the computer, so when you take a project to another computer, copy those files too.
+Images and Lottie files in a scene are referenced by their path on the computer, so when you take a session to another computer, copy those files too.

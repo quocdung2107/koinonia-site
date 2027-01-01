@@ -1,10 +1,20 @@
 ---
-title: Layouts & Themes
-description: "Shared design for generated slides: layouts, themes, text styles, designs for each content type, applying and regenerating."
-sourceHash: "cd5dec8947"
+title: Design
+description: "Ready-made sets, layouts, themes, text styles, Scripture display, applying and updating slides."
+sourceHash: "d2fc5edc54"
 ---
 
-# Layouts & Themes
+# Design
+
+![The Design tab with ready-made sets for seasons and colors](/images/3.4/en/04-bo-dung-san.webp)
+
+## Start from a ready-made set
+
+The **Design** tab has 13 sets **From Koinonia**: Christmas, New Year, Easter, the Cross, Love, Peace, Hope and six color sets. Each has pages for songs, Scripture, sermons and text. To change the background, the library has 73 pictures ready to use.
+
+The rest of this page is for people who want to adjust things themselves.
+
+## Layouts and themes
 
 Koinonia splits the look of a slide into two independent parts:
 
@@ -14,24 +24,25 @@ Koinonia splits the look of a slide into two independent parts:
 | Aspect ratio | Each layout has variants for 16:9, 4:3 and others | Does not depend on the ratio |
 | Examples | A song cover, a Bible verse within a sermon | "Warm dark", "Christmas" |
 
-A **Design** brings together one layout for each slide role of a content type (cover, body, Bible verse, ending and so on) with one theme. For example, a Design for Songs consists of a cover layout, a lyrics layout and an ending layout.
+A **design set** brings together one layout for each kind of page of a content type (cover, body, Bible verse, ending and so on) with one theme. For example, a design set for Songs consists of a cover layout, a lyrics layout and an ending layout.
 
 ## The principle: slides keep a snapshot {#nguyen-tac-slide-giu-ban-chup}
 
-When a slide is generated or has a design applied, it copies the layout and theme into itself. Editing a theme or layout in the library does **not** change existing slides; only slides generated afterwards use the new version. To update older slides, you choose to **Apply** or **Regenerate**. This way, editing the design for next week never disturbs last week's project.
+When a slide is generated or has a design applied, it copies the layout and theme into itself. Editing a theme or layout in the library does **not** change existing slides; only slides generated afterwards use the new version. To update older slides, you choose to **Apply** or **Regenerate**. This way, editing the design for next week never disturbs last week's session.
 
 ## The Design page
 
-Open it with **Menu → Layout & theme design**. The left column is a tree with three groups, **Designs**, **Layouts** and **Themes**, each with a button to create a new one. Choose an item to edit it in the main area.
+Open it with the **Design** tab in the title bar. The left column has **Design sets** and **Parts** (**Layouts** and **Themes**), each with a button to create a new one. Choose an item to edit it in the main area. **Advanced** adds margins, aspect ratios, text shrinking and line styles.
 
-Every change is **saved automatically**, with Undo, Redo and **Back to opened version**. An item in use by the current project shows a note about scope: edits apply only to slides generated afterwards, with an **Apply to N slides…** button if you want to update them now, or **Duplicate to edit separately**. Built-in layouts and themes cannot be edited directly; duplicate one to get your own copy.
+Every change is **saved automatically**, with Undo, Redo and **Back to opened version**. An item in use by the current session shows a note about scope: edits apply only to slides generated afterwards, with an **Update slides…** button if you want to change existing slides too, or **Duplicate to edit separately**. Built-in layouts and themes cannot be edited directly; duplicate one to get your own copy.
 
-### Themes
+### Themes {#chu-de}
 
 - **Colors**: text, background, accent, secondary.
-- **Fonts**: a heading font and a body font, with a **Suggested pair**. The library has 87 font families that look the same on the projection screen and on phones.
-- **Typography**: nine text levels (Level 1 to Level 4, Paragraph, Bullet, Quote, Note, Emphasis), each with its own font, line spacing, letter spacing, color, bold, italic, capitals and effects (shadow, outline, box background).
+- **Fonts**: a heading font and a body font, with a **Suggested pair**. 85 font families are included.
+- **Typography**: Level 1 to Level 4, Paragraph, Bullet, Quote, Scripture, Scripture reference, Note and Emphasis, each with its own font, line spacing, letter spacing, color, bold, italic, capitals and effects (shadow, outline, box background).
 - **Background**: color, image (and how it fits), color overlay and its strength, animated background, logo.
+- **Scripture display**: one verse per page or several together, normal or superscript verse numbers, where the reference goes, full or short book names. It applies to Bible slides, notebooks and Live notes.
 - **Layouts that suit this theme**: suggestions that the layout picker lists first.
 
 A theme holds no text sizes. Text size belongs to the layout.
@@ -42,15 +53,15 @@ The layout editor places boxes by role (Title, Subtitle, Heading, Body, Lyrics, 
 
 A layout can have variants for each aspect ratio. If there is no variant for the ratio you are using, Koinonia tells you and stretches an existing variant for the time being.
 
-### Designs
+### Design sets
 
-Choose a Design to see all its roles under one theme. Click a card to enlarge it, double-click to edit the layout of that role, or use **Change layout…** to pick a different layout for the role.
+Choose a design set to see all its pages under one theme. Click a card to enlarge it, double-click to edit that page's layout, or use **Change layout…** to pick a different one.
 
-## Choosing designs for a project
+## Choosing a design for a session
 
-In **Settings → Default settings** you set the project's **Default theme**, its **Default layouts per slide kind**, and a Design for each content type (Scripture, Song, Sermon, Text). The **App default** option uses the built-in layouts with the project's theme. The Design selector is also available in the **Add content** drawer and in the notebook's **Create slides** mode, so you can switch as you generate.
+In **Session settings → Default settings** you set the session's **Default theme**, its **Default layouts per page kind**, and a design set for each content type (Scripture, Song, Sermon, Text). The **App default** option uses the built-in layouts with the session's theme. The design set selector is also available in the **Add content** drawer and in the notebook's **Create slides** mode, so you can switch as you generate.
 
-Changing the project's Design does not change existing slides. When the selected Design differs from the one used last time, the regenerate dialog reminds you.
+Changing the session's design set does not change existing slides. When the selected set differs from the one used last time, the regenerate dialog reminds you.
 
 ## Applying to existing slides
 
@@ -59,13 +70,15 @@ In the **Slide** tab of Studio's right column, the **Design** section lets you c
 - This slide
 - The selected slides
 - The whole group containing this slide
-- Every slide in the project with the same content type and role
+- Every slide in the session with the same content type and role
 
 The **Keep manual edits** option preserves what you changed by hand on the slide (a text color, the size of one layer and so on). Applying a layout only moves boxes that have a role; layers you added yourself stay as they are.
 
 ## Manual edits and going back
 
 Editing a design-generated layer by hand (its size, color or font) marks that layer **Edited by hand, differs from layout/theme**. **Back to layout/theme** discards the manual edits; **Use theme** and **Use layout** discard only the text style or the text size.
+
+Deleted a box that came from the layout, such as the verse reference? Go to **Slide → Slide content** and click **Show again**.
 
 ## Saving a layout from a slide
 

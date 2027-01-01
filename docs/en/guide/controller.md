@@ -1,75 +1,100 @@
 ---
-title: Controller window
-description: "The operator's workspace: now playing, next, slide grid, secondary outputs, Live bar, scripts and Sync."
-sourceHash: "b7db310819"
+title: Show control
+description: "The operator's window: now playing, next, sources, Clear buttons, secondary outputs, recording and Sync."
+sourceHash: "ded83619e0"
 ---
 
-# Controller window
+# Show control
 
-The Controller window is the operator's screen during a service. It shows the current slide and the next one before the congregation sees it, lets you click any slide, and controls each Output, timers, audio, scripts and Overlays.
+Show control is the operator's window during a service. It shows the slide on screen and the one after it before the congregation sees it, with everything you need to click in one place.
 
-Open it with the **Controller** button in the Studio title bar. The ✕ button closes the window completely; open it again with the same button in Studio. The window remembers the tab and view you used last.
+Open it with the **Present** button in the title bar. You can close and reopen it without turning the screens off.
 
-## Main buttons
+![Show control while a song is on screen](/images/3.4/en/02-dieu-khien.webp)
 
-| Button | What it does |
-|---|---|
-| Present | Shows fullscreen on the target display |
-| Open all | Opens every Output |
-| ⛔ Stop presenting | Closes all Outputs and stops the script that is running |
-| **Sync** | Sends the draft in Studio to the screens; a dot appears while there are unsent changes |
-| **Emergency stop** | Cancels all automation and timers and blanks every screen; click again to unblank |
-| Pin | Keeps the window always on top |
-| Move to right half | Places the window on the right half of the computer screen |
+## Starting and ending
+
+1. Choose an output in the top row. If no projector is assigned yet, click **Prepare** (the pencil icon, Ctrl+E) to show the display picker; **Identify** puts a number on each display so you know which is which.
+2. Click **Start show**.
+3. After the service, click **End show…** and click again to confirm.
 
 ## Layout
 
-The row of tabs at the top has one tab for each Output, plus **Group Tree**. Commands apply to the output of the selected tab.
+| Area | Contents |
+|---|---|
+| Top row | One card for each output, **Group Tree**, **Live notes**, **Prepare**, **Sync**, the ⋯ menu |
+| Left column, **Sources** | Scripts, overlays, audio, timers, stage message |
+| Middle | **Previous**, **Now Playing**, **Next** and the slide grid |
+| Bottom row | **Blank**, the **Clear** buttons, **Restore** |
 
-The middle area has three boxes: **Previous**, **Now Playing** and **Next**. Below is the slide grid: click a slide to play it at once. Hidden slides are dimmed and are skipped by Previous and Next. **Detailed** view draws each card with the real canvas; drag **Card size** to make the text easier to read.
+Click a slide in the grid to show it at once. Hidden slides are dimmed and skipped by Previous and Next. A slide with several animation steps shows `n/N`.
 
-Slides with stepped animations show `n/N`. If you leave a slide partway through, that output remembers the step; click the card to continue, or use **Restart from the beginning**.
+**Group Tree** lists every slide by Group, including slides that are not in the running order. Use it when you have to leave the plan, for example when the pastor goes back to an earlier verse.
 
-## Secondary outputs
+## Blank, Clear and Restore
 
-The tab of a secondary output also has **Blank** / **Un-blank** and **Follow Master**. When a secondary output is running on its own, a **Manual override active** badge reminds you. Its grid is divided in two: **Locked for this Output** and **Normal slides**.
+| Button | What it does |
+|---|---|
+| **Blank** | Black screen; click again to bring the picture back |
+| Clear: **Slide** | Blanks every live output |
+| Clear: **Overlays** | Turns off every overlay |
+| Clear: **Audio** | Stops music and scripts |
+| Clear: **All** | Does all three and stops the timers. Esc key |
+| **Restore** | Brings back the picture and overlays from before Clear. Ctrl+Z |
 
-## The Group Tree tab
+## Shortcuts {#phim-tat}
 
-Shows all the slides by Group, without being limited to the playlist. Choose the target under **Play to Output**, then click a slide. Use it when you have to jump outside the program: the pastor returns to an earlier Bible verse, or the band changes songs at the last minute.
+| Key | What it does |
+|---|---|
+| → or Page Down | Next |
+| ← or Page Up | Previous |
+| B | Blank |
+| Esc | Clear all |
+| Ctrl+Z | Restore |
+| Space | Start or stop the timer |
+| 1 to 9 | Turn an overlay on or off |
+| Home / End | Start, end of the section |
+| Ctrl+Home / Ctrl+End | Start, end of the list |
+| Ctrl+E | Prepare on or off |
+| F1 | Shortcut list |
+
+Presentation clickers send Page Up and Page Down, so they work right away.
+
+## Prepare mode
+
+While presenting, the buttons for adding and editing are hidden so that nobody clicks them by mistake. Click **Prepare** (Ctrl+E) to show them: add overlays, add audio, assign displays, divide the list into sections.
 
 ## Sections
 
-**Sections** divide the slide grid into named parts (for example "Songs = 5", "Scripture = 7") so they are easier to find by eye. Slide numbers run continuously across sections. Sections are only a visual aid: they do not change the playing order, and they are saved in the project.
+Sections divide the slide grid into named parts that are easy to find, without changing the running order. In Prepare mode, open **Sections → Create from groups**; songs can be split by verse and chorus.
 
-## The Live bar
+## Secondary outputs
 
-| Part | Contents |
-|---|---|
-| **Timers** | The project's timers: **Start / resume**, **Pause**, **Reset** |
-| Automation | The **Auto-advancing in N s** countdown and **Cancel auto-advance**; **Start auto** for slides set to manual |
-| **Audio** | **+ Add audio**, Play, Stop, Fade out, volume for each clip |
-| Background video | Play, stop, replay or mute the background video of the live slide |
-| Motion | **Pause motion**, **Resume motion**, **Replay motion** |
+Choose a secondary output's card to control it separately. **Follow Main screen** brings it back in step with Main. An output set to **Independent** always runs by itself. See [Outputs](/guide/outputs).
 
-Audio is played by Studio and is not interrupted when slides change or a screen is blanked.
+## Stage message
 
-## Group scripts
+Type in **Stage message** and send it, for example "5 minutes left". It appears on the [Stage screen](/guide/remote#ban-nhac-va-san-khau) of phones and tablets, not on the congregation's screens.
 
-When the project has Groups with a script, the **Script** bar shows the step, the loop pass, the music bar and buttons for Run, Pause, Exit loop, seek, Follow music again and Stop script. See [Group run scripts](/guide/group-playback).
+## Recording a screen to video {#ghi-video-man-chieu}
 
-## Overlays
+Open ⋯ **More options → Record video…**.
 
-The Overlays panel sits next to the Now Playing area, so you can turn the logo, ticker and clock on or off while presenting. See [Overlays](/guide/overlays).
+1. Choose the **Screen to record**.
+2. Choose **Sound from the mixer**: the audio input connected to your sound desk. Speak into a microphone and watch the **Sound level** bar.
+3. Turn on **Also record sound from Koinonia** if music and videos play from the app.
+4. Choose the quality and folder, then click **Start recording video**.
 
-## Syncing while presenting
+1080p needs about 2.8 GB per hour; the dialog shows how long the disk will last. The MP4 file goes to the **Videos/Koinonia** folder unless you change it. If the sound comes before the camera picture, increase **Delay mixer sound**.
 
-While you are presenting, the screens read the live copy and Studio is a draft. Editing slides in Studio does not make the screens jump. Click **Sync** when you want to send the changes: the slide on screen is updated in place, keeping its current step and blank state. Slides that have not been synced are marked; **Sync and show** sends the changes and shows the slide right away.
+Afterwards, **Copy the time of each slide** gives you timestamps for the video description.
 
-## Three ways to change slides
+## Sync while presenting
 
-| Way | Best for |
-|---|---|
-| Controller window | The main operator: sees what is next, has every tool, handles several screens |
-| Phone | Pastors and song leaders who change their own slides within their role |
-| Keys on an Output | Quick changes when the presentation window is in focus |
+While you are presenting, Studio is a draft and editing slides does not disturb the screens. **Sync** shows a dot when there are changes that have not been sent. Click it to update: the slide on screen is replaced in place, keeping its current step and the Blank state.
+
+## Handy extras
+
+- Pin keeps the window on top; the button next to it moves the window to the right half of the screen.
+- Drag the edge of the **Sources** column to change its width.
+- ⋯ **→ Turn animations off** if the projector stutters.

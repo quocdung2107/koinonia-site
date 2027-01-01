@@ -24,12 +24,18 @@ const groups = ['Windows', 'macOS', 'Linux'].map((os) => ({
     <div class="dl__grid">
       <div v-for="g in groups" :key="g.os" class="dl__card">
         <h3>{{ g.os }}</h3>
-        <ul>
+        <ul v-if="g.files.length">
           <li v-for="f in g.files" :key="f.file">
             <span class="dl__kind">{{ t.download.kinds[f.kind] }}</span>
             <code>{{ f.file }}</code>
           </li>
         </ul>
+        <template v-if="!g.files.length">
+          <p class="dl__soon">{{ t.download.soon(site.release.version) }}</p>
+          <a class="dl__btn dl__btn--ghost" :href="site.links.macFallback.url" target="_blank" rel="noopener">
+            {{ t.download.older(site.links.macFallback.version) }}
+          </a>
+        </template>
         <a
           v-if="g.os === 'Windows' && site.links.msStore"
           class="dl__btn dl__btn--ghost"
@@ -81,6 +87,12 @@ const groups = ['Windows', 'macOS', 'Linux'].map((os) => ({
   border-radius: 12px;
   padding: 16px 18px;
   background: var(--vp-c-bg-soft);
+}
+
+.dl__soon {
+  margin: 0 0 12px;
+  font-size: 0.9rem;
+  line-height: 1.6;
 }
 
 .dl__card h3 {

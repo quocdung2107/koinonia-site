@@ -1,12 +1,12 @@
 ---
 title: Notes & Topics
 description: Notes on verses, tags, and the Topics page that gathers notes and notebooks on the same subject.
-sourceHash: "7ea4e0e2d7"
+sourceHash: "187416f616"
 ---
 
 # Notes & Topics
 
-Notes are your personal notebook, attached to individual Bible verses. They belong to you and not to any project, so closing or deleting a project does not affect them.
+Notes are your personal notebook, attached to individual Bible verses. They belong to you and not to any session, so closing or deleting a session does not affect them.
 
 ## Adding a note
 

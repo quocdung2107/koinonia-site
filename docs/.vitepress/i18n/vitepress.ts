@@ -78,6 +78,7 @@ function themeConfig(key: string, base: string): DefaultTheme.Config {
             item(t.sidebar.projects, '/guide/projects'),
             item(t.sidebar.studio, '/guide/studio'),
             item(t.sidebar.content, '/guide/content'),
+            item(t.sidebar.songs, '/guide/songs'),
             item(t.sidebar.design, '/guide/design'),
             item(t.sidebar.slides, '/guide/slides'),
             item(t.sidebar.animation, '/guide/animation'),
@@ -91,6 +92,7 @@ function themeConfig(key: string, base: string): DefaultTheme.Config {
           items: [
             item(t.sidebar.outputs, '/guide/outputs'),
             item(t.sidebar.controller, '/guide/controller'),
+            item(t.sidebar.liveNotes, '/guide/live-notes'),
             item(t.sidebar.overlays, '/guide/overlays'),
             item(t.sidebar.groupPlayback, '/guide/group-playback'),
             item(t.sidebar.remote, '/guide/remote'),

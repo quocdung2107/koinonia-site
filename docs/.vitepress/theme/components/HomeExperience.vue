@@ -198,10 +198,9 @@ async function copyLink() {
 const flowName = (s: Step, screen: ScreenId) =>
   screen === 'main' ? h.value.flow.kinds[s.id] : h.value.flow.actions[s.flow[screen] as FlowAction]
 const columns: ScreenId[] = ['main', 'left', 'right', 'band']
-const poster = computed(() => {
-  const files = videos.videos.find((v) => v.id === 'show-control')!.files as Record<string, { file: string }>
-  return `/videos/${(files[mainTongue.value] ?? files.en).file.replace(/\.mp4$/, '')}.webp`
-})
+/** Ảnh chụp app thật, mỗi ngôn ngữ một bộ; ngôn ngữ chưa có ảnh thì dùng bộ tiếng Anh. */
+const shot = (name: string) =>
+  withBase(`/images/3.4/${mainTongue.value === 'vi' ? 'vi' : 'en'}/${name}.webp`)
 
 let watcher: ResizeObserver | undefined
 onMounted(async () => {
@@ -382,10 +381,23 @@ onBeforeUnmount(() => {
         <h2>{{ h.app.title }}</h2>
         <p class="lead">{{ h.app.text }}</p>
         <figure class="shot">
-          <img :src="withBase(poster)" width="720" height="405" loading="lazy" :alt="h.app.alt" />
-          <figcaption>{{ h.app.caption(videos.appVersion) }}</figcaption>
+          <img :src="shot('02-dieu-khien')" width="1600" height="900" loading="lazy" :alt="h.app.alt" />
+          <figcaption>{{ h.app.caption(site.release.version) }}</figcaption>
         </figure>
         <a class="go" :href="link('/products/videos')">{{ h.app.videos(videos.videos.length) }}</a>
+      </div>
+    </section>
+
+    <section data-part class="part part--white part--more">
+      <div class="wrap">
+        <h2>{{ h.more.title }}</h2>
+        <div class="more">
+          <a v-for="x in h.more.items" :key="x.image" :href="link(x.link)">
+            <img :src="shot(x.image)" width="1600" height="900" loading="lazy" alt="" />
+            <b>{{ x.title }}</b>
+            <span>{{ x.text }}</span>
+          </a>
+        </div>
       </div>
     </section>
 

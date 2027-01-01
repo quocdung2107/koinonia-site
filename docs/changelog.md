@@ -5,6 +5,64 @@ description: Những thay đổi chính qua từng phiên bản Koinonia Bible.
 
 # Lịch sử cập nhật
 
+## 3.4.0 · 01/01/2027
+
+**Lời theo nhạc.** Chữ trên màn chiếu tô màu theo tiếng hát, với ba cách hiện: hai dòng nối tiếp, cả đoạn hoặc dòng cuộn. Nhập mốc từ tệp LRC, hoặc để Koinonia nghe bản nhạc rồi căn lời ngay trên máy. Có thể tạo bản nhạc không lời để hội chúng hát theo. Xem [Kịch bản chạy theo Nhóm](/guide/group-playback#loi-theo-nhac).
+
+**Bài hát dùng chung.** Ghép hai máy bằng mã 6 số, bài thêm hoặc sửa ở máy này tự sang máy kia. Hai máy không chung mạng thì dùng Gói bài hát hoặc bật đồng bộ qua Internet. Gửi cả Phiên cho máy đã ghép cũng được.
+
+**Bài hát chia sẻ.** Xem và lấy bài các hội thánh đã công khai, không cần tài khoản. Hội thánh đăng nhập Google và được duyệt một lần thì tự công khai bài của mình. Xem [Bài hát](/guide/songs#bai-hat-chia-se).
+
+**Ghi video màn chiếu** thành tệp MP4, kèm tiếng từ bàn trộn. Xem [Cửa sổ Điều khiển](/guide/controller#ghi-video-man-chieu).
+
+**Màn Sân khấu trên điện thoại, máy tính bảng.** Người giảng và người hát dẫn thấy slide đang chiếu, slide kế, đồng hồ và lời nhắn của người vận hành.
+
+**Thiết kế.** 13 bộ dựng sẵn theo mùa lễ, chủ đề và sắc màu. Thư viện có 73 ảnh nền. Ba Khuôn Phiên mẫu: Lễ Giáng Sinh, Lễ Phục Sinh, Thờ phượng Chúa nhật.
+
+**Lớp phủ.** Hoạt cảnh khi bật và tắt, lớp phủ Tự thiết kế, mẫu có ô điền sẵn, danh sách tên cho Thông báo 2 dòng.
+
+**Thư viện Phiên** nằm ngay trên thanh tiêu đề. Bấm tên Phiên để mở nhanh năm Phiên gần nhất. Ứng dụng luôn có một Phiên đang mở, không còn Danh sách cục bộ.
+
+**Khoá Nhóm.** Khi một thao tác bị khoá chặn, bấm **Bỏ khoá và tiếp tục** để làm luôn. Bật, tắt khoá hoàn tác được.
+
+**Kết nối (API)** để thiết bị hoặc phần mềm khác trong mạng nội bộ chuyển slide. Mặc định tắt.
+
+**An toàn dữ liệu.** Ứng dụng lưu xong mọi thay đổi rồi mới đóng cửa sổ.
+
+## 3.3.1 · 27/12/2026
+
+**Hai chế độ Cơ bản và Đầy đủ.** Người mới chỉ thấy phần cần để soạn và chiếu, kèm hướng dẫn năm bước đầu tiên.
+
+**An toàn khi chiếu.** Slide lỗi thì màn chiếu giữ hình đang có. Phiên được sao lưu tự động, khôi phục ở nút **Bản sao lưu**.
+
+**Chữ viết từ phải sang trái** như tiếng Do Thái, Ả Rập hiện đúng trên slide và trong giao diện. Trang điện thoại dùng được gói ngôn ngữ.
+
+**Kinh Thánh.** Tên sách tiếng Anh cho bản KJV. Bản 1925 có thể chuyển sang số câu như sách in.
+
+**Phân đoạn** tạo nhanh từ các Nhóm.
+
+## 3.3.0 · 23/12/2026
+
+**Thư viện bài hát** có hợp âm, dịch giọng, capo, bản dịch lời và thứ tự hát. Nhập ChordPro, OpenLyrics; xuất trang hợp âm. Ban nhạc xem hợp âm trên điện thoại.
+
+**Điện thoại làm camera.** Nối tối đa bốn điện thoại qua Wi-Fi và chọn hình đưa lên màn chiếu.
+
+**Cách hiện Kinh Thánh** đặt ở Chủ đề: chia slide, vị trí địa chỉ, số câu. Gõ `[?` để tìm câu theo nội dung khi đang soạn.
+
+**Cắt, chép, dán Nhóm.** Video trên slide có tiếng và thanh tua.
+
+## 3.2.0 · 20/12/2026
+
+**Ghi trực tiếp.** Gõ ý bài giảng lên màn chiếu từng dòng khi diễn giả đang nói, gõ địa chỉ là ra câu Kinh Thánh. Xem [Ghi trực tiếp](/guide/live-notes).
+
+**Cửa sổ Điều khiển mới.** Chọn màn hình chiếu ngay trong cửa sổ, có nút Nhận diện. Mỗi màn có thể dùng bản dịch riêng hoặc **Tự điều khiển**, không theo màn Chính.
+
+**Nguồn trực tiếp.** Đưa camera hoặc thiết bị thu hình lên toàn màn, sau chữ của slide hoặc ở góc.
+
+**Giao diện thiết kế lại**, có giao diện sáng và tối, phím tắt theo từng khu vực, chép và dán lớp, slide, định dạng.
+
+**Khuôn Phiên** giữ chủ đề, bố cục, màn hình chiếu và lớp phủ.
+
 ## 3.1.0 · 07/12/2026
 
 **Kịch bản chạy theo Nhóm.** Mỗi Nhóm slide có thể có kịch bản riêng: thứ tự bước (một slide xuất hiện nhiều lần được, ví dụ điệp khúc), vùng lặp, thời gian giữ từng bước và việc cần làm khi hết. Kịch bản chạy theo đồng hồ bước hoặc lấy một file nhạc làm đồng hồ, nên lời bài hát đổi đúng theo bản nhạc. Xem [Kịch bản chạy theo Nhóm](/guide/group-playback).

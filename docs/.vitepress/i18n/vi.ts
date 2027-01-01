@@ -61,21 +61,23 @@ export const vi = {
 
     slidesGroup: 'Soạn slide',
     projects: 'Phiên',
-    studio: 'Studio',
+    studio: 'Soạn',
     content: 'Thêm nội dung',
-    design: 'Bố cục & Chủ đề',
+    songs: 'Bài hát',
+    design: 'Thiết kế',
     slides: 'Lớp & Định dạng',
     animation: 'Hoạt cảnh & Chuyển cảnh',
     backgrounds: 'Nền động',
-    groups: 'Nhóm & Khóa Nhóm',
-    modelLibrary: 'Thư viện Mẫu',
+    groups: 'Nhóm & Khoá Nhóm',
+    modelLibrary: 'Slide đã lưu',
 
     presenting: 'Trình chiếu',
-    outputs: 'Màn hình xuất & Luồng',
+    outputs: 'Màn hình chiếu & Luồng',
     controller: 'Cửa sổ Điều khiển',
+    liveNotes: 'Ghi trực tiếp',
     overlays: 'Lớp phủ',
     groupPlayback: 'Kịch bản chạy theo Nhóm',
-    remote: 'Điều khiển bằng điện thoại',
+    remote: 'Điện thoại',
     checklist: 'Checklist buổi nhóm',
 
     reference: 'Tham khảo',
@@ -191,16 +193,26 @@ export const vi = {
     app: {
       title: 'Còn đây là chỗ của người ngồi máy',
       text: 'Slide đang chiếu ở giữa, slide trước và slide kế ở hai bên. Lỡ thấy sai chính tả thì cứ sửa, hội chúng chỉ thấy bản mới sau khi bạn bấm Đồng bộ.',
-      alt: 'Cửa sổ Điều khiển của Koinonia đang phát bài Amazing Grace',
-      caption: (version: string) => `Cửa sổ Điều khiển, ảnh lấy từ video hướng dẫn quay bằng bản ${version}.`,
+      alt: 'Cửa sổ Điều khiển của Koinonia đang phát một bài hát',
+      caption: (version: string) => `Cửa sổ Điều khiển trong Koinonia ${version}.`,
       videos: (n: number) => `Xem ${n} video hướng dẫn`
+    },
+
+    more: {
+      title: 'Còn làm được gì nữa?',
+      items: [
+        { image: '01-loi-theo-nhac', link: '/guide/group-playback#loi-theo-nhac', title: 'Lời đổi màu theo tiếng hát', text: 'Koinonia nghe bản nhạc và căn lời ngay trên máy của bạn.' },
+        { image: '05-ghi-truc-tiep', link: '/guide/live-notes', title: 'Ghi bài giảng lên màn chiếu', text: 'Gõ một dòng, bấm Enter là hội chúng thấy. Gõ địa chỉ là ra câu Kinh Thánh.' },
+        { image: '07-hop-am', link: '/guide/songs#trang-hop-am', title: 'Trang hợp âm cho ban nhạc', text: 'Dịch giọng, đặt capo, in ra hoặc xem trên điện thoại.' },
+        { image: '04-bo-dung-san', link: '/guide/design', title: 'Chọn một bộ là slide đẹp', text: 'Mười ba bộ dựng sẵn cho mùa lễ và ngày thường.' }
+      ]
     },
 
     faq: {
       title: 'Mấy câu hay được hỏi',
       items: {
         free: { q: 'Có thật là miễn phí không?', a: 'Miễn phí cho cá nhân, Hội Thánh và mục đích phi lợi nhuận. Không quảng cáo, không có gói trả tiền.' },
-        single: { q: 'Hội Thánh tôi chỉ có một máy chiếu, dùng được không?', a: 'Được. Một máy chiếu là đủ. Sau này có thêm TV thì bạn thêm một màn hình trong phần Cài đặt.' },
+        single: { q: 'Hội Thánh tôi chỉ có một máy chiếu, dùng được không?', a: 'Được. Một máy chiếu là đủ. Sau này có thêm TV thì bạn thêm một màn hình trong Cài đặt Phiên.' },
         offline: { q: 'Nhà thờ không có Internet thì sao?', a: 'Vẫn đọc, soạn và chiếu bình thường. Muốn điều khiển bằng điện thoại thì điện thoại và máy tính ở chung một mạng Wi-Fi, mạng đó không cần ra Internet.' },
         pptx: { q: 'Slide PowerPoint cũ có dùng lại được không?', a: 'Được. Chữ, ảnh, hình và phần lớn hoạt cảnh giữ lại và sửa được. Video, âm thanh, SmartArt và biểu đồ thì chưa.' },
         pc: { q: 'Máy tính cần mạnh cỡ nào?', a: 'Máy văn phòng bình thường là chạy tốt phần đọc và chiếu slide. Nền động nặng hơn; máy yếu thì bạn tắt đi được.' }
@@ -232,6 +244,8 @@ export const vi = {
       appimage: 'AppImage (x86_64)',
       deb: 'Gói .deb (amd64)'
     },
+    soon: (version: string) => `Bản ${version} cho macOS đang được chuẩn bị.`,
+    older: (version: string) => `Tải bản ${version} cho macOS`,
     nextStep: 'Bước tiếp theo: thêm Kinh Thánh cho ngôn ngữ của bạn',
     nextStepReady: (n: number) => `${n} bản dịch miễn phí để tải về và nạp vào ứng dụng.`,
     nextStepSoon: (n: number) => `${n} bản dịch miễn phí sắp mở tải.`,
@@ -283,7 +297,7 @@ export const vi = {
       install: {
         short: 'Cài ứng dụng',
         title: 'Cài Koinonia',
-        text: 'Miễn phí cho Windows, macOS và Linux. Mở lên là vào thẳng Studio, có sẵn Kinh Thánh 1925 và King James.',
+        text: 'Miễn phí cho Windows, macOS và Linux. Mở lên là soạn được ngay, có sẵn Kinh Thánh 1925 và King James.',
         cta: 'Tới trang tải'
       },
       bibles: {
@@ -295,7 +309,7 @@ export const vi = {
       songs: {
         short: 'Chạy bài hát mẫu',
         title: 'Chạy thử một bài hát có kịch bản',
-        text: 'Tải một bài mẫu, mở trong Studio và bấm Chạy. Slide tự chuyển đúng đoạn, đúng điệp khúc.',
+        text: 'Tải một bài mẫu, mở trong Koinonia và bấm Chạy. Slide tự chuyển đúng đoạn, đúng điệp khúc.',
         cta: 'Xem bài hát mẫu'
       },
       videos: {
@@ -330,9 +344,9 @@ export const vi = {
     },
     howTitle: 'Mở trong Koinonia',
     howStepsHtml: [
-      'Mở Phiên của bạn trong Studio, bấm <b>Thêm nội dung</b>, chọn tab <b>Gói nhóm</b>.',
+      'Ở tab <b>Soạn</b>, bấm <b>Thêm nội dung</b>, chọn tab <b>Gói nhóm</b>.',
       'Chọn file <code>.kgroup</code> vừa tải rồi bấm <b>Nhập</b>. Bài nằm ở cuối Phiên.',
-      'Mở cửa sổ <b>Điều khiển</b>, chọn bài ở dải Kịch bản và bấm <b>Chạy</b>.'
+      'Bấm <b>Trình chiếu</b>, chọn bài ở mục <b>Kịch bản</b> và bấm <b>Chạy</b>.'
     ],
     howNoteHtml: (link: Link) =>
       `Thích bài nào thì sửa lời, đổi hình và lưu lại cho Hội Thánh mình. Muốn tự làm từ đầu, xem <a href="${link('/guide/group-playback')}">Kịch bản chạy theo Nhóm</a>.`
@@ -346,7 +360,7 @@ export const vi = {
     captions: 'Phụ đề',
     /** Chỉ hiện khi video quay bằng phiên bản khác với bản đang cho tải. */
     versionNote: (video: string, current: string) =>
-      `Video quay bằng Koinonia ${video}. Bản ${current} ở trang Tải xuống có giao diện cũ hơn, nên vài nút trong video chưa có hoặc mang tên khác.`,
+      `Video quay bằng Koinonia ${video}. Bản ${current} có thêm tính năng mới, nên vài nút trong video đã đổi chỗ hoặc đổi tên.`,
     items: {
       meet: {
         title: 'Làm quen với Koinonia',
@@ -362,7 +376,7 @@ export const vi = {
       },
       songs: {
         title: 'Bài hát',
-        text: 'Dán lời, xếp thứ tự hát, lưu vào Thư viện Bài hát và in trang hợp âm.'
+        text: 'Dán lời, xếp thứ tự hát, lưu vào Bộ sưu tập và in trang hợp âm.'
       },
       'show-control': {
         title: 'Điều khiển khi chiếu',
@@ -397,9 +411,7 @@ export const vi = {
     bundled: 'Có sẵn trong ứng dụng',
     printNumbering: 'Số câu như sách in',
     /** Ghi chú riêng cho từng gói, theo mã bản dịch. */
-    notes: {
-      POV1895: 'Koinonia 3.1.0 chưa hỗ trợ chữ viết từ phải sang trái trên slide.'
-    } as Record<string, string>,
+    notes: {} as Record<string, string>,
     howTitle: 'Nạp vào Koinonia',
     howStepsHtml: [
       'Giải nén gói vừa tải. Bên trong có file <code>.xml</code> và file <code>.books.json</code>.',

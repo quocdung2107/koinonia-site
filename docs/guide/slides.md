@@ -17,7 +17,7 @@ Các mục luôn theo cùng một thứ tự; mục nào không áp dụng cho l
 
 **Lớp.** Tên lớp, loại lớp, vai trò (nếu sinh từ bố cục).
 
-**Nội dung.** Chữ của lớp chữ. Với ảnh và video: chọn file, cách đặt (vừa khung, phủ kín, kéo giãn), điểm tiêu cự, thu phóng; video thêm tự phát, lặp, tắt tiếng, âm lượng.
+**Nội dung.** Chữ của lớp chữ. Với ảnh và video: chọn file, cách đặt (vừa khung, phủ kín, kéo giãn), điểm tiêu cự, thu phóng; video thêm tự phát, lặp, tắt tiếng, âm lượng. Lúc chiếu, cửa sổ Điều khiển có thanh tua cho video.
 
 **Chữ.** Phông, kiểu chữ theo chủ đề, cỡ, đậm, nghiêng, gạch chân, màu, căn ngang, căn dọc, giãn dòng, hiệu ứng chữ (đổ bóng, viền, nền khung) và độ đậm hiệu ứng. **Tự thu nhỏ chữ cho vừa khung** giữ chữ trong khung khi nội dung dài. Muốn tô riêng một đoạn, bôi đoạn đó khi đang sửa chữ rồi dùng **Định dạng đoạn đang bôi**.
 
@@ -44,4 +44,4 @@ Chọn nhiều lớp thì các mục chung hiện trong một bảng. Ô hiện 
 
 ## Tràn chữ
 
-Slide sinh từ nội dung được đo lúc sinh: chữ co tối đa tới 80% rồi chia sang slide mới nếu vẫn dài. Slide còn tràn có huy hiệu trong cây. Mặc định Koinonia không đo lại liên tục khi bạn sửa tay để giữ thao tác mượt; bấm **Kiểm tra toàn bộ** để đo lại cả Phiên, hoặc bật **Kiểm tra tràn chữ khi thiết kế** trong **Cài đặt → Cài đặt mặc định**.
+Slide sinh từ nội dung được đo lúc sinh: chữ co tối đa tới 80% rồi chia sang slide mới nếu vẫn dài. Slide còn tràn có huy hiệu trong cây. Mặc định Koinonia không đo lại liên tục khi bạn sửa tay để giữ thao tác mượt; bấm **Kiểm tra toàn bộ** để đo lại cả Phiên, hoặc bật **Kiểm tra tràn chữ khi thiết kế** trong **Cài đặt Phiên → Cài đặt mặc định**.

@@ -56,19 +56,21 @@ export const en: Messages = {
     projects: 'Projects',
     studio: 'Studio',
     content: 'Adding content',
-    design: 'Layouts & Themes',
+    songs: 'Songs',
+    design: 'Design',
     slides: 'Layers & Format',
     animation: 'Animations & Transitions',
     backgrounds: 'Animated backgrounds',
     groups: 'Groups & Group Locks',
-    modelLibrary: 'Model Library',
+    modelLibrary: 'Saved slides',
 
     presenting: 'Presenting',
     outputs: 'Outputs & Screen Flow',
-    controller: 'Controller window',
+    controller: 'Show control',
+    liveNotes: 'Live notes',
     overlays: 'Overlays',
     groupPlayback: 'Group run scripts',
-    remote: 'Phone remote control',
+    remote: 'Phones',
     checklist: 'Service checklist',
 
     reference: 'Reference',
@@ -179,9 +181,19 @@ export const en: Messages = {
     app: {
       title: 'And this is what the operator sees',
       text: 'The live slide is in the middle, with the previous and next slides on either side. If you spot a typo, fix it. The church only sees the change after you click Sync.',
-      alt: 'The Koinonia Controller window showing Amazing Grace',
-      caption: (version) => `The Controller window, from the tutorial videos recorded in version ${version}.`,
+      alt: 'The Koinonia Show control window with Amazing Grace on screen',
+      caption: (version) => `The Show control window in Koinonia ${version}.`,
       videos: (n) => `Watch the ${n} tutorial videos`
+    },
+
+    more: {
+      title: 'What else can it do?',
+      items: [
+        { image: '01-loi-theo-nhac', link: '/guide/group-playback#loi-theo-nhac', title: 'Lyrics that follow the singing', text: 'Words change color as they are sung, with the timing stored alongside your music.' },
+        { image: '05-ghi-truc-tiep', link: '/guide/live-notes', title: 'Sermon notes, live on screen', text: 'Type a line, press Enter and everyone sees it. Type a reference and the verse appears.' },
+        { image: '07-hop-am', link: '/guide/songs#trang-hop-am', title: 'Chord sheets for the band', text: 'Transpose, set a capo, print, or read them on a phone.' },
+        { image: '04-bo-dung-san', link: '/guide/design', title: 'Pick a set and the slides look right', text: 'Thirteen ready-made sets for the church seasons and for ordinary Sundays.' }
+      ]
     },
 
     faq: {
@@ -217,6 +229,8 @@ export const en: Messages = {
       appimage: 'AppImage (x86_64)',
       deb: '.deb package (amd64)'
     },
+    soon: (version) => `Version ${version} for macOS is on its way.`,
+    older: (version) => `Get version ${version} for macOS`,
     nextStep: 'Next step: add a Bible in your language',
     nextStepReady: (n) => `${n} free translations to download and import into the app.`,
     nextStepSoon: (n) => `${n} free translations, available to download soon.`,
@@ -262,7 +276,7 @@ export const en: Messages = {
       install: {
         short: 'Install the app',
         title: 'Install Koinonia',
-        text: 'Free for Windows, macOS and Linux. It opens straight into Studio, with the King James Version and the Vietnamese 1925 Bible included.',
+        text: 'Free for Windows, macOS and Linux. Open it and start building slides, with the King James Version and the Vietnamese 1925 Bible included.',
         cta: 'Go to downloads'
       },
       bibles: {
@@ -274,7 +288,7 @@ export const en: Messages = {
       songs: {
         short: 'Run a sample song',
         title: 'Try a song with a run script',
-        text: 'Download a sample song, open it in Studio and press Run. The slides follow the right verse and chorus on their own.',
+        text: 'Download a sample song, open it in Koinonia and press Run. The slides follow the right verse and chorus on their own.',
         cta: 'See sample songs'
       },
       videos: {
@@ -308,9 +322,9 @@ export const en: Messages = {
     },
     howTitle: 'Open it in Koinonia',
     howStepsHtml: [
-      'Open your project in Studio, click <b>Add content</b> and choose the <b>Group package</b> tab.',
+      'In <b>Studio</b>, click <b>Add content</b> and choose the <b>Group package</b> tab.',
       'Choose the <code>.kgroup</code> file you downloaded and click <b>Import</b>. The song is added at the end of the project.',
-      'Open the <b>Controller</b> window, pick the song in the Script bar and click <b>Run</b>.'
+      'Click <b>Present</b>, pick the song under <b>Script</b> and click <b>Run</b>.'
     ],
     howNoteHtml: (link) =>
       `Found one you like? Edit the lyrics, change the pictures and save it for your own church. To build one from scratch, see <a href="${link('/guide/group-playback')}">Group run scripts</a>.`
@@ -322,7 +336,7 @@ export const en: Messages = {
     download: (size) => `Download video · ${size}`,
     captions: 'Captions',
     versionNote: (video, current) =>
-      `Recorded in Koinonia ${video}. Version ${current} on the download page has an older interface, so some buttons in the videos are missing or have other names.`,
+      `Recorded in Koinonia ${video}. Version ${current} adds new features, so a few buttons have moved or been renamed since.`,
     items: {
       meet: {
         title: 'Meet Koinonia',
@@ -338,7 +352,7 @@ export const en: Messages = {
       },
       songs: {
         title: 'Songs',
-        text: 'Paste lyrics, set the singing order, save to the Song Library and print a chord sheet.'
+        text: 'Paste lyrics, set the singing order, save to the Collection and print a chord sheet.'
       },
       'show-control': {
         title: 'Running the show',
@@ -372,9 +386,7 @@ export const en: Messages = {
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.en',
     bundled: 'Included with the app',
     printNumbering: 'Verse numbers as in print',
-    notes: {
-      POV1895: 'Koinonia 3.1.0 does not support right-to-left text on slides yet.'
-    },
+    notes: {},
     howTitle: 'Import into Koinonia',
     howStepsHtml: [
       'Unzip the pack you downloaded. Inside are an <code>.xml</code> file and a <code>.books.json</code> file.',

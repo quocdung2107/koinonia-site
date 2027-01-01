@@ -1,38 +1,55 @@
 ---
-title: Phiên Thờ Phượng
-description: Tạo, mở, xuất, nhập và xoá Phiên Thờ Phượng; Khuôn cho cấu trúc buổi nhóm lặp lại.
+title: Phiên
+description: Tạo, mở, xuất, nhập và xoá Phiên; Khuôn cho cấu trúc buổi nhóm lặp lại; khôi phục từ bản sao lưu.
 ---
 
-# Phiên Thờ Phượng
+# Phiên
 
-Một Phiên Thờ Phượng là một file `.kproj` chứa trọn một buổi nhóm: slide, Nhóm và Khoá Nhóm, kịch bản chạy, Màn hình xuất, Luồng màn hình, Lớp phủ, vai trò điện thoại và phân đoạn của cửa sổ Điều khiển. Mỗi tuần một Phiên mới; Phiên cũ vẫn còn để mở lại.
+Một Phiên chứa trọn một buổi nhóm: slide, Nhóm và khoá Nhóm, kịch bản chạy, màn hình chiếu, Luồng, lớp phủ, vai trò điện thoại và phân đoạn. Mỗi tuần một Phiên mới; Phiên cũ vẫn còn để mở lại.
 
-Khi chưa mở Phiên nào, Studio làm việc trên **Danh sách cục bộ**, một vùng nháp không có Lớp phủ, không xuất file được và không sinh slide từ nội dung. Luôn làm việc trong một Phiên.
+Ứng dụng luôn có một Phiên đang mở và tự lưu. Tên Phiên hiện trên thanh tiêu đề.
 
-## Trung tâm Phiên Thờ Phượng
+## Thư viện Phiên
 
-Mở bằng biểu tượng Phiên trên thanh tiêu đề Studio, hoặc **Menu → Phiên (Project Hub)**. Trang có bốn tab: **Phiên Thờ Phượng**, **Thư viện Mẫu**, **Bộ sưu tập**, **Khuôn Phiên Thờ Phượng**.
+Tab **Thư viện Phiên** trên thanh tiêu đề có sáu mục:
+
+| Mục | Nội dung |
+|---|---|
+| **Phiên** | Các buổi nhóm trên máy này |
+| **Bộ sưu tập** | Bài hát kèm hợp âm, xem [Bài hát](/guide/songs) |
+| **Bài hát chia sẻ** | Bài các hội thánh đã công khai (chế độ Đầy đủ) |
+| **Slide đã lưu** | Nhóm slide giữ lại để dùng cho Phiên khác, xem [Slide đã lưu](/guide/model-library) |
+| **Thư viện Nhạc** | Nhóm slide có kịch bản chạy theo nhạc |
+| **Khuôn Phiên** | Khung có sẵn để tạo Phiên mới |
 
 ## Tạo và mở
 
-Gõ tên vào ô *Tên Phiên Thờ Phượng mới…* (nên đặt theo ngày), chọn Khuôn nếu có, bấm **Tạo Phiên Thờ Phượng**. Trên dòng của Phiên, bấm **Mở trong Trình Chiếu**. Studio hiện huy hiệu tên Phiên trên thanh tiêu đề; nút ✕ trên huy hiệu đóng Phiên.
+Gõ tên vào ô *Tên Phiên mới…* (nên đặt theo ngày), chọn Khuôn nếu có, bấm **Tạo Phiên**. Với Phiên có sẵn, bấm **Mở để soạn**.
 
-**Xem nhanh** cho biết số slide, Nhóm, Màn hình xuất và Lớp phủ của một Phiên mà không cần mở nó, tức là không đóng Phiên đang làm.
+Muốn đổi nhanh giữa các Phiên, bấm tên Phiên trên thanh tiêu đề rồi chọn một trong năm Phiên gần nhất. Nếu đang chiếu, ứng dụng hỏi lại trước khi đổi.
+
+**Xem nhanh** cho biết nội dung của một Phiên mà không cần mở nó.
+
+## Khuôn Phiên {#khuon-phien-tho-phuong}
+
+Khuôn lưu thiết lập của một buổi nhóm: chủ đề, bố cục, màn hình chiếu, lớp phủ. Ba Khuôn có sẵn là **Lễ Giáng Sinh**, **Lễ Phục Sinh** và **Thờ phượng Chúa nhật**.
+
+Để tạo Khuôn của hội thánh, dựng một Phiên ưng ý rồi bấm **Lưu làm Khuôn** trên dòng của Phiên đó. Mặc định Khuôn không mang slide theo; chọn lưu kèm nội dung nếu tuần nào cũng dùng lại chính các slide ấy.
+
+Xoá hoặc sửa Khuôn không ảnh hưởng các Phiên đã tạo từ nó.
 
 ## Xuất và nhập `.kon`
 
-**Xuất** đóng gói Phiên thành file `.kon`, nhúng cả ảnh và video để máy nhận mở ra đầy đủ. Bộ thiết kế mà Phiên dùng cũng đi theo gói.
+**Xuất** đóng gói Phiên thành file `.kon`, kèm ảnh, video và bộ thiết kế mà Phiên dùng.
 
-Nhập bằng **Nhập Phiên Thờ Phượng (.kon)**, hoặc nhấp đúp file `.kon` trên Windows: ứng dụng tự mở (hoặc bật lên nếu đang chạy) và thêm Phiên vào danh sách. Koinonia nhận ra file trùng theo nội dung, không theo tên, nên nhập lại cùng một file sẽ không tạo bản thứ hai.
+Nhập bằng **Nhập Phiên (.kon)**, hoặc nhấp đúp file `.kon` trên Windows. Koinonia nhận ra file trùng theo nội dung, nên nhập lại cùng một file không tạo bản thứ hai.
 
-Muốn chuyển chỉ vài Nhóm thay vì cả Phiên, dùng gói `.kgroup`. Xem [Nhóm & Khoá Nhóm](/guide/groups#goi-nhom-kgroup).
+Hai máy đã ghép với nhau thì gửi thẳng Phiên sang máy kia được, không cần USB. Xem [Bài hát](/guide/songs#dung-chung-giua-cac-may). Muốn chuyển chỉ vài Nhóm, dùng gói `.kgroup`. Xem [Nhóm & Khoá Nhóm](/guide/groups#goi-nhom-kgroup).
+
+## Bản sao lưu
+
+Koinonia tự sao lưu Phiên khi Phiên đang mở và có thay đổi. Bấm **Bản sao lưu** trên dòng của Phiên, chọn thời điểm rồi **Khôi phục**. Việc khôi phục tạo một Phiên mới; Phiên hiện tại giữ nguyên.
 
 ## Xoá
 
-Xoá một Phiên là xoá vĩnh viễn mọi nội dung bên trong. Hộp thoại cho biết Phiên có bao nhiêu Nhóm và slide, mời **Lưu vào Thư viện Mẫu trước khi xóa**, và chỉ cho xoá khi bạn gõ lại đúng tên Phiên. Phiên đang mở sẽ được đóng trước khi xoá.
-
-## Khuôn Phiên Thờ Phượng
-
-Khuôn lưu cấu trúc của một buổi nhóm (Nhóm, Màn hình xuất, Lớp phủ) để tạo Phiên mới có sẵn khung. Trên dòng một Phiên đã dựng ưng ý, bấm **Lưu làm Khuôn**. Lúc tạo Phiên mới, chọn Khuôn ở ô bên cạnh tên.
-
-Khuôn là khung của cả buổi; Mẫu trong Thư viện là một khối nội dung (một bài hát, một bộ thông báo). Xoá Khuôn không ảnh hưởng các Phiên đã tạo từ nó.
+Xoá một Phiên là xoá vĩnh viễn mọi nội dung bên trong. Hộp thoại cho biết Phiên có bao nhiêu Nhóm và slide, mời **Lưu vào mục Slide đã lưu trước khi xoá**, và chỉ cho xoá khi bạn gõ lại đúng tên Phiên.

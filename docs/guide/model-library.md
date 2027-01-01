@@ -1,32 +1,31 @@
 ---
-title: Thư viện Mẫu & Bộ sưu tập
-description: Lưu Nhóm thành Mẫu dùng lại giữa các buổi nhóm, phát hiện trùng nội dung, áp dụng theo Bộ sưu tập.
+title: Slide đã lưu
+description: Lưu Nhóm slide để dùng lại ở Phiên khác, tìm theo nội dung, thêm vào Phiên đang mở.
 ---
 
-# Thư viện Mẫu & Bộ sưu tập
+# Slide đã lưu
 
-Thư viện Mẫu là kho nội dung nằm ngoài mọi Phiên: bài hát đã chia slide, bộ thông báo, Lớp phủ, cấu hình Màn hình xuất. Lưu một lần, đổ vào Phiên tuần nào cũng được. Xoá Phiên không ảnh hưởng tới Thư viện.
+Mục **Slide đã lưu** trong [Thư viện Phiên](/guide/projects#thu-vien-phien) giữ các Nhóm slide để dùng lại: bộ thông báo, phần Tiệc Thánh, một bài hát đã trang trí riêng. Xoá Phiên không ảnh hưởng tới mục này.
 
-## Loại Mẫu
+| Muốn giữ | Lưu ở |
+|---|---|
+| Lời và hợp âm một bài hát | [Bộ sưu tập](/guide/songs) |
+| Nguyên các slide đã làm, kể cả hình và hoạt cảnh | **Slide đã lưu** |
+| Nhóm slide có kịch bản chạy theo nhạc | **Thư viện Nhạc** |
+| Màn hình chiếu, lớp phủ, chủ đề của cả buổi | [Khuôn Phiên](/guide/projects#khuon-phien-tho-phuong) |
 
-Bài hát · Bài giảng · Kinh Thánh · Thông báo · Nhóm · Lớp phủ · Cấu hình Màn hình xuất. Loại chỉ dùng để lọc khi tìm.
+## Lưu
 
-## Lưu vào Thư viện
+Ở tab **Soạn**, mở menu **Tệp → Lưu vào mục Slide đã lưu**. Chọn nơi lưu (**Slide đã lưu** hoặc **Thư viện Nhạc**), tích các Nhóm, bấm lưu.
 
-Trong Studio, mở menu **Tệp → Lưu vào Thư viện Mẫu**. Tích các Nhóm muốn lưu, chọn loại, bấm lưu. Mỗi Nhóm thành một Mẫu. Lưu được cả khi đang ở Danh sách cục bộ, nên đây cũng là cách cứu nội dung nháp.
+Koinonia nhận ra nội dung trùng: lời, câu Kinh Thánh, tiêu đề và thứ tự slide. Khi trùng, bạn chọn **Dùng bản hiện có** hoặc **Vẫn lưu bản mới**.
 
-Koinonia phát hiện Mẫu trùng theo nội dung: lời bài hát, câu Kinh Thánh, tiêu đề và thứ tự slide. Đổi tên Nhóm, màu, phông hay ảnh nền không làm nội dung khác đi. Khi trùng, bạn chọn **dùng bản hiện có** hoặc vẫn lưu bản mới.
+## Dùng lại
 
-## Áp dụng Mẫu
+**Tệp → Áp dụng Mẫu** mở hộp tìm theo tên hoặc theo nội dung slide. Chọn một hay nhiều mục, bấm **Áp dụng**. Nhóm và slide được thêm vào cuối Phiên đang mở, không ghi đè thứ gì.
 
-Cần một Phiên đang mở. **Tệp → Áp dụng Mẫu** mở hộp tìm kiếm theo tên Mẫu hoặc theo nội dung slide (tiện khi chỉ nhớ một câu hát). Lọc theo Bộ sưu tập, chọn một hay nhiều Mẫu, bấm **Áp dụng**, hoặc **Áp dụng cả Bộ sưu tập**.
-
-Áp dụng luôn là thêm mới, không ghi đè: Mẫu nội dung thêm Nhóm và slide vào cuối, Mẫu Lớp phủ thêm Lớp phủ, Mẫu cấu hình thêm Màn hình xuất.
+Khi đang [Ghi trực tiếp](/guide/live-notes), gõ `//` để lấy slide đã lưu mà không rời ô gõ.
 
 ## Quản lý
 
-Tab **Thư viện Mẫu** ở Trung tâm Phiên liệt kê Tên, Loại, Danh mục, số lần đã dùng và ngày cập nhật, lọc theo loại, danh mục hoặc tên. Mỗi Mẫu đổi tên, đặt danh mục, **Thêm vào Bộ sưu tập** hoặc xoá được. Xoá Mẫu không ảnh hưởng Phiên đã từng áp dụng nó.
-
-## Bộ sưu tập
-
-Bộ sưu tập gom nhiều Mẫu theo mục đích: "Thánh ca Giáng Sinh", "Thông báo chuẩn", "Tiệc Thánh". Tạo ở tab **Bộ sưu tập**, thêm Mẫu từ tab Thư viện Mẫu, xem và bỏ bớt bằng **Quản lý Mẫu**. Xoá Bộ sưu tập không xoá Mẫu bên trong.
+Trong **Thư viện Phiên → Slide đã lưu**, đổi tên, lọc theo loại hoặc xoá từng mục. Xoá ở đây không ảnh hưởng Phiên đã dùng nó.

@@ -5,7 +5,7 @@ description: Bản dịch đi kèm, nạp bản dịch từ XML, kiểm tra câu
 
 # Bản dịch Kinh Thánh
 
-Quản lý bản dịch ở **Cài đặt → Kinh Thánh** trong Studio.
+Quản lý bản dịch ở ⚙ **Cài đặt → Kinh Thánh**.
 
 ## Bản đi kèm
 
@@ -30,9 +30,13 @@ Bấm **Nạp bản dịch…** và đi qua ba bước.
 
 Có cảnh báo thì phải tích xác nhận mới nạp được. Tốt nhất là sửa file theo báo cáo rồi nạp lại.
 
-**3. Xong.** Bản dịch có ngay trong Reader. Nếu Reader đang mở, mở lại Reader để thấy bản mới trong danh sách.
+**3. Xong.** Bản dịch có ngay trong tab Kinh Thánh. Cửa sổ Điều khiển đang mở thì đóng rồi mở lại để thấy bản mới.
 
 Nạp lại cùng mã sẽ ghi đè bản cũ.
+
+## Số câu như sách in
+
+Một số bản in tiếng Việt 1925 đánh số câu khác bản King James ở vài chương. Nếu hội thánh đọc theo sách in, vào **Số câu của bản 1925 → Chuyển sang bản giấy** và chọn tệp bản giấy. Tô màu, ghi chú và câu trong Sổ tay tự dời theo; địa chỉ bạn gõ tay thì không đổi. Khi dùng bản giấy, bản 1925 không so sánh song song với bản dịch khác được. Chuyển về lúc nào cũng được.
 
 ## Kiểm bản đã cài
 

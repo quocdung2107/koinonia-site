@@ -1,7 +1,7 @@
 ---
 title: Troubleshooting
 description: Common symptoms and fixes for installing, building slides, presenting and phone control.
-sourceHash: "73c597d444"
+sourceHash: "9a0bde1c60"
 ---
 
 # Troubleshooting
@@ -18,47 +18,45 @@ In the middle of a service? Use the table at the end of the [Service checklist](
 
 **The AppImage does not run.** Make the file executable. Some distributions also need the FUSE package.
 
-**The app opens slowly or keeps running after you close it.** Quit with the ✕ button of the main window to close all Outputs and the background process. If it is still there, end the Koinonia process in Task Manager (Windows) or Activity Monitor (macOS) and open the app again.
+**The app keeps running after you close it.** Quit with the ✕ button of the main window to close all Outputs and the background process. If it is still there, end the Koinonia process in Task Manager (Windows) or Activity Monitor (macOS) and open the app again.
 
-**After an update, Reader is missing older translations.** Since 3.1.0 the installer includes only VIET1925 and KJV1769. Import other translations again from their XML files in **Settings → Bible**.
+**Something in this guide is missing from the app.** You are in Basic mode. Switch to **Full** in **Settings → General**.
 
 ## Building slides
 
-**Slides you edited are gone when you reopen the app.** You were in the Local Playlist. Check the project name badge in the Studio title bar; use **File → Save to Model Library** to rescue the content, then work inside a project.
-
-**Slides cannot be generated and the app takes you to the project page.** Generating slides needs an open project.
+**Your slides are not there when you open the app.** Check the session name in the title bar; you may be in a different session. Click the name to switch. If you deleted something by mistake, use [Backups](/guide/projects#ban-sao-luu).
 
 **Text is cut off or overflows.** Click **Check all** in the slide tree to find the slides. Fix them with **Split slide into 2**, turn on **Shrink text to fit the box**, or regenerate through **Preview** with more parts.
 
-**You edited a theme but older slides did not change.** This is by design: slides keep a snapshot of the theme and layout from when they were generated. Use **Apply…** or **Regenerate**. See [Layouts & Themes](/guide/design#nguyen-tac-slide-giu-ban-chup).
+**You edited a theme but older slides did not change.** This is by design: slides keep a snapshot of the theme and layout from when they were generated. Use **Apply…** or **Regenerate**. See [Design](/guide/design#nguyen-tac-slide-giu-ban-chup).
 
-**You cannot drag a slide and see "Blocked by Group Lock".** The Group is locked. The dialog names the lock; turn it off if you really want the change.
+**You cannot drag a slide and see "Blocked by Group Lock".** The Group is locked. The dialog names the lock; click **Unlock and continue** if you really want the change.
 
 **A PowerPoint import is missing video, SmartArt or charts.** These cannot be imported yet; check each slide's report and add them back as image or video layers.
 
 **A layout says it has no version for the aspect ratio you are using.** It is being stretched from another variant. Rearrange the slide, then use **Save as … variant**.
 
-**A `[...]` reference in a notebook is not found.** Check the book code (shown in the Select a book dialog; in 3.1.0 the bundled translations use Vietnamese codes), the chapter and the verse numbers. A range must stay within one chapter.
+**A `[...]` reference in a notebook is not found.** Check the book code (shown in the Select a book dialog; the KJV uses English codes, the 1925 Vietnamese Bible uses Vietnamese ones), the chapter and the verse numbers. A range must stay within one chapter.
 
 ## Presenting
 
-**You press Next but the screen does not change.** The Output is not open. Click the present button in the Controller window.
+**You press Next but the screen does not change.** The Output is not open. Click **Start show** in Show control. If the output is **Independent**, it only takes commands from its own card.
 
 **You edited a slide but the screen does not update.** While you are presenting, Studio is a draft. Click **Sync**.
 
-**A slide is skipped when you press Next.** It is hidden, or it belongs to a Group locked to another Output. Open **Show Deck Tree (true order)** to check.
+**A slide is skipped when you press Next.** It is hidden, or it belongs to a Group locked to another Output. Open **Show Flat list (true order)** to check.
 
 **You press Next and the whole slide appears at once.** No row in the **Run order** has the **Step** trigger.
 
-**A secondary output does not follow the Master, or is stuck on black.** It has a manual override or is blanked. Click **Follow Master** or **Un-blank**; if that does not help, check Screen Flow.
+**A secondary output does not follow the Main output, or is stuck on black.** It has a manual override or is blanked. Click **Follow Main screen** or **Unblank**; if that does not help, check Screen Flow.
 
-**The projector shows the wrong display.** Check **Use physical display** in Settings → Output, especially if you connected the projector after setting it up.
+**The projector shows the wrong display.** Check **Use physical display** in Session settings → Output, especially if you connected the projector after setting it up. **Identify** puts a number on each display.
 
-**Animations or animated backgrounds stutter.** Lower **Animated backgrounds** to Saver, disable animations for that Output, or turn off animations everywhere with the button in the Studio title bar. Turn on the performance meter to see how many frames the real projector can handle.
+**Animations or animated backgrounds stutter.** Lower **Animated backgrounds** to Saver, disable animations for that Output, or choose ⋯ **→ Turn animations off** in Show control. Turn on the performance meter to see how many frames the real projector can handle.
 
-**Slides run out of time with the song.** Look at the **Drift** line in the script bar, and increase **This machine's lead** if slides are always late by the same amount.
+**Slides run out of time with the song.** Look at the **Drift** line under Script, and increase **This machine's lead** if slides are always late by the same amount.
 
-**Images or Lottie backgrounds are missing when you open the project on another computer.** Images in animated backgrounds and Lottie files are referenced by their path on the computer and do not travel with `.kon`. Copy those files too.
+**Images or Lottie backgrounds are missing when you open the session on another computer.** Images in animated backgrounds and Lottie files are referenced by their path on the computer and do not travel with `.kon`. Copy those files too.
 
 ## Phones
 
@@ -66,12 +64,32 @@ In the middle of a service? Use the table at the end of the [Service checklist](
 
 **The PIN is rejected.** The PIN changes every time you start the server. The number of wrong attempts is limited.
 
+**The browser shows a warning when you use a phone as a camera.** The page runs on your local network, so it has no public certificate. Choose to continue, then allow the camera.
+
 **A button on the phone is dimmed.** The role does not allow that action; change it in **Manage roles**.
 
 **The phone shows a red warning bar.** The Group that the role is limited to was deleted or has no slides left. Point the role to another Group.
 
 **Slides on the phone look slightly different from the screen.** Phone browsers draw text a little differently. The projection screen is the reference.
 
+## Timed lyrics
+
+**Time lyrics cannot download.** The first time needs the Internet, for about 330 MB. If you downloaded the files on another computer, use **Use existing files…**.
+
+**Many lines say "Doesn't match".** The words differ from the recording. Correct them, add any repeats that are missing, and time the song again.
+
+## Recording
+
+**The video has no sound from the mixer.** Check the cable and the output channel on the mixer, choose the right input under **Sound from the mixer**, and watch whether the **Sound level** bar moves. On Windows, check that the app may use the microphone.
+
+**The sound comes before the picture.** Increase **Delay mixer sound**.
+
+## Songs across computers
+
+**The other computer is not found.** Both must be on the same network, run the same version of Koinonia and be allowed through the firewall on private networks. If it is not found automatically, type the address shown under the code.
+
+**No connection over the Internet.** One of the two networks blocks direct connections. Use **Save Song bundle…** and move the file.
+
 ## Still not solved?
 
-Check that you have the latest version, quit the app completely and open it again, then contact us through the [Support](/support) page.
+Check that you have the latest version, quit the app completely and open it again. If the problem remains, click **Export error report…** in **Settings → About**, then contact us through the [Support](/support) page.

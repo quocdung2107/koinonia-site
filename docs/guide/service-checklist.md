@@ -9,10 +9,10 @@ Trang này được viết để in ra. Phần lớn sự cố trên màn chiế
 
 ## Đầu tuần: dựng khung (5 phút)
 
-- [ ] Mở **Phiên (Project Hub)**, tạo Phiên mới theo ngày, chọn **Khuôn** của Hội Thánh nếu có
-- [ ] **Mở trong Trình Chiếu**, kiểm tra huy hiệu tên Phiên trên thanh Studio
+- [ ] Mở **Thư viện Phiên**, đặt tên Phiên mới theo ngày, chọn **Khuôn**, bấm **Tạo Phiên**
+- [ ] Kiểm tra tên Phiên trên thanh tiêu đề
 
-Chưa có Khuôn: tạo các Nhóm "Mở đầu", "Thánh ca", "Kinh Thánh", "Bài giảng", "Thông báo", "Kết thúc"; cấu hình Màn hình xuất và Lớp phủ; cuối tuần **Lưu làm Khuôn**.
+Chưa có Khuôn: tạo các Nhóm "Mở đầu", "Thánh ca", "Kinh Thánh", "Bài giảng", "Thông báo", "Kết thúc"; cấu hình Màn hình chiếu và Lớp phủ; cuối tuần **Lưu làm Khuôn**.
 
 ## Trong tuần: nội dung
 
@@ -21,16 +21,17 @@ Chưa có Khuôn: tạo các Nhóm "Mở đầu", "Thánh ca", "Kinh Thánh", "B
 - [ ] Chế độ **Tạo slide**: xử lý hết cảnh báo tràn, **Sinh N Slide**
 
 **Thánh ca**
-- [ ] **Tệp → Áp dụng Mẫu**, tìm bài theo tên hoặc theo lời
-- [ ] Bài mới: **Thêm nội dung → Nhập hàng loạt → Bài hát**, đặt **Thứ tự hát**, **Xem trước…** rồi tạo
+- [ ] **Thêm nội dung → Nhập hàng loạt → Bài hát**, tìm bài trong **Bộ sưu tập** theo tên hoặc theo lời
+- [ ] Đặt **Thứ tự hát**, **Xem trước…** rồi tạo; bài mới thì **Lưu vào Bộ sưu tập**
+- [ ] Gửi trang hợp âm cho ban nhạc
 - [ ] Bài chạy theo nhạc: tạo **kịch bản chạy** cho Nhóm, đánh mốc theo file nhạc
 
 **Kinh Thánh đọc chung**
-- [ ] Chọn câu ở Reader, **Thêm nội dung → Kinh Thánh**, sinh slide
+- [ ] Chọn câu ở tab Kinh Thánh, **Thêm nội dung → Kinh Thánh**, sinh slide
 - [ ] Đọc đối đáp: **Chọn chẵn** / **Chọn lẻ** để tô hai màu
 
 **Thông báo**
-- [ ] Áp Mẫu "Thông báo", sửa nội dung tuần này
+- [ ] Lấy Nhóm "Thông báo" từ **Slide đã lưu**, sửa nội dung tuần này
 
 ## Trước buổi nhóm một ngày: chạy thử (15 phút)
 
@@ -40,27 +41,30 @@ Chưa có Khuôn: tạo các Nhóm "Mở đầu", "Thánh ca", "Kinh Thánh", "B
 - [ ] Bật khoá **Thứ tự** và **Khối liền kề** cho các Nhóm đã chốt
 
 **Kỹ thuật**
-- [ ] Cắm máy chiếu, TV; **Cài đặt → Màn hình xuất** gán đúng màn vật lý
+- [ ] Cắm máy chiếu, TV; **Cài đặt Phiên → Màn hình chiếu** gán đúng màn vật lý
 - [ ] Nhiều màn: kiểm tra **Luồng màn hình**
-- [ ] Dựng Lớp phủ: logo, đếm ngược, chữ chạy, khung diễn giả
+- [ ] Dựng lớp phủ: logo, đếm ngược, chữ chạy, danh sách tên diễn giả
+- [ ] Có camera: thử **Nguồn trực tiếp**
+- [ ] Ghi video: thử vạch **Mức tiếng** và xem ổ đĩa còn đủ chỗ
 - [ ] Dùng điện thoại: bật server, tạo vai trò, duyệt thử, bấm thử
 
 **Chạy thật một lượt**
-- [ ] Mở **Điều khiển**, mở mọi Màn hình xuất
+- [ ] Bấm **Trình chiếu**, rồi **Bắt đầu chiếu** ở mọi màn hình
 - [ ] Bấm Tiếp qua toàn bộ buổi nhóm, mắt nhìn màn chiếu: video chạy, ảnh hiện, hoạt cảnh đúng nhịp, nền động mượt
 - [ ] Chạy thử từng kịch bản Nhóm có nhạc, xem dòng **Lệch**, chỉnh **Bù trễ** nếu cần
 - [ ] Bật tắt thử từng Lớp phủ
 
 **Phòng hờ**
 - [ ] **Xuất `.kon`** ra USB hoặc gửi người dự phòng
-- [ ] Nhóm dùng lại được: **Lưu vào Thư viện Mẫu**
+- [ ] Nhóm dùng lại được: **Lưu vào mục Slide đã lưu**
 
 ## Sáng hôm nhóm: 20 phút trước giờ
 
 - [ ] Mở đúng Phiên của hôm nay
-- [ ] Mở **Điều khiển**, dời sang nửa phải màn hình, ghim
-- [ ] Mở mọi Màn hình xuất, kiểm tra hình đã lên
+- [ ] Bấm **Trình chiếu**, dời cửa sổ Điều khiển sang nửa phải màn hình, ghim
+- [ ] **Bắt đầu chiếu**, kiểm tra hình đã lên mọi màn
 - [ ] Bật **Điều khiển từ xa**, duyệt điện thoại, mỗi người bấm thử một lần
+- [ ] Đặt máy tính bảng ở bục giảng, mở màn **Sân khấu**
 - [ ] Bật Lớp phủ đếm ngược và nền chờ
 - [ ] Ngồi hàng ghế cuối đọc thử một slide
 
@@ -69,16 +73,17 @@ Chưa có Khuôn: tạo các Nhóm "Mở đầu", "Thánh ca", "Kinh Thánh", "B
 | Lúc | Việc |
 |---|---|
 | Bắt đầu | Tắt đếm ngược, nền chờ |
-| Thánh ca | Bấm theo ban hát, hoặc **Chạy** kịch bản Nhóm; đổi bài đột xuất dùng tab **Cây Nhóm** |
+| Thánh ca | Bấm theo ban hát, hoặc **Chạy** kịch bản Nhóm; đổi bài đột xuất dùng **Cây Nhóm** |
 | Kinh Thánh | Bấm theo người đọc |
 | Đầu bài giảng | Bật khung diễn giả khoảng 20 giây |
-| Bài giảng | Mục sư tự bấm bằng điện thoại, bạn theo dõi ô **Tiếp theo** |
-| Sửa gấp một slide | Sửa trong Studio, bấm **Đồng bộ** khi slide đó chưa hiện |
-| Kết thúc | Tắt Lớp phủ, bấm ⛔ dừng trình chiếu |
+| Bài giảng | Mục sư tự bấm bằng điện thoại, hoặc bạn gõ bằng **Ghi trực tiếp** |
+| Còn ít giờ | Gửi **Lời nhắn sân khấu** |
+| Sửa gấp một slide | Sửa ở tab Soạn, bấm **Đồng bộ** khi slide đó chưa hiện |
+| Kết thúc | **Dừng và lưu** video nếu có ghi, bấm **Kết thúc chiếu…** hai lần |
 
 ## Sau buổi nhóm (3 phút)
 
-- [ ] Nội dung dùng lại được: **Lưu vào Thư viện Mẫu**
+- [ ] Nội dung dùng lại được: **Lưu vào mục Slide đã lưu**
 - [ ] Cấu trúc buổi nhóm thay đổi: cập nhật **Khuôn**
 - [ ] Ghi lại sự cố để xử lý trước tuần sau
 - [ ] Thoát bằng nút ✕ của cửa sổ chính
@@ -89,10 +94,10 @@ Khôi phục màn chiếu trước, tìm nguyên nhân sau.
 
 | Sự cố | Làm ngay |
 |---|---|
-| Màn chiếu mất hình | Bấm nút chiếu hoặc mở tất cả Màn hình xuất trên cửa sổ Điều khiển |
+| Màn chiếu mất hình | Xem nút **Ẩn hình** có đang bật không, rồi bấm **Bắt đầu chiếu** |
 | Chiếu nhầm slide | Bấm thẳng slide đúng trong lưới |
-| Cần màn đen gấp | **Ẩn hình**, hoặc **Dừng khẩn cấp** để đen mọi màn và huỷ tự động |
-| Màn phụ chạy sai | **Theo Màn hình chính** |
+| Cần màn đen gấp | Phím **Esc** (Xoá tất cả), sau đó **Khôi phục** để đưa hình trở lại |
+| Màn phụ chạy sai | **Theo màn hình Chính** |
 | Kịch bản lệch nhạc | **Bám lại nhạc**, hoặc **Dừng kịch bản** và bấm tay |
 | Điện thoại mất kết nối | Bấm tay ở cửa sổ Điều khiển, xử lý điện thoại sau |
 | Ứng dụng đơ | Mở lại ứng dụng và Phiên; nội dung đã lưu trong Phiên |

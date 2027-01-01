@@ -38,19 +38,25 @@ Menu, thanh bên, nút đổi ngôn ngữ và thẻ cho Google tự có, không 
 - **Câu Kinh Thánh không tự dịch.** Trích từ một bản dịch đã xuất bản. Câu mẫu trên trang Kinh Thánh giữ nguyên ngôn ngữ của từng bản.
 - Trang Quyền riêng tư và Điều khoản là văn bản pháp lý, cần chủ dự án đọc lại trước khi đăng.
 
-Từ dùng trong bản tiếng Anh, theo app 3.1.0:
+Từ dùng trong bản tiếng Anh, theo app 3.4.0:
 
 | Tiếng Việt | Tiếng Anh |
 |---|---|
-| Phiên Thờ Phượng, Phiên | Project (vài nhãn trong app ghi Session) |
-| Khuôn · Mẫu | Template · Model |
-| Màn hình xuất · Màn hình chính | Output · Master |
+| Kinh Thánh · Soạn · Thiết kế · Thư viện Phiên (bốn tab) | Bible · Studio · Design · Session library |
+| Phiên | Session |
+| Khuôn Phiên · Slide đã lưu | Session Template · Saved slides |
+| Bộ sưu tập · Bài hát chia sẻ | Collection · Shared songs |
+| Màn hình chiếu · Màn hình chính | Output · Main output |
 | Luồng màn hình | Screen Flow |
-| Cửa sổ Điều khiển | Controller window |
-| Kịch bản chạy | Run script |
-| Danh sách cục bộ | Local Playlist |
+| Cửa sổ Điều khiển · Trình chiếu (nút) | Show control · Present |
+| Bộ thiết kế | Design set |
+| Kịch bản chạy · Lời theo nhạc | Run script · Timed lyrics |
+| Ghi trực tiếp | Live notes |
 | Ẩn hình | Blank |
 | Sổ tay bài học | Study notebook |
+| Cơ bản · Đầy đủ | Basic · Full |
+
+Ảnh chụp app nằm ở `docs/public/images/<phiên bản>/<ngôn ngữ>/`, cùng tên file giữa các ngôn ngữ.
 
 ## Trang chưa dịch thì sao
 

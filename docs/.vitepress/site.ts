@@ -9,21 +9,22 @@ export const site = {
   },
 
   release: {
-    version: "3.1.0",
-    date: "2026-12-07",
-    platform: "Windows · macOS · Linux",
-    // Các file cài của bản 3.1.0 (tên file trên trang Releases).
+    version: "3.4.0",
+    date: "2027-01-01",
+    platform: "Windows · Linux",
+    // Các file cài của bản 3.4.0 (tên file trên trang Releases).
+    // Chưa có bản macOS 3.4.0: nhóm macOS tự trỏ về bản `macFallback`. Dựng xong thì thêm
+    // dòng macOS (-mac-arm64.dmg, -mac-x64.dmg) vào đây và sửa bảng ở download.md.
     // Tên hiện của mỗi `kind` nằm ở download.kinds trong i18n/vi.ts.
     files: [
-      { os: "Windows", kind: "msi", file: "Koinonia-Bible-3.1.0-x64.msi" },
-      { os: "macOS", kind: "dmg", file: "Koinonia-Bible-3.1.0-mac-x64.dmg" },
-      { os: "macOS", kind: "zip", file: "Koinonia-Bible-3.1.0-mac-x64.zip" },
-      { os: "Linux", kind: "appimage", file: "Koinonia-Bible-3.1.0-linux-x86_64.AppImage" },
-      { os: "Linux", kind: "deb", file: "Koinonia-Bible-3.1.0-linux-amd64.deb" }
+      { os: "Windows", kind: "msi", file: "Koinonia-Bible-3.4.0-x64.msi" },
+      { os: "Linux", kind: "appimage", file: "Koinonia-Bible-3.4.0-linux-x86_64.AppImage" },
+      { os: "Linux", kind: "deb", file: "Koinonia-Bible-3.4.0-linux-amd64.deb" }
     ] as { os: string; kind: keyof Messages["download"]["kinds"]; file: string }[]
   },
 
   links: {
+    macFallback: { version: "3.1.0", url: "https://github.com/quocdung2107/koinonia-site/releases/tag/v3.1.0" },
     github: "https://github.com/quocdung2107/koinonia-site/releases/latest",
     download:
       "https://github.com/quocdung2107/koinonia-site/releases/latest",

@@ -1,7 +1,7 @@
 ---
 title: Layers & Format
 description: Working with text, image, video and shape layers on the canvas; text formatting, fill and border, position and the shape library.
-sourceHash: "655b5a2594"
+sourceHash: "a64c85270f"
 ---
 
 # Layers & Format
@@ -18,7 +18,7 @@ The sections always appear in the same order; any that do not apply to the selec
 
 **Layer.** The layer's name, kind and role (if it came from a layout).
 
-**Content.** The text of a text layer. For images and video: choose the file, how it fits (contain, cover, stretch), the focal point and zoom; video adds autoplay, loop, mute and volume.
+**Content.** The text of a text layer. For images and video: choose the file, how it fits (contain, cover, stretch), the focal point and zoom; video adds autoplay, loop, mute and volume. While presenting, Show control has a seek bar for video.
 
 **Text.** Font, theme text style, size, bold, italic, underline, color, horizontal and vertical alignment, line spacing, text effects (shadow, outline, box background) and their strength. **Shrink text to fit the box** keeps long text inside its box. To style only part of the text, select it while editing and use **Format the selected text**.
 
@@ -45,4 +45,4 @@ With several layers selected, the shared sections appear in one panel. A field s
 
 ## Overflowing text
 
-Slides generated from content are measured as they are created: text shrinks to no less than 80%, then continues on a new slide if it is still too long. Slides that still overflow have a badge in the tree. By default Koinonia does not keep measuring while you edit by hand, so that editing stays smooth; click **Check all** to measure the whole project again, or turn on **Check text overflow while designing** in **Settings → Default settings**.
+Slides generated from content are measured as they are created: text shrinks to no less than 80%, then continues on a new slide if it is still too long. Slides that still overflow have a badge in the tree. By default Koinonia does not keep measuring while you edit by hand, so that editing stays smooth; click **Check all** to measure the whole session again, or turn on **Check text overflow while designing** in **Session settings → Default settings**.

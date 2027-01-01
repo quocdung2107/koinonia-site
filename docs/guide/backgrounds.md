@@ -9,7 +9,7 @@ Nền động là cảnh chuyển động liên tục phía sau chữ: bầu tr�
 
 ## Mở hộp Nền động
 
-Trong tab **Slide** của Studio, mục **Nền** có nút **Tuỳ chỉnh nền động…**. Hộp thoại có hai tab:
+Ở tab Soạn, cột phải, tab **Slide**, mục **Nền** có nút **Tuỳ chỉnh nền động…**. Hộp thoại có hai tab:
 
 - **Cảnh**: danh sách cảnh đang dùng (tối đa ba cảnh chồng nhau, vẽ từ trên xuống) và tham số của cảnh đang chọn.
 - **Mẫu**: mẫu dựng sẵn và mẫu bạn đã lưu.
@@ -51,7 +51,7 @@ Chủ đề cũng mang được nền động: slide được áp chủ đề nh
 
 ## Hiệu năng
 
-**Cài đặt → Cài đặt mặc định → Nền động → Chất lượng trên máy này**:
+**Cài đặt Phiên → Cài đặt mặc định → Nền động → Chất lượng trên máy này**:
 
 | Mức | Khi nào dùng |
 |---|---|
@@ -60,7 +60,7 @@ Chủ đề cũng mang được nền động: slide được áp chủ đề nh
 | Tiết kiệm | Máy văn phòng, máy cũ |
 | Tắt | Chỉ hiện khung tĩnh |
 
-**Hiện bảng đo hiệu năng trên Output** giúp kiểm tra máy chiếu thật trước buổi nhóm; nhớ tắt khi chiếu.
+**Hiện bảng đo hiệu năng trên màn hình chiếu** giúp kiểm tra máy chiếu thật trước buổi nhóm; nhớ tắt khi chiếu.
 
 Trên điện thoại, nền động mặc định hiện khung tĩnh để tiết kiệm pin; người xem bật nút **Nền động** nếu muốn.
 

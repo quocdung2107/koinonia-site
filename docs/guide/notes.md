@@ -5,7 +5,7 @@ description: Ghi chú theo câu, nhãn và trang Chủ đề để gom ghi chú,
 
 # Ghi chú & Chủ đề
 
-Ghi chú là sổ tay cá nhân gắn vào từng câu Kinh Thánh. Ghi chú thuộc về bạn, không thuộc Phiên Thờ Phượng nào, nên đóng hay xoá Phiên không ảnh hưởng tới chúng.
+Ghi chú là sổ tay cá nhân gắn vào từng câu Kinh Thánh. Ghi chú thuộc về bạn, không thuộc Phiên nào, nên đóng hay xoá Phiên không ảnh hưởng tới chúng.
 
 ## Thêm ghi chú
 

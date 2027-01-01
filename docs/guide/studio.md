@@ -1,45 +1,31 @@
 ---
-title: Studio
-description: Bố cục màn hình Studio 3.1.0, canvas thu phóng, cột chỉnh sửa bốn tab và các thao tác chính.
+title: Soạn
+description: Tab Soạn của Koinonia 3.4.0, cây slide, canvas thu phóng, cột chỉnh sửa bốn tab và các thao tác chính.
 ---
 
-# Studio
+# Soạn
 
-Studio là nơi soạn và sắp xếp slide. Ứng dụng mở vào đây mỗi lần khởi động.
+Tab **Soạn** là nơi làm và sắp xếp slide. Ứng dụng mở vào đây mỗi lần khởi động.
 
-```
-┌──────────────────────────────────────────────────────────────────────────┐
-│ Cây · Tệp · [Tên Phiên ✕] · ↶ ↷ │ + Thêm nội dung │ Điều khiển · Đồng bộ · │
-│                                 │                 │ Điện thoại · Cài đặt … │
-├───────────────┬─────────────────────────────────┬────────────────────────┤
-│ Lệnh theo     │ Thanh chọn lớp: Căn · Thứ tự ·   │ Slide │ Lớp │ Định dạng │
-│ slide / nhóm  │ Nhóm · Nhân bản · Xoá           │ │ Hoạt cảnh            │
-│               │                                 │                        │
-│ Cây Nhóm      │            CANVAS               │   Bảng chỉnh sửa       │
-│ & Slide       │                                 │   theo tab đang chọn   │
-│               │ Thu phóng · Chọn/Tay · Ngoài khung│                      │
-└───────────────┴─────────────────────────────────┴────────────────────────┘
-```
+![Tab Soạn: cây slide, canvas và cột chỉnh sửa](/images/3.4/vi/03-soan.webp)
 
-## Thanh tiêu đề
+## Thanh công cụ
 
 | Vùng | Nút |
 |---|---|
-| Trái | Ẩn/hiện cây slide · menu **Tệp** (Lưu vào Thư viện Mẫu, Áp dụng Mẫu) · huy hiệu Phiên đang mở · **Hoàn tác** (Ctrl+Z) · **Làm lại** (Ctrl+Shift+Z) |
-| Giữa | **+ Thêm nội dung**: mở ngăn kéo sinh slide từ Kinh Thánh, nhập hàng loạt, PowerPoint, gói Nhóm |
-| Phải | **Điều khiển** · **Đồng bộ** (khi đang chiếu) · **Điều khiển từ xa** (có số thiết bị chờ duyệt) · **Cài đặt** · **Quay lại Reader** · Trung tâm Phiên · bật/tắt hoạt cảnh toàn cục · đổi giao diện |
-
-Nút hoạt cảnh toàn cục tắt hoạt cảnh lớp trên mọi Màn hình xuất, thắng cài đặt riêng của từng màn. Dùng khi máy chiếu bị giật.
+| Trái | Ẩn, hiện cây slide · menu **Tệp** (**Lưu vào mục Slide đã lưu**, **Áp dụng Mẫu**) · **Hoàn tác** (Ctrl+Z) · **Làm lại** (Ctrl+Shift+Z) |
+| Giữa | **+ Thêm nội dung**: Kinh Thánh, Nhập hàng loạt, PowerPoint, Gói nhóm |
+| Phải | **Điều khiển từ xa** (có số thiết bị chờ duyệt) · **Đồng bộ** khi đang chiếu · **?** (phím tắt, năm bước đầu tiên) · **Cài đặt Phiên** |
 
 ## Cột trái: cây slide
 
-Cây hiện các Nhóm và slide bên trong, mục **Chưa vào nhóm nào** ở cuối. Phía trên cây là thanh lệnh đổi theo thứ bạn chọn: chọn slide thì có tách, gộp, nhân bản, thêm vào nhóm, xoá; chọn Nhóm thì có đổi tên, khoá, kịch bản chạy, xuất gói, sinh lại. Chi tiết ở [Nhóm & Khoá Nhóm](/guide/groups).
+Cây hiện các Nhóm và slide bên trong, mục **Chưa vào nhóm nào** ở cuối. Hàng nút phía trên cây tác động lên thứ bạn đang chọn: thêm vào nhóm, dời lên xuống, ẩn hiện, xoá; các lệnh khác nằm trong ⋯. Chi tiết ở [Nhóm & Khoá Nhóm](/guide/groups).
 
-Hai lệnh tạo slide nhanh: **Slide có bố cục** (tiêu đề và nội dung theo bố cục chung) và **Slide trống**.
+Hai lệnh tạo slide nhanh ở cuối cột: **Slide có bố cục** và **Slide trống**.
 
-Chọn theo quy ước chung của ứng dụng: bấm để chọn một, Ctrl để thêm bớt, Shift để chọn một khoảng. Kéo một mục đang trong vùng chọn là kéo cả khối.
+Bấm để chọn một mục, Ctrl để thêm bớt, Shift để chọn một khoảng. Kéo một mục đang trong vùng chọn là kéo cả khối. Cắt, chép, dán slide hoặc cả Nhóm bằng Ctrl+X, Ctrl+C, Ctrl+V; cắt rồi dán là dời tới chỗ mới.
 
-**Xem Danh sách phẳng (thứ tự thật)** hiện đúng thứ tự Tiếp/Trước sẽ đi qua. **Kiểm tra toàn bộ** đo lại mọi slide và đánh dấu slide còn tràn chữ.
+**Xem Danh sách phẳng (thứ tự thật)** hiện đúng thứ tự Tiếp, Trước sẽ đi qua. **Kiểm tra toàn bộ** đo lại mọi slide và đánh dấu slide còn tràn chữ.
 
 ## Canvas
 
@@ -64,7 +50,7 @@ Thanh phía trên canvas tác động lên các lớp đang chọn: **Căn** (c�
 | **Slide** | Tên, ghi chú, khung; bố cục và chủ đề của slide; nền (màu, ảnh, video, nền động); chuyển cảnh; tự động |
 | **Lớp** | Danh sách lớp: thêm chữ, ảnh, video, hình; ẩn/hiện; khoá; đổi tên (nhấp đúp); chọn như ở canvas |
 | **Định dạng** | Nội dung, chữ, tô và viền, vị trí và kích thước của lớp đang chọn |
-| **Hoạt cảnh** | Hoạt cảnh Vào/Ra, hiệu ứng của lớp, thứ tự chạy các bước |
+| **Hoạt cảnh** | Hoạt cảnh Vào/Ra, hiệu ứng của lớp, thứ tự chạy các bước (chế độ Đầy đủ) |
 
 Tab Định dạng chỉ dùng được khi có lớp được chọn. Chọn nhiều lớp thì sửa chung trong một bảng; ô hiện **Nhiều giá trị** nghĩa là các lớp đang khác nhau, sửa ô đó là áp cho tất cả.
 
@@ -72,4 +58,14 @@ Xem chi tiết: [Lớp & Định dạng](/guide/slides), [Hoạt cảnh & Chuy�
 
 ## Bản nháp và Đồng bộ
 
-Khi chưa trình chiếu, mọi chỉnh sửa trong Studio đi thẳng vào Phiên. Khi đang chiếu, màn hình đọc **bản đang chiếu**, còn Studio là bản nháp: bạn sửa thoải mái mà hội chúng không thấy gì thay đổi. Nút **Đồng bộ** hiện chấm báo khi có thay đổi chưa đưa lên; bấm để đưa bản nháp lên mọi màn hình. Cửa sổ Điều khiển có cùng nút đó.
+Khi đang chiếu, màn hình đọc **bản đang chiếu**, còn tab Soạn là bản nháp: bạn sửa thoải mái mà hội chúng không thấy gì thay đổi. Nút **Đồng bộ** hiện chấm báo khi có thay đổi chưa đưa lên; bấm để đưa bản nháp lên mọi màn hình. Cửa sổ Điều khiển có cùng nút đó.
+
+Ở tab Soạn không phím nào đẩy slide lên màn chiếu, trừ **Ctrl+Enter** (chiếu slide đang chọn).
+
+## Chép lớp và định dạng
+
+- **Ctrl+C, Ctrl+V** với lớp: dán được sang slide khác. Đang chọn nhiều slide thì dán vào tất cả.
+- **Sao chép định dạng** chép kiểu của lớp, hoặc của cả slide khi chưa chọn lớp; **Dán định dạng** áp vào thứ đang chọn.
+- Phím mũi tên dịch lớp 1 px, giữ Shift để dịch 10 px.
+
+Danh sách đầy đủ nằm ở nút **?** trên thanh công cụ.

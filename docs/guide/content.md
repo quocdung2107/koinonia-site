@@ -5,13 +5,13 @@ description: Sinh slide từ câu Kinh Thánh, bài hát, văn bản dài, Power
 
 # Thêm nội dung
 
-Mọi nguồn nội dung vào Studio qua một chỗ: nút **+ Thêm nội dung** trên thanh tiêu đề. Ngăn kéo có bốn tab: **Kinh Thánh**, **Nhập hàng loạt**, **PowerPoint**, **Gói nhóm**. Cần một Phiên đang mở.
+Mọi nội dung vào Phiên qua một chỗ: nút **+ Thêm nội dung** ở tab Soạn. Ngăn kéo có bốn tab: **Kinh Thánh**, **Nhập hàng loạt**, **PowerPoint**, **Gói nhóm**.
 
-Slide sinh ra dùng thiết kế (bố cục và chủ đề) Phiên đang chọn cho loại nội dung đó. Xem [Bố cục & Chủ đề](/guide/design).
+Slide sinh ra dùng thiết kế (bố cục và chủ đề) Phiên đang chọn cho loại nội dung đó. Xem [Thiết kế](/guide/design).
 
 ## Kinh Thánh
 
-Tab này hiện các câu đang chọn ở Reader dưới dạng cây Bản dịch → Sách → Chương, sắp lại thứ tự được bằng nút lên, xuống. Sinh ở mức nào cũng được: **Sinh tất cả**, hoặc biểu tượng sinh ở từng bản dịch, sách, chương (mỗi câu một slide). Câu đã sinh được đánh dấu số slide.
+Tab này hiện các câu đang chọn ở tab Kinh Thánh dưới dạng cây Bản dịch → Sách → Chương, sắp lại thứ tự được bằng nút lên, xuống. Sinh ở mức nào cũng được: **Sinh tất cả**, hoặc biểu tượng sinh ở từng bản dịch, sách, chương . Mặc định mỗi câu một slide; muốn dồn nhiều câu vào một slide, đổi **Cách hiện Kinh Thánh** của [chủ đề](/guide/design#chu-de). Câu đã sinh được đánh dấu số slide.
 
 Sinh xong từ Sổ tay bài học thì không cần qua tab này; xem [Sổ tay bài học](/guide/notebook).
 
@@ -19,7 +19,7 @@ Sinh xong từ Sổ tay bài học thì không cần qua tab này; xem [Sổ tay
 
 Dán một khối văn bản dài, chọn **Kiểu nội dung**: Bài hát, Bài giảng, Kinh Thánh hoặc Văn bản.
 
-**Bài hát.** Dán lời, mỗi đoạn cách nhau một dòng trống. Ghi nhãn ở đầu đoạn nếu có: `[Điệp khúc]`, `Phiên khúc 2:`, `ĐK:`. Koinonia nhận ra phiên khúc, điệp khúc, tiền điệp khúc, cầu nối, dạo đầu, kết.
+**Bài hát.** Dán lời, mỗi đoạn cách nhau một dòng trống. Ghi nhãn ở đầu đoạn nếu có: `[Điệp khúc]`, `Phiên khúc 2:`, `ĐK:`. Koinonia nhận ra phiên khúc, điệp khúc, tiền điệp khúc, cầu nối, dạo đầu, kết. Bài đã có trong [Bộ sưu tập](/guide/songs) thì tìm theo tên hoặc theo lời; bài mới thì **Lưu vào Bộ sưu tập** để lần sau khỏi gõ lại.
 
 | Tuỳ chọn | Tác dụng |
 |---|---|
@@ -62,4 +62,4 @@ Mỗi slide và cả file có báo cáo ba mức: **Khớp**, **Gần đúng** (
 
 ## Gói nhóm
 
-Tab **Gói nhóm** nhập file `.kgroup` (Nhóm kèm slide, ảnh, kịch bản, nhạc, Màn hình xuất) vào Phiên đang mở. Xem [Nhóm & Khoá Nhóm](/guide/groups#goi-nhom-kgroup).
+Tab **Gói nhóm** nhập file `.kgroup` (Nhóm kèm slide, ảnh, kịch bản, nhạc, màn hình chiếu) vào Phiên đang mở. Phần này có ở chế độ **Đầy đủ**. Xem [Nhóm & Khoá Nhóm](/guide/groups#goi-nhom-kgroup).

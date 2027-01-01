@@ -1,39 +1,56 @@
 ---
-title: Projects
-description: Create, open, export, import and delete projects; Templates for services that share a structure.
-sourceHash: "944e2eabf0"
+title: Sessions
+description: Create, open, export, import and delete sessions; Templates for services with the same structure; restoring from backups.
+sourceHash: "468d1f1a94"
 ---
 
-# Projects
+# Sessions
 
-A project is one `.kproj` file that holds a complete service: slides, Groups and Group Locks, run scripts, Outputs, Screen Flow, Overlays, phone roles and the Controller window's sections. Make a new project each week; the old ones stay available to reopen. A few labels in the app call a project a **Session**.
+A session holds one whole service: slides, Groups and their locks, run scripts, outputs, Screen Flow, overlays, phone roles and sections. Make a new one each week; older sessions stay there to open again.
 
-When no project is open, Studio works in the **Local Playlist**, a scratch area that has no Overlays, cannot be exported and cannot generate slides from content. Always work inside a project.
+The app always has a session open and saves as you go. Its name is in the title bar.
 
-## Project Hub
+## The Session library {#thu-vien-phien}
 
-Open it with the Project Hub icon in the Studio title bar, or **Menu → Sessions (Project Hub)**. The page has four tabs: **Projects**, **Model Library**, **Collections** and **Project Templates**.
+The **Session library** tab in the title bar has six sections:
+
+| Section | Contents |
+|---|---|
+| **Sessions** | The services on this computer |
+| **Collection** | Songs with chords, see [Songs](/guide/songs) |
+| **Shared songs** | Songs churches have made public (Full mode) |
+| **Saved slides** | Groups of slides kept for other sessions, see [Saved slides](/guide/model-library) |
+| **Music Library** | Groups of slides with a script that runs to music |
+| **Session Templates** | Ready-made starting points for new sessions |
 
 ## Creating and opening
 
-Type a name in the new project box (the date of the service works well), choose a Template if you have one and click **Create project**. On the project's row, click **Open in Studio**. Studio shows a badge with the project name in the title bar; the ✕ on the badge closes the project.
+Type a name in *New session name…* (the date works well), choose a Template if you like and click **Create session**. For an existing session, click **Open to edit**.
 
-**Quick view** tells you how many slides, Groups, Outputs and Overlays a project has without opening it, so the project you are working on stays open.
+To switch quickly, click the session name in the title bar and pick one of your five latest sessions. If you are presenting, the app asks first.
+
+**Quick view** shows what is in a session without opening it.
+
+## Session Templates {#khuon-phien-tho-phuong}
+
+A Template keeps the setup of a service: theme, layouts, outputs and overlays. Three come with the app: **Christmas service**, **Easter service** and **Sunday worship**.
+
+To make your church's own, set up a session you are happy with and click **Save as Template** on its row. By default a Template does not carry slides; choose to save it with content if you reuse the same slides every week.
+
+Deleting or changing a Template does not affect sessions already made from it.
 
 ## Exporting and importing `.kon`
 
-**Export** packs the project into a `.kon` file with its images and video embedded, so it opens complete on another computer. The designs the project uses travel with it.
+**Export** packs a session into a `.kon` file with its images, video and design set.
 
-Import with **Import project (.kon)**, or double-click a `.kon` file on Windows: the app opens (or comes to the front if it is already running) and adds the project to the list. Koinonia recognises duplicate files by their content, not their name, so importing the same file twice does not create a second copy.
+Import with **Import session (.kon)**, or double-click a `.kon` file on Windows. Koinonia recognises duplicates by their content, so importing the same file twice does not create a second copy.
 
-To move only a few Groups instead of the whole project, use a `.kgroup` package. See [Groups & Group Locks](/guide/groups#goi-nhom-kgroup).
+If two computers are paired, you can send a session straight to the other one without a USB drive. See [Songs](/guide/songs#dung-chung-giua-cac-may). To move only a few Groups, use a `.kgroup` package. See [Groups & Group Locks](/guide/groups#goi-nhom-kgroup).
+
+## Backups {#ban-sao-luu}
+
+Koinonia backs up a session while it is open and changing. Click **Backups** on the session's row, choose a time and click **Restore**. Restoring creates a new session; the current one stays as it is.
 
 ## Deleting
 
-Deleting a project permanently deletes everything in it. The dialog tells you how many Groups and slides it has, offers **Save to Model Library before deleting**, and lets you delete only after you type the project's exact name. If the project is open, it is closed first.
-
-## Project Templates
-
-A Template stores the structure of a service (Groups, Outputs, Overlays) so that new projects start with the framework in place. When you have a project set up the way you like, click **Save as Template** on its row. When you create a new project, choose the Template in the box next to the name.
-
-A Template is the framework for a whole service; a Model in the Model Library is one block of content (a song, a set of announcements). Deleting a Template does not affect projects already created from it.
+Deleting a session permanently removes everything in it. The dialog shows how many Groups and slides it has, offers **Save to Saved slides before deleting**, and lets you delete only after you type the exact name.

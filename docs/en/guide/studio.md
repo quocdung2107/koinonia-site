@@ -1,46 +1,32 @@
 ---
 title: Studio
-description: The Studio screen in 3.1.0, the zoomable canvas, the four editing tabs and the main actions.
-sourceHash: "948f01c19f"
+description: Studio in Koinonia 3.4.0, the slide tree, the zoomable canvas, the four editing tabs and the main actions.
+sourceHash: "4c9eaefe96"
 ---
 
 # Studio
 
-Studio is where you build and arrange slides. The app opens here every time it starts.
+**Studio** is where you build and arrange slides. The app opens here every time it starts.
 
-```
-┌──────────────────────────────────────────────────────────────────────────┐
-│ Tree · File · [Project ✕] · ↶ ↷ │  + Add content  │ Controller · Sync ·   │
-│                                 │                 │ Phone · Settings …     │
-├───────────────┬─────────────────┴───────────────┬────────────────────────┤
-│ Slide / group │ Layer bar: Align · Order ·      │ Slide │ Layers │ Format │
-│ commands      │ Group · Duplicate · Delete      │ │ Animate              │
-│               │                                 │                        │
-│ Tree of       │            CANVAS               │   Editing panel        │
-│ Groups &      │                                 │   for the active tab   │
-│ Slides        │ Zoom · Select/Hand · Off-canvas │                        │
-└───────────────┴─────────────────────────────────┴────────────────────────┘
-```
+![Studio: the slide tree, the canvas and the editing column](/images/3.4/en/03-soan.webp)
 
-## Title bar
+## Toolbar
 
 | Area | Buttons |
 |---|---|
-| Left | Show/hide the slide tree · **File** menu (Save to Model Library, Apply Model) · badge of the open project · **Undo** (Ctrl+Z) · **Redo** (Ctrl+Shift+Z) |
-| Center | **+ Add content**: opens the drawer that generates slides from the Bible, bulk import, PowerPoint and Group packages |
-| Right | **Controller** · **Sync** (while presenting) · **Remote Control** (with the number of devices waiting for approval) · **Settings** · **Back to Reader** · Project Hub · animations on/off for the whole app · interface theme |
-
-The app-wide animation button turns off layer animations on every Output and overrides each Output's own setting. Use it when the projector stutters.
+| Left | Show/hide the slide tree · **File** menu (**Save to Saved slides**, **Apply Model**) · **Undo** (Ctrl+Z) · **Redo** (Ctrl+Shift+Z) |
+| Center | **+ Add content**: Bible, Bulk import, PowerPoint, Group package |
+| Right | **Remote Control** (with the number of devices waiting for approval) · **Sync** while presenting · **?** (shortcuts, first five steps) · **Session settings** |
 
 ## Left column: the slide tree
 
-The tree shows the Groups and the slides in them, with **Not in any group** at the end. Above the tree is a command bar that changes with your selection: with slides selected you can split, merge, duplicate, add to a group and delete; with a Group selected you can rename, lock, add a run script, export a package and regenerate. See [Groups & Group Locks](/guide/groups) for details.
+The tree shows the Groups and the slides in them, with **Not in any group** at the end. The buttons above it act on what you have selected: add to a group, move up or down, hide, delete; the rest are under ⋯. See [Groups & Group Locks](/guide/groups) for details.
 
-Two quick ways to make a slide: **Layout slide** (title and body using a shared layout) and **Blank slide**.
+Two quick ways to make a slide are at the bottom of the column: **Layout slide** and **Blank slide**.
 
-Selection works the same way across the app: click to select one, Ctrl to add or remove, Shift to select a range. Dragging an item inside the selection drags the whole block.
+Click to select one item, Ctrl to add or remove, Shift to select a range. Dragging an item inside the selection drags the whole block. Cut, copy and paste slides or whole Groups with Ctrl+X, Ctrl+C and Ctrl+V; cutting and pasting moves them.
 
-**Show Deck Tree (true order)** shows the exact order that Next and Previous will follow. **Check all** measures every slide again and marks those whose text still overflows.
+**Show Flat list (true order)** shows the exact order that Next and Previous will follow. **Check all** measures every slide again and marks those whose text still overflows.
 
 ## Canvas
 
@@ -65,7 +51,7 @@ The bar above the canvas acts on the selected layers: **Align** (align and distr
 | **Slide** | Name, notes, frame; the slide's layout and theme; background (color, image, video, animated background); transition; automation |
 | **Layers** | List of layers: add text, images, video, shapes; show/hide; lock; rename (double-click); select as on the canvas |
 | **Format** | Content, text, fill and border, position and size of the selected layer |
-| **Animate** | Enter/Exit animations, layer effects, the run order of steps |
+| **Animate** | Enter/Exit animations, layer effects, the run order of steps (Full mode) |
 
 The Format tab is available only when a layer is selected. Select several layers to edit them in one panel; a field showing **Mixed** means the layers differ, and editing it applies the value to all of them.
 
@@ -73,4 +59,14 @@ More detail: [Layers & Format](/guide/slides), [Animations & Transitions](/guide
 
 ## Draft and Sync
 
-When you are not presenting, every edit in Studio goes straight into the project. While you are presenting, the screens read the **live copy** and Studio is a draft: you can edit freely and the congregation sees nothing change. The **Sync** button shows a dot when there are changes that have not been sent; click it to send the draft to every screen. The Controller window has the same button.
+While you are presenting, the screens read the **live copy** and Studio is a draft: you can edit freely and the congregation sees nothing change. The **Sync** button shows a dot when there are changes that have not been sent; click it to send the draft to every screen. Show control has the same button.
+
+No key in Studio sends a slide to the screens except **Ctrl+Enter**, which shows the selected slide.
+
+## Copying layers and formatting
+
+- **Ctrl+C, Ctrl+V** on a layer: you can paste it into another slide. With several slides selected, it is pasted into all of them.
+- **Copy format** copies the style of a layer, or of the whole slide when no layer is selected; **Paste format** applies it to what you have selected.
+- The arrow keys nudge a layer by 1 px; hold Shift for 10 px.
+
+The full list is under the **?** button in the toolbar.
