@@ -255,6 +255,11 @@ export const en: Messages = {
     emptyLink: 'See how to share the first one',
     noMatch: 'No matching songs. Try fewer words; accents are optional.',
     search: 'Search by title, author or lyrics',
+    find: 'Search',
+    tooShort: 'Type at least two letters, then press Search.',
+    mostViewed: 'Most viewed in the last 30 days',
+    resultsFor: (words) => `Results for “${words}”`,
+    pick: 'Choose a song to see its lyrics.',
     more: 'Show more',
 
     sharedBy: (church) => `Shared by ${church}`,

@@ -1,6 +1,7 @@
-// Bài hát các hội thánh chia sẻ từ Koinonia. Đọc bảng public_songs qua REST của Supabase bằng khoá
-// công khai; quyền đọc do RLS quyết định (koinonia-bible-app, supabase/migrations/). Danh sách không
-// kèm lời, mở bài nào mới tải bài đó. Dữ liệu do người lạ viết: kiểm từng trường, không dùng v-html.
+// Bài hát các hội thánh chia sẻ từ Koinonia, đọc từ kho Supabase qua ba hàm: song_top, song_search,
+// song_open (koinonia-bible-app, supabase/migrations/). Kho cộng lượt xem và lượt tìm ngay trong lần
+// trả lời, trang không phải gửi thêm yêu cầu nào. Quyền đọc vẫn do RLS quyết định.
+// Dữ liệu do người lạ viết: kiểm từng trường, không dùng v-html.
 import { site } from '../../../site'
 
 export interface Row {
@@ -25,48 +26,61 @@ export interface Song {
   data: Record<string, unknown>
 }
 
-const COLUMNS = 'id,title,author,source,first_line,languages,church:churches(name,place)'
+/** Các câu đã hỏi, nhớ tới khi đóng trang hoặc F5. Không ghi xuống máy để bài bị gỡ không nằm lại. */
+const KEEP = 10 * 60_000
+const kept = new Map<string, { at: number; answer: Promise<unknown> }>()
 
-async function read<T>(params: [string, string][]): Promise<T> {
+/**
+ * Gọi một hàm trong kho. Mở trang dùng GET với khoá nằm trong địa chỉ, để trình duyệt không phải gửi thêm
+ * một yêu cầu OPTIONS. Mở bài và tìm có ghi lượt nên phải là POST.
+ */
+function call<T>(method: 'GET' | 'POST', name: string, args: Record<string, string | number>): Promise<T> {
+  const key = `${name} ${JSON.stringify(args)}`
+  const old = kept.get(key)
+  if (old && Date.now() - old.at < KEEP) return old.answer as Promise<T>
+
   const { supabaseUrl, supabaseKey } = site.community
-  const res = await fetch(`${supabaseUrl}/rest/v1/public_songs?${new URLSearchParams(params)}`, { headers: { apikey: supabaseKey } })
-  if (!res.ok) throw new Error(`HTTP ${res.status}`)
-  return (await res.json()) as T
+  const url = `${supabaseUrl}/rest/v1/rpc/${name}`
+  const sent =
+    method === 'GET'
+      ? fetch(`${url}?${new URLSearchParams({ ...args, apikey: supabaseKey } as Record<string, string>)}`)
+      : fetch(url, { method, headers: { apikey: supabaseKey, 'content-type': 'application/json' }, body: JSON.stringify(args) })
+  const answer = sent.then((res) => {
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    return res.json() as Promise<T>
+  })
+  kept.set(key, { at: Date.now(), answer })
+  answer.catch(() => kept.delete(key))
+  return answer
 }
 
 /** Bản đang cho tải đã có Bộ sưu tập và chia sẻ bài chưa. */
 const order = (v: string) => v.split('.').reduce((n, x) => n * 1000 + Number(x), 0)
 export const inRelease = order(site.release.version) >= order(site.community.since)
 
-/** Cùng cách bỏ dấu với cột search_text của kho. */
-const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase()
+/** Số bài mỗi lần tải. Kho trả dư một bài để biết phía sau còn nữa không. */
+export const PAGE = 10
+const page = (rows: Row[]) => ({ rows: rows.slice(0, PAGE), more: rows.length > PAGE })
 
-/** Một trang danh sách, xếp theo tên. `more`: còn bài phía sau. */
-export async function searchSongs(query: string, offset: number, size: number) {
-  const params: [string, string][] = [
-    ['select', COLUMNS],
-    ['order', 'title,id'],
-    ['offset', String(offset)],
-    ['limit', String(size + 1)]
-  ]
-  for (const word of fold(query).slice(0, 100).split(/\s+/)) {
-    const clean = word.replace(/[\\%_*]/g, '')
-    if (clean) params.push(['search_text', `ilike.*${clean}*`])
-  }
-  const rows = await read<Row[]>(params)
-  return { rows: rows.slice(0, size), more: rows.length > size }
+/** Bài được xem nhiều trong 30 ngày. `newest`: ba bài mới nhất. `ranked`: kho đã có lượt xem để xếp. */
+export async function topSongs(skip: number) {
+  const found = await call<{ rows: Row[]; newest: Row[] | null; ranked: boolean }>('GET', 'song_top', { skip })
+  return { ...page(found.rows), newest: found.newest ?? [], ranked: found.ranked }
 }
 
-export const latestSongs = (count: number) =>
-  read<Row[]>([['select', COLUMNS], ['order', 'created_at.desc,id'], ['limit', String(count)]])
+/** Chữ người dùng gõ, gọn khoảng trắng. */
+export const tidy = (s: string) => s.normalize('NFC').trim().replace(/\s+/g, ' ')
+
+/** Tìm trong tên bài, tác giả và lời. Kho tự bỏ dấu và ghi lại câu tìm. */
+export const searchSongs = async (words: string, skip: number) => page(await call<Row[]>('POST', 'song_search', { q: words.toLowerCase(), skip }))
 
 const strings = (v: unknown) => (Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : [])
 const isObject = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v)
 
 export async function getSong(id: string): Promise<Song> {
-  const [found] = await read<{ data: Record<string, unknown> }[]>([['select', 'data'], ['id', `eq.${id}`]])
-  if (!isObject(found?.data)) throw new Error('gone')
-  const { hash: _hash, ...data } = found.data
+  const found = await call<unknown>('POST', 'song_open', { song: id })
+  if (!isObject(found)) throw new Error('gone')
+  const { hash: _hash, ...data } = found
   const sections = (Array.isArray(data.sections) ? data.sections : []).filter(isObject).map((s): Section => ({
     type: typeof s.type === 'string' ? s.type : 'verse',
     number: typeof s.number === 'number' ? s.number : undefined,

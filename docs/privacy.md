@@ -5,7 +5,7 @@ description: Koinonia Bible xử lý dữ liệu của bạn như thế nào.
 
 # Chính sách quyền riêng tư
 
-*Áp dụng cho Koinonia Bible trên Windows (gồm bản Microsoft Store), macOS và Linux. Cập nhật ngày 01/01/2027.*
+*Áp dụng cho Koinonia Bible trên Windows (gồm bản Microsoft Store), macOS và Linux. Cập nhật ngày 02/01/2027.*
 
 ## Tóm tắt
 
@@ -61,6 +61,8 @@ Nếu bạn đăng nhập bằng Google, máy chủ của Koinonia trên Supabas
 Quy định về nội dung được đăng nằm ở [Điều khoản sử dụng](/terms#quy-dinh-noi-dung).
 
 Khi bạn bấm **Công khai** ở một bài, lời, hợp âm, tác giả, nguồn và tên, tỉnh thành của hội thánh được đưa lên Internet để ai cũng xem được. Ghi chú, thẻ và cách trình chiếu không được gửi. Bạn gỡ bài xuống được bất cứ lúc nào, nhưng bản người khác đã lấy về vẫn còn ở máy họ. Muốn xoá tài khoản và mọi bài đã chia sẻ, liên hệ qua trang [Hỗ trợ](/support).
+
+Trang Cộng đồng đếm mỗi bài được mở bao nhiêu lần trong ngày và ghi lại câu bạn tìm, để xếp bài được xem nhiều và biết các hội thánh đang tìm bài nào mà chưa có. Số liệu này không kèm địa chỉ Internet, tài khoản hay mã nhận dạng nào. Máy chủ Supabase vẫn thấy địa chỉ Internet của máy bạn và giữ nhật ký kết nối trong khoảng một ngày, như khi bạn mở trang web bất kỳ. Đừng gõ thông tin riêng vào ô tìm.
 
 Khi bạn báo một bài, lý do và cách liên lạc bạn điền được gửi cho người vận hành.
 

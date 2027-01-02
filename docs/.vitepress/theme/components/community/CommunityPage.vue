@@ -5,7 +5,7 @@ import { useI18n } from '../../../i18n/useI18n'
 import { lines } from '../../../data/home'
 import HomeSlide from '../home/HomeSlide.vue'
 import SongSheet from './SongSheet.vue'
-import { firstWords, inRelease, languageName, latestSongs, searchSongs, type Row } from './songs'
+import { firstWords, inRelease, languageName, searchSongs, tidy, topSongs, type Row } from './songs'
 
 /**
  * Trang Cộng đồng: bài mới lên ba màn chiếu, danh sách bài hát, lời mời đóng góp.
@@ -14,64 +14,79 @@ import { firstWords, inRelease, languageName, latestSongs, searchSongs, type Row
 const { t, link, lang } = useI18n()
 const c = computed(() => t.value.community)
 
-/* ---------- Ba màn chiếu ở đầu trang: bài mới nhất, chỗ trống thì mời ---------- */
+/* ---------- Danh sách: bài xem nhiều, hoặc kết quả của câu vừa bấm Tìm ---------- */
 
 const latest = ref<Row[]>([])
 const waiting = ref(true)
 const scenes = ['night', 'dusk', 'day'] as const
 
-/* ---------- Danh sách ---------- */
-
-const FIRST = 12
-const NEXT = 30
 const query = ref('')
-const rows = ref<Row[]>([])
+/** Câu đang hiện kết quả. Trống là đang hiện bài xem nhiều. */
+const searched = ref('')
+const ranked = ref(false)
+const found = ref<Row[]>([])
 const more = ref(false)
 const busy = ref(false)
+const tooShort = ref(false)
 const status = ref<'loading' | 'ready' | 'error' | 'empty'>('loading')
 let request = 0
 
-async function load(offset: number) {
+async function load(skip: number, term = searched.value) {
   const id = ++request
   busy.value = true
   try {
-    const found = await searchSongs(query.value, offset, offset ? NEXT : FIRST)
+    const top = term ? undefined : await topSongs(skip)
+    const page = top ?? (await searchSongs(term, skip))
     if (id !== request) return
-    rows.value = offset ? rows.value.concat(found.rows) : found.rows
-    more.value = found.more
-    status.value = rows.value.length ? 'ready' : 'empty'
-    // Màn hình rộng luôn có một bài mở sẵn ở cột bên phải.
-    if (wide.value && !offset && !rows.value.some((r) => r.id === open.value?.id)) open.value = rows.value[0]
+    if (top && !skip) [latest.value, ranked.value] = [top.newest, top.ranked]
+    if (!skip) picked.value = undefined
+    searched.value = term
+    found.value = skip ? found.value.concat(page.rows) : page.rows
+    more.value = page.more
+    status.value = found.value.length ? 'ready' : 'empty'
   } catch {
-    if (id === request) status.value = 'error'
+    if (id !== request) return
+    failed = [skip, term]
+    status.value = 'error'
   } finally {
-    if (id === request) busy.value = false
+    if (id === request) busy.value = waiting.value = false
   }
 }
-watch(query, (_value, _old, onCleanup) => {
-  const timer = setTimeout(() => load(0), 350)
-  onCleanup(() => clearTimeout(timer))
+let failed: [number, string] = [0, '']
+const retry = () => load(...failed)
+
+/** Chỉ hỏi kho khi bấm Tìm hoặc Enter. Gõ thì không gửi gì. */
+function search() {
+  const term = tidy(query.value)
+  tooShort.value = term.length === 1
+  if (!tooShort.value) load(0, term)
+}
+// Xoá ô tìm thì quay về bài xem nhiều, lấy từ bộ nhớ của trang.
+watch(query, (value) => {
+  tooShort.value = false
+  if (!value.trim() && (searched.value || status.value === 'error')) load(0, '')
 })
 
 /* ---------- Bài đang mở: cột bên phải, hoặc ngay dưới tên bài trên điện thoại ---------- */
 
 const open = ref<Row>()
+/** Bài bấm từ màn chiếu. Không có trong danh sách đang hiện thì đứng tạm ở đầu. */
+const picked = ref<Row>()
+const rows = computed(() => {
+  const row = picked.value
+  return row && !found.value.some((r) => r.id === row.id) ? [row, ...found.value] : found.value
+})
 const wide = ref(false)
 let media: MediaQueryList | undefined
-function onMedia() {
-  wide.value = media!.matches
-  if (wide.value && !open.value) open.value = rows.value[0]
-}
+const onMedia = () => (wide.value = media!.matches)
 const toggle = (row: Row) => (open.value = !wide.value && open.value?.id === row.id ? undefined : row)
 
-/** Bấm một màn chiếu: tìm đúng bài đó trong danh sách và mở ra. */
 async function show(row: Row) {
-  open.value = row
-  query.value = row.title
+  open.value = picked.value = row
   await nextTick()
-  document.getElementById('bai-hat')?.scrollIntoView({
-    behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
-  })
+  const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+  const place = wide.value ? document.getElementById('bai-hat') : document.getElementById(`bai-${row.id}`)
+  place?.scrollIntoView({ behavior })
 }
 
 onMounted(() => {
@@ -79,9 +94,6 @@ onMounted(() => {
   media.addEventListener('change', onMedia)
   onMedia()
   load(0)
-  latestSongs(3)
-    .then((found) => (latest.value = found), () => {})
-    .finally(() => (waiting.value = false))
 })
 onBeforeUnmount(() => media?.removeEventListener('change', onMedia))
 
@@ -134,21 +146,26 @@ const about = (row: Row) =>
           <h2>{{ c.songsTitle }}</h2>
           <a class="go" :href="link('/community-guide')">{{ c.guideLink }}</a>
         </div>
-        <input v-model="query" type="search" class="songs__search" :placeholder="c.search" :aria-label="c.search" maxlength="100" autocomplete="off" spellcheck="false" />
+        <form class="songs__form" role="search" @submit.prevent="search">
+          <input v-model="query" type="search" class="songs__search" :placeholder="c.search" :aria-label="c.search" maxlength="100" enterkeyhint="search" autocomplete="off" spellcheck="false" />
+          <button type="submit" class="btn btn--main" :disabled="busy">{{ c.find }}</button>
+        </form>
+        <p v-if="tooShort" class="songs__state" role="alert">{{ c.tooShort }}</p>
 
         <p v-if="status === 'loading'" class="songs__state" role="status">{{ c.loading }}</p>
         <p v-else-if="status === 'error'" class="songs__state" role="alert">
-          {{ c.error }} <button type="button" class="link" @click="load(0)">{{ c.retry }}</button>
+          {{ c.error }} <button type="button" class="link" @click="retry">{{ c.retry }}</button>
         </p>
         <p v-else-if="status === 'empty'" class="songs__state" role="status">
-          {{ query.trim() ? c.noMatch : c.empty }}
-          <a v-if="!query.trim()" :href="link('/community-guide#chia-se')">{{ c.emptyLink }}</a>
+          {{ searched ? c.noMatch : c.empty }}
+          <a v-if="!searched" :href="link('/community-guide#chia-se')">{{ c.emptyLink }}</a>
         </p>
 
         <div v-else class="songs" :aria-busy="busy">
           <div>
+            <p v-if="searched || ranked" class="songs__what" role="status">{{ searched ? c.resultsFor(searched) : c.mostViewed }}</p>
             <ul class="songs__list">
-              <li v-for="row in rows" :key="row.id">
+              <li v-for="row in rows" :id="`bai-${row.id}`" :key="row.id">
                 <button type="button" class="song" :aria-expanded="wide ? undefined : open?.id === row.id" :aria-pressed="wide ? open?.id === row.id : undefined" @click="toggle(row)">
                   <strong dir="auto">{{ row.title }}</strong>
                   <span dir="auto">{{ firstWords(row.first_line) }}</span>
@@ -157,9 +174,12 @@ const about = (row: Row) =>
                 <SongSheet v-if="!wide && open?.id === row.id" :row="row" />
               </li>
             </ul>
-            <button v-if="more" type="button" class="btn btn--line" :disabled="busy" @click="load(rows.length)">{{ c.more }}</button>
+            <button v-if="more" type="button" class="btn btn--line" :disabled="busy" @click="load(found.length)">{{ c.more }}</button>
           </div>
-          <div v-if="wide && open" class="songs__side"><SongSheet :row="open" /></div>
+          <div v-if="wide" class="songs__side">
+            <SongSheet v-if="open" :row="open" />
+            <p v-else class="sheet songs__pick">{{ c.pick }}</p>
+          </div>
         </div>
       </div>
     </section>

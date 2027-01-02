@@ -1,12 +1,12 @@
 ---
 title: Privacy policy
 description: How Koinonia Bible handles your data.
-sourceHash: "c7897c9d92"
+sourceHash: "2b2090d1f6"
 ---
 
 # Privacy policy
 
-*Applies to Koinonia Bible on Windows (including the Microsoft Store version), macOS and Linux. Updated January 1, 2027.*
+*Applies to Koinonia Bible on Windows (including the Microsoft Store version), macOS and Linux. Updated January 2, 2027.*
 
 ## Summary
 
@@ -62,6 +62,8 @@ If you sign in with Google, the Koinonia server on Supabase receives the email a
 The rules for what may be published are in the [Terms of use](/terms#quy-dinh-noi-dung).
 
 When you click **Make public** on a song, its lyrics, chords, author and source, together with your church's name and city or province, are put on the Internet where anyone can see them. Notes, tags and slide settings are not sent. You can remove a song at any time, but copies other people have taken stay on their computers. To delete your account and everything you shared, contact us through the [Support](/support) page.
+
+The Community page counts how many times each song is opened per day and records the words you search for. This is used to list the most viewed songs and to learn which songs churches look for and cannot find. These figures carry no Internet address, account or identifier. The Supabase server still sees your computer's Internet address and keeps connection logs for about a day, as with any website you open. Please do not type private information into the search box.
 
 When you report a song, the reason and any contact details you enter are sent to the site operator.
 

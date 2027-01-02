@@ -273,6 +273,11 @@ export const vi = {
     emptyLink: 'Xem cách chia sẻ bài đầu tiên',
     noMatch: 'Không có bài nào khớp. Thử gõ ít chữ hơn, không dấu cũng được.',
     search: 'Tìm theo tên bài, tác giả hoặc lời',
+    find: 'Tìm',
+    tooShort: 'Gõ ít nhất hai chữ cái rồi bấm Tìm.',
+    mostViewed: 'Được xem nhiều trong 30 ngày qua',
+    resultsFor: (words: string) => `Kết quả cho “${words}”`,
+    pick: 'Bấm một bài để xem lời.',
     more: 'Xem thêm',
 
     sharedBy: (church: string) => `Do ${church} chia sẻ`,
